@@ -1,0 +1,14 @@
+Energy Simulator engine
+Copyright 2026 W.V.E. B.V. (Wij Vergelijken Energie), Nijmegen, the Netherlands
+Created by Michael Versluis
+
+The code is licensed under the Apache License, Version 2.0 (see LICENSE).
+The names "Energy Simulator" and "WVE" and their logos are not covered by that licence.
+
+Price data in data/prices/ is not covered by the Apache License. Each file names its own
+source and licence, and keeps that credit when you reuse it:
+
+- AT, BE, CH, DE, FR, IT, NL, PL: Energy-Charts (Fraunhofer ISE), CC BY 4.0
+- DK, NO, SE: Energinet Energi Data Service (energidataservice.dk), CC BY 4.0
+- AU: Australian Energy Market Operator (AEMO), AEMO copyright permissions
+- US: California ISO (OASIS), California ISO terms of use

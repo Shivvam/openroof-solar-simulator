@@ -1,0 +1,22 @@
+{
+"vintage":"2026-12-29",
+"confirm":"Inherited from spec v4 or secondary sources. P5 must confirm each against Tier-1 before production.",
+"cfa":{"first2PerKw":30000,"thirdPerKw":18000,"cap":78000,"specialMult":1.1,"specialCap":85800,"rwaPerKw":18000,"rwaSpecialPerKw":19800,"rwaMaxKw":500,"rwaKwPerHome":3,
+ "special":["UK","HP","JK","LA","SK","AR","AS","MN","ML","MZ","NL","TR","AN","LD"]},
+"scheme":{"installSubmitBy":"2027-03-31","applicationCap":10000000,"pausedFrom":"2026-12-18","reopensAt":"2027-01-04T16:00:00+05:30","vendorSelectDays":7,"installDays":30,"rwaExemptFromDayLimits":true,"dbtLagDays":45},
+"topups":{"DL":{"perKw":26000,"maxKw":3,"cap":78000,"limitToCostMinusCfa":true,"rwaPerKw":11000,"residentialGbi":0},"UP":{"perKw":15000,"maxKw":2,"cap":30000},"TN":{"flat":20000,"confidence":"MEDIUM"},"RJ":{"confidence":"LOW","applyByDefault":false},"MP":null},
+"delhiBill":{"basis":"GROSS_INCL_SOLAR","fullMaxKwh":200,"partialMaxKwh":400,"partialCapInr":800},
+"gst":{"equipShare":0.7,"equipRate":0.05,"serviceShare":0.3,"serviceRate":0.18},
+"loans":{"jansamarth":{"max":200000,"maxKw":3,"ratePct":7},"sbi":{"max":600000,"maxMonths":120}},
+"sizing":{"retention":0.86,"roofMult":1.35,"modulesW":[400,540,550,600,610],"glassSqm":{"400":null,"540":2.58,"550":2.58,"600":2.7,"610":2.7}},
+"battery":{"LFP":{"rtePct":90,"dodPct":85,"chargeC":0.5,"dischargeC":0.8,"cycles":5000,"years":12,"fadePctYr":1.8,"maintInrYr":0,"packsKwh":[2.56,5.12,10.24,15.36],"packInrMid":{"5.12":95000,"10.24":175000}},
+ "LEAD":{"rtePct":78,"dodPct":50,"chargeC":0.15,"dischargeC":0.25,"cycles":450,"years":4,"fadePctYr":5,"maintInrYr":1200,"packsKwh":[5.0],"packInrMid":{"5.0":50000}}},
+"onGridMidInr":{"1":70000,"2":135000,"3":180000,"4":265000,"5":323000,"10":580000},
+"capexTierMult":{"TIER_1":1.03,"TIER_2":1,"TIER_3_RURAL":1.08,"HILL_ISLAND_SPECIAL":1.15},
+"epcSplitPct":{"modules":50,"inverters":12,"structureCablingCivil":25,"epcMargin":13},
+"contingencyPct":7.5,
+"tod":{"solarMaxMult":0.8,"peakMinMultRes":1.1,"peakMinMultCI":1.2},
+"finance":{"degradationPct":0.6,"tariffEscPct":4,"discountPct":7.5,"years":25,"ppaInrPerKwh":4.5,"ppaEscPct":2,"ppaYears":15,"ciAdPct":40},
+"bots":{"allow":["OAI-SearchBot","ChatGPT-User","Claude-SearchBot","Claude-User","PerplexityBot","Perplexity-User","Googlebot","Bingbot","Applebot","DuckAssistBot","Google-Extended"],
+ "training":{"GPTBot":"allow","ClaudeBot":"allow","Applebot-Extended":"allow","CCBot":"disallow"},"banned":["anthropic-ai","Claude-Web"],"privatePaths":["/api/","/admin/","/internal/","/embed?preview="]}
+}

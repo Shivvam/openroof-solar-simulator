@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "vintage": "2026-12-29",
+    "from": "2026-04-01",
+    "until": "2027-03-31",
+    "tier": 2,
+    "citation": "BLOCKED: MSEDCL slabs and 100-unit free threshold unverified",
+    "confidence": "LOW"
+  },
+  "id": "MSEDCL",
+  "state": "MH",
+  "regulator": "MERC",
+  "tariffRef": "MERC-INCOMPLETE",
+  "status": "BLOCKED",
+  "cycle": "MONTHLY",
+  "fixed": { "p1": 128, "p3": 420 },
+  "slabs": [
+    { "from": 0, "to": 100, "rate": null },
+    { "from": 100, "to": 300, "rate": null },
+    { "from": 300, "to": null, "rate": null }
+  ],
+  "fppa": 0,
+  "dutyPct": 16,
+  "metering": {
+    "domestic": "NET",
+    "ci": "NET_BILLING",
+    "settlement": "ANNUAL",
+    "capRule": "sanctionedKw",
+    "deemedKw": 10,
+    "dtCapPct": 70,
+    "exportRate": 3.0,
+    "meterFee": { "p1": 3500, "p3": 8500 },
+    "vnm": false
+  }
+}

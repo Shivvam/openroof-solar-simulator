@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ES2022"],
+    "strict": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "declaration": true,
+    "noEmit": true,
+    "baseUrl": ".",
+    "paths": {
+      "@india-solar/engine": ["packages/engine-india/src/index.ts"],
+      "@india-solar/proposal-pdf": ["packages/proposal-pdf/src/index.ts"],
+      "@india-solar/seo-gates": ["packages/seo-gates/src/index.ts"],
+      "@india-solar/data-pipeline": ["packages/data-pipeline/src/index.ts"]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "vintage": "2026-12-29",
+    "from": "2026-04-01",
+    "until": "2027-03-31",
+    "tier": 1,
+    "citation": "Synthetic two-DISCOM pincode fixture",
+    "confidence": "HIGH"
+  },
+  "pincode": "110099",
+  "city": "New Delhi",
+  "district": "Central Delhi",
+  "state": "DL",
+  "lat": 28.61,
+  "lon": 77.21,
+  "climate": "COMPOSITE",
+  "tier": "TIER_1",
+  "sunHours": 5.1,
+  "yieldPerKwp": 1460,
+  "soilingPct": 12,
+  "peakC": 46,
+  "discomIds": ["BSES_RAJDHANI", "NDMC"],
+  "defaultDiscom": "BSES_RAJDHANI",
+  "needsChoice": true,
+  "deemedKw": 10,
+  "meterFee": { "p1": 3500, "p3": 8500 },
+  "capexMult": 1.03,
+  "monthGhi": [3.5, 4.5, 5.6, 6.4, 6.7, 5.7, 4.4, 4.4, 5.0, 5.1, 4.1, 3.4],
+  "monthTempC": [14, 18, 24, 31, 36, 36, 32, 31, 30, 26, 20, 15]
+}

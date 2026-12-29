@@ -1,0 +1,658 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { simulate, buildYear, dispatch, sweepBattery, dayView, monthlyPeaks, isV2hPluggedIn, resolveLocalTemp, dailyOutdoorTemp, heatPumpCop, dailySolarCloud, isDstDay, solarShape, tiltSeasonFactor, compareOptions, projectLifetime, CURRENCIES, DAYS, STEPS_PER_DAY } from "./engine.js";
+
+const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg}: ${a} vs ${b}`);
+
+test("year totals match the inputs", () => {
+  const { load, sun } = buildYear({ consumption_kwh: 3500, profile: "home", pv_kwp: 4, yield_kwh_per_kwp: 1000 });
+  assert.equal(load.length, DAYS * STEPS_PER_DAY);
+  const sumL = load.reduce((a, b) => a + b, 0);
+  const sumS = sun.reduce((a, b) => a + b, 0);
+  near(sumL, 3500, 0.01, "consumption");
+  near(sumS, 4000, 0.01, "solar");
+});
+
+test("no sun at night, more sun in summer than winter", () => {
+  const { sun } = buildYear({ consumption_kwh: 3500, profile: "home", pv_kwp: 4, yield_kwh_per_kwp: 1000 });
+  assert.equal(sun[0], 0); // 00:00 day 0
+  const dayTotal = (d) => sun.subarray(d * 96, d * 96 + 96).reduce((a, b) => a + b, 0);
+  assert.ok(dayTotal(172) > 3 * dayTotal(0), "summer day ≫ winter day");
+});
+
+test("energy balance holds with a battery", () => {
+  const { load, sun } = buildYear({ consumption_kwh: 3500, profile: "home", pv_kwp: 4, yield_kwh_per_kwp: 1000 });
+  const r = dispatch(load, sun, 5);
+  // load = direct + discharged + imported
+  near(r.consumed, r.direct + r.discharged + r.imported, 0.01, "load balance");
+  // sun = direct + charged + exported
+  near(r.produced, r.direct + r.charged + r.exported, 0.01, "solar balance");
+  // round-trip losses: discharged < charged
+  assert.ok(r.discharged < r.charged && r.discharged > 0.8 * r.charged, "losses ~10%");
+});
+
+test("battery lowers import and export, never raises them", () => {
+  const base = { consumption_kwh: 3500, profile: "home", pv_kwp: 4, yield_kwh_per_kwp: 1000 };
+  const r0 = simulate({ ...base, battery_kwh: 0 });
+  const r5 = simulate({ ...base, battery_kwh: 5 });
+  assert.ok(r5.battery.imported < r0.pv.imported);
+  assert.ok(r5.battery.exported < r0.pv.exported);
+  assert.ok(r5.battery.selfSufficiencyPct > r0.pv.selfSufficiencyPct);
+  assert.ok(r5.battery.saving > 0);
+});
+
+test("zero battery gives zero battery saving and no payback", () => {
+  const r = simulate({ consumption_kwh: 3500, pv_kwp: 4, battery_kwh: 0 });
+  near(r.battery.saving, 0, 1e-9, "saving");
+  assert.equal(r.battery.paybackYears, null);
+  assert.equal(r.battery.cycles, 0);
+});
+
+test("annual net metering makes the battery worth (almost) nothing", () => {
+  const base = { consumption_kwh: 3500, pv_kwp: 4, battery_kwh: 5, import_price: 0.3, export_price: 0.08 };
+  const none = simulate({ ...base, net_metering: "none" });
+  const annual = simulate({ ...base, net_metering: "annual" });
+  assert.ok(annual.battery.saving < 0.2 * none.battery.saving, "netting removes most of the battery value");
+  // With netting the PV saving is larger (every kWh counts at the import price).
+  assert.ok(annual.pv.saving > none.pv.saving);
+});
+
+test("export price equal to import price: battery saving is zero, only losses", () => {
+  const r = simulate({ consumption_kwh: 3500, pv_kwp: 4, battery_kwh: 5, import_price: 0.3, export_price: 0.3 });
+  assert.ok(r.battery.saving <= 0.0001, "no spread, no gain");
+});
+
+test("payback = capex / saving", () => {
+  const r = simulate({ consumption_kwh: 4000, pv_kwp: 5, battery_kwh: 5, pv_cost_per_kwp: 1000, battery_cost_per_kwh: 500 });
+  near(r.pv.paybackYears, 5000 / r.pv.saving, 1e-9, "pv payback");
+  near(r.battery.paybackYears, 2500 / r.battery.saving, 1e-9, "battery payback");
+});
+
+test("business profile uses most power in daytime", () => {
+  const { load } = buildYear({ consumption_kwh: 20000, profile: "business", pv_kwp: 0, yield_kwh_per_kwp: 1000 });
+  const day = load.subarray(0, 96);
+  const daytime = day.subarray(32, 72).reduce((a, b) => a + b, 0); // 08–18
+  const night = day.subarray(0, 24).reduce((a, b) => a + b, 0); // 00–06
+  assert.ok(daytime > 5 * night);
+});
+
+test("sweep returns one row per size, savings non-decreasing in kWh", () => {
+  const rows = sweepBattery({ consumption_kwh: 3500, pv_kwp: 4 }, [0, 5, 10]);
+  assert.equal(rows.length, 3);
+  assert.ok(rows[1].saving >= rows[0].saving && rows[2].saving >= rows[1].saving);
+});
+
+test("dayView returns 96 steps", () => {
+  const r = simulate({ consumption_kwh: 3500, pv_kwp: 4, battery_kwh: 5 });
+  const v = dayView(r, 172);
+  assert.equal(v.load.length, 96);
+  assert.equal(v.soc.length, 96);
+  assert.ok(Math.max(...v.sun) > 0);
+});
+
+test("monthly totals add up to the year", async () => {
+  const { monthly } = await import("./engine.js");
+  const r = simulate({ consumption_kwh: 3500, pv_kwp: 4, battery_kwh: 5 });
+  const rows = monthly(r);
+  assert.equal(rows.length, 12);
+  const sum = (k) => rows.reduce((a, x) => a + x[k], 0);
+  near(sum("consumed"), 3500, 0.5, "consumed");
+  near(sum("direct") + sum("battery") + sum("imported"), 3500, 0.5, "load covered");
+  assert.ok(rows[5].produced > rows[11].produced * 3, "June ≫ December");
+});
+
+// ---- tariffs --------------------------------------------
+
+import { stepPrices } from "./engine.js";
+
+/** Synthetic year of hourly spot prices: cheap at night and midday, expensive at 7–9 and 17–21. */
+function spotYear(lowP = 0.04, highP = 0.2) {
+  const out = new Array(365 * 24);
+  for (let h = 0; h < out.length; h++) {
+    const hour = h % 24;
+    out[h] = (hour >= 7 && hour < 9) || (hour >= 17 && hour < 21) ? highP : hour >= 1 && hour < 5 ? lowP : 0.09;
+  }
+  return out;
+}
+const base = { consumption_kwh: 3500, profile: "home", pv_kwp: 0, yield_kwh_per_kwp: 1000, import_price: 0.3, export_price: 0.08 };
+
+test("flat tariff is unchanged (no price series, net metering still honoured)", () => {
+  const r = simulate({ ...base, pv_kwp: 4, battery_kwh: 5, net_metering: "annual" });
+  assert.equal(r.series.prices, null);
+  assert.equal(r.input.net_metering, "annual");
+  assert.equal(r.battery.gridCharged, 0);
+});
+
+test("dynamic prices keep the visitor's average and the real hourly pattern", () => {
+  const spot = spotYear();
+  const pr = stepPrices({ ...base, tariff: "dynamic", spot_prices: spot });
+  const avg = pr.imp.reduce((a, b) => a + b, 0) / pr.imp.length;
+  near(avg, 0.3, 0.0005, "average import");
+  near(pr.imp[19 * 4] - pr.imp[3 * 4], 0.16, 1e-9, "evening minus night spread");
+  near(pr.exp[3 * 4], 0.08 - (spot.reduce((a, b) => a + b, 0) / spot.length - 0.04), 1e-9, "export follows the same pattern");
+});
+
+test("dynamic: a battery earns money without solar by charging cheap and covering expensive hours", () => {
+  const spot = spotYear();
+  const r0 = simulate({ ...base, tariff: "dynamic", spot_prices: spot, battery_kwh: 0 });
+  const r5 = simulate({ ...base, tariff: "dynamic", spot_prices: spot, battery_kwh: 5 });
+  assert.ok(r5.battery.gridCharged > 500, "charged from the grid");
+  assert.ok(r5.battery.saving > 50, `saving ${r5.battery.saving}`);
+  assert.ok(r5.battery.cost < r0.battery.cost);
+  // energy balance with grid charging: load = direct + discharged + imported − gridCharged
+  const b = r5.series.pvBat;
+  near(b.consumed, b.direct + b.discharged + b.imported - b.gridCharged, 0.01, "load balance");
+});
+
+test("dynamic: no grid charging when the spread does not pay for the losses", () => {
+  const flatish = spotYear(0.1, 0.11); // spread 1 ct: 0.11 × 0.9 − 0.1 < margin
+  const r = simulate({ ...base, tariff: "dynamic", spot_prices: flatish, battery_kwh: 5 });
+  assert.equal(r.battery.gridCharged, 0);
+});
+
+test("day/night: charges at night when day × efficiency beats night + margin", () => {
+  const r = simulate({ ...base, tariff: "daynight", import_price: 0.32, night_price: 0.2, battery_kwh: 5 });
+  assert.ok(r.battery.gridCharged > 300 && r.battery.saving > 0);
+  const r2 = simulate({ ...base, tariff: "daynight", import_price: 0.3, night_price: 0.29, battery_kwh: 5 });
+  assert.equal(r2.battery.gridCharged, 0);
+});
+
+test("dynamic without price data falls back to the flat model", () => {
+  const r = simulate({ ...base, tariff: "dynamic", spot_prices: null, battery_kwh: 5 });
+  assert.equal(r.series.prices, null);
+});
+
+test("dynamic with solar: grid charging leaves room for the day's solar, bigger battery never earns less", () => {
+  const spot = spotYear();
+  const s = (kwh) => simulate({ ...base, pv_kwp: 4, tariff: "dynamic", spot_prices: spot, battery_kwh: kwh });
+  const r5 = s(5), r10 = s(10), r0 = s(0);
+  assert.ok(r10.battery.saving >= r5.battery.saving - 1, `10 kWh ${r10.battery.saving} vs 5 kWh ${r5.battery.saving}`);
+  assert.ok(r5.battery.exported < r0.pv.exported, "battery still absorbs solar");
+});
+
+// ---- is a battery worth it at all? --------------------------------------
+import { batteryVerdict, lifetimeValue } from "./engine.js";
+const HOME = { consumption_kwh: 3500, pv_kwp: 4, yield_kwh_per_kwp: 950 };
+
+test("lifetime value: wear and interest make it less than saving x years - price", () => {
+  assert.equal(lifetimeValue(0, 1000), -1000);
+  const v = lifetimeValue(100, 1000);
+  assert.ok(v > 0 && v < 500, String(v));
+  assert.ok(lifetimeValue(100, 1000, 12) < v);
+});
+
+test("verdict: low prices give a no, also when the best payback is under 15 years", () => {
+  const v = batteryVerdict({ ...HOME, import_price: 0.21, export_price: 0.05 });
+  assert.equal(v.answer, "no");
+  assert.ok(v.paybackYears < 15 && v.expected < 0);
+});
+
+test("verdict: a thin margin is a maybe, a cheap battery a yes", () => {
+  const p = { ...HOME, import_price: 0.3, export_price: 0.08 };
+  const maybe = batteryVerdict(p);
+  assert.equal(maybe.answer, "maybe");
+  assert.ok(maybe.low < 0 && maybe.expected >= 0 && maybe.high > maybe.expected);
+  assert.equal(batteryVerdict({ ...p, battery_cost_per_kwh: 300 }).answer, "yes");
+});
+
+test("verdict: no solar on a flat tariff, or net metering, is a no", () => {
+  assert.equal(batteryVerdict({ ...HOME, pv_kwp: 0 }).answer, "no");
+  assert.equal(batteryVerdict({ ...HOME, net_metering: "annual" }).answer, "no");
+  assert.equal(batteryVerdict({ ...HOME, pv_kwp: 0, battery_cost_per_kwh: 0 }).answer, "no");
+});
+
+test("verdict: the suggested size leaves the most of all sizes", () => {
+  const p = { ...HOME, import_price: 0.3, export_price: 0.08 };
+  const v = batteryVerdict(p);
+  for (const r of sweepBattery(p)) if (r.kwh) assert.ok(lifetimeValue(r.saving, r.kwh * 600) <= v.expected + 1e-9);
+});
+
+test("dynamic grid charging never inflates self-consumption or self-sufficiency", () => {
+  const spot = spotYear();
+  const noSolar = simulate({ ...base, pv_kwp: 0, tariff: "dynamic", spot_prices: spot, battery_kwh: 10 });
+  assert.ok(noSolar.battery.gridCharged > 500, "charges from grid");
+  assert.equal(noSolar.battery.selfConsumed, 0, "no solar means zero self-consumption");
+  assert.equal(noSolar.battery.selfConsumptionPct, 0);
+  assert.equal(noSolar.battery.selfSufficiencyPct, 0, "grid arbitrage is not self-sufficiency");
+
+  const smallSolar = simulate({ ...base, pv_kwp: 1, yield_kwh_per_kwp: 950, tariff: "dynamic", spot_prices: spot, battery_kwh: 10 });
+  assert.ok(smallSolar.battery.selfConsumptionPct <= 100, `selfConsumptionPct <= 100, got ${smallSolar.battery.selfConsumptionPct}`);
+  assert.ok(smallSolar.battery.selfSufficiencyPct <= 100, `selfSufficiencyPct <= 100, got ${smallSolar.battery.selfSufficiencyPct}`);
+  assert.ok(smallSolar.battery.selfConsumed <= smallSolar.pv.produced + 0.01, "selfConsumed cannot exceed solar produced");
+});
+
+test("dynamic: a single price spike hour does not pull the cheap threshold up", () => {
+  const spot = new Array(365 * 24).fill(0.1);
+  // Every day: 00–05 cheap (0.05), 18–19 normal peak (0.30), 19–20 extreme spike (13.00), 21–22 still pricey (1.20)
+  for (let d = 0; d < 365; d++) {
+    for (let h = 0; h < 6; h++) spot[d * 24 + h] = 0.05;
+    spot[d * 24 + 18] = 0.30;
+    spot[d * 24 + 19] = 13.00;
+    spot[d * 24 + 21] = 1.20;
+  }
+  const r = simulate({ ...base, pv_kwp: 0, tariff: "dynamic", spot_prices: spot, battery_kwh: 10 });
+  // Hour 21 (price ~1.20 + markup) must NOT be treated as cheap for grid charging
+  const h21Import = r.series.pvBat.importSeries.subarray(21 * 4, 22 * 4).reduce((a, b) => a + b, 0);
+  const h21Load = r.series.load.subarray(21 * 4, 22 * 4).reduce((a, b) => a + b, 0);
+  assert.ok(h21Import <= h21Load + 1e-6, `should not grid-charge at pricey hour 21: import ${h21Import} vs load ${h21Load}`);
+});
+
+test("verdict: non-finite inputs fail closed as no", () => {
+  const v = batteryVerdict({ ...HOME, consumption_kwh: NaN });
+  assert.equal(v.answer, "no");
+});
+
+test("southern hemisphere shifts solar and consumption seasons by half a year", () => {
+  const { load, sun } = buildYear({ consumption_kwh: 3500, profile: "home", pv_kwp: 4, yield_kwh_per_kwp: 1000, hemisphere: "south" });
+  near(load.reduce((a, b) => a + b, 0), 3500, 0.01, "south consumption total");
+  near(sun.reduce((a, b) => a + b, 0), 4000, 0.01, "south solar total");
+  const daySum = (arr, d) => arr.subarray(d * 96, d * 96 + 96).reduce((a, b) => a + b, 0);
+  // December (day 355) is mid-summer in the southern hemisphere; June (day 172) is mid-winter
+  assert.ok(daySum(sun, 355) > 3 * daySum(sun, 172), "southern summer (Dec) ≫ winter (Jun)");
+  assert.ok(daySum(load, 172) > daySum(load, 355), "southern winter (Jun) uses more electricity than summer (Dec)");
+});
+
+test("extra appliances add exact annual totals with realistic seasonal and daily shapes", () => {
+  const { load } = buildYear({
+    consumption_kwh: 3500, profile: "home", pv_kwp: 4, yield_kwh_per_kwp: 1000,
+    heat_pump_kwh: 3500, ev_kwh: 2500, ev_charging: "evening", boiler_kwh: 1500, boiler_mode: "solar", ac_kwh: 500, other_kwh: 500, other_pattern: "constant",
+  });
+  near(load.reduce((a, b) => a + b, 0), 12000, 0.01, "base + all appliances sum");
+
+  // Heat pump is heavily winter-weighted (~5x+ more in mid-January than mid-July)
+  const hp = buildYear({ consumption_kwh: 0, pv_kwp: 0, yield_kwh_per_kwp: 1000, heat_pump_kwh: 3500 }).load;
+  const daySum = (arr, d) => arr.subarray(d * 96, d * 96 + 96).reduce((a, b) => a + b, 0);
+  assert.ok(daySum(hp, 15) > 5 * daySum(hp, 195), "heat pump peaks strongly in winter");
+
+  // AC is summer-weighted (zero in mid-winter, high in late July) — and flipped in southern hemisphere
+  const acNorth = buildYear({ consumption_kwh: 0, pv_kwp: 0, yield_kwh_per_kwp: 1000, ac_kwh: 500 }).load;
+  assert.equal(daySum(acNorth, 15), 0, "no AC in northern winter");
+  assert.ok(daySum(acNorth, 205) > 3, "AC runs in northern summer");
+  const acSouth = buildYear({ consumption_kwh: 0, pv_kwp: 0, yield_kwh_per_kwp: 1000, ac_kwh: 500, hemisphere: "south" }).load;
+  assert.equal(daySum(acSouth, 205), 0, "no AC in southern winter");
+  assert.ok(daySum(acSouth, 22) > 3, "AC runs in southern summer");
+});
+
+test("solar boiler and daytime EV raise direct solar self-consumption compared to evening/standard", () => {
+  const common = { consumption_kwh: 3500, pv_kwp: 5, yield_kwh_per_kwp: 950, battery_kwh: 0, import_price: 0.30, export_price: 0.08 };
+  const boilerStd = simulate({ ...common, boiler_kwh: 1500, boiler_mode: "standard" });
+  const boilerSun = simulate({ ...common, boiler_kwh: 1500, boiler_mode: "solar" });
+  assert.ok(boilerSun.pv.selfConsumed > boilerStd.pv.selfConsumed + 300, "midday solar boiler absorbs much more direct solar");
+  assert.ok(boilerSun.pv.cost < boilerStd.pv.cost, "midday solar boiler lowers electricity bill");
+
+  const evEve = simulate({ ...common, ev_kwh: 2500, ev_charging: "evening" });
+  const evDay = simulate({ ...common, ev_kwh: 2500, ev_charging: "daytime" });
+  assert.ok(evDay.pv.selfConsumed > evEve.pv.selfConsumed + 500, "daytime EV charging absorbs much more direct solar");
+});
+
+test("extra appliances can be layered on top of measured smart-meter load", () => {
+  const measured = new Float64Array(DAYS * STEPS_PER_DAY).fill(0.1); // 3,504 kWh/yr
+  const r = simulate({ consumption_kwh: 1, measured, heat_pump_kwh: 3000, pv_kwp: 4, battery_kwh: 5 });
+  near(r.series.pvBat.consumed, 3504 + 3000, 0.1, "measured + added heat pump");
+});
+
+test("heat pump models cold-snap COP spikes, hybrid gas cutoff and smart midday/dynamic boost", () => {
+  const daySum = (arr, d) => arr.subarray(d * 96, d * 96 + 96).reduce((a, b) => a + b, 0);
+  // Find coldest and mildest winter days (Jan–Feb)
+  let coldDay = 0, mildDay = 0, minT = 99, maxT = -99;
+  for (let d = 0; d < 60; d++) {
+    const t = dailyOutdoorTemp(d);
+    if (t < minT) { minT = t; coldDay = d; }
+    if (t > maxT) { maxT = t; mildDay = d; }
+  }
+  assert.ok(minT < -1, `cold snap reaches sub-zero (got ${minT})`);
+  assert.ok(heatPumpCop(minT) < heatPumpCop(maxT) - 0.8, "COP drops markedly during cold snap");
+
+  const ae = buildYear({ consumption_kwh: 0, pv_kwp: 0, heat_pump_kwh: 3500, heat_pump_type: "all_electric" }).load;
+  const hyb = buildYear({ consumption_kwh: 0, pv_kwp: 0, heat_pump_kwh: 2000, heat_pump_type: "hybrid" }).load;
+  near(ae.reduce((a, b) => a + b, 0), 3500, 0.01, "all-electric exact total");
+  near(hyb.reduce((a, b) => a + b, 0), 2000, 0.01, "hybrid exact total");
+  assert.ok(daySum(ae, coldDay) > 2 * daySum(ae, mildDay), "cold snap spikes all-electric heat pump >2x vs mild winter day");
+  assert.equal(daySum(hyb, coldDay), 0, "hybrid heat pump hands sub-1°C cold snap off to gas boiler");
+  assert.ok(daySum(hyb, 80) > 2, "hybrid heat pump runs actively in mild spring");
+
+  // Smart heat pump shifts load to midday solar and lowers bill
+  const common = { consumption_kwh: 3500, pv_kwp: 5, yield_kwh_per_kwp: 950, battery_kwh: 0, import_price: 0.30, export_price: 0.08, heat_pump_kwh: 3500 };
+  const rStd = simulate({ ...common, heat_pump_type: "all_electric" });
+  const rSmart = simulate({ ...common, heat_pump_type: "smart" });
+  assert.ok(rSmart.pv.selfConsumed > rStd.pv.selfConsumed + 150, "smart heat pump absorbs more direct solar");
+  assert.ok(rSmart.pv.cost < rStd.pv.cost, "smart heat pump lowers electricity cost");
+});
+
+test("EV models discrete high-power charging sessions and smart dynamic/solar charging", () => {
+  const daySum = (arr, d) => arr.subarray(d * 96, d * 96 + 96).reduce((a, b) => a + b, 0);
+  const ev = buildYear({ consumption_kwh: 0, pv_kwp: 0, ev_kwh: 2500, ev_charging: "evening", ev_power_kw: 7.4 }).load;
+  near(ev.reduce((a, b) => a + b, 0), 2500, 0.01, "EV exact annual total");
+  let activeDays = 0, peakKw = 0;
+  for (let d = 0; d < DAYS; d++) if (daySum(ev, d) > 0.1) activeDays++;
+  for (let i = 0; i < ev.length; i++) peakKw = Math.max(peakKw, ev[i] * 4);
+  assert.ok(activeDays >= 70 && activeDays <= 110, `2,500 kWh EV charges ~2x/week (got ${activeDays} days)`);
+  near(peakKw, 7.4, 0.05, "EV draws full 7.4 kW charger power during session");
+
+  // Smart dynamic charging picks cheapest hours and costs much less than evening charging
+  const spot = new Float64Array(DAYS * 24);
+  for (let d = 0; d < DAYS; d++) {
+    for (let h = 0; h < 24; h++) spot[d * 24 + h] = h >= 18 && h < 22 ? 0.35 : h >= 1 && h < 5 ? 0.04 : 0.15;
+  }
+  const dynCommon = { consumption_kwh: 3500, pv_kwp: 0, battery_kwh: 0, tariff: "dynamic", spot_prices: spot, import_price: 0.25, export_price: 0.08, ev_kwh: 2500 };
+  const evEve = simulate({ ...dynCommon, ev_charging: "evening" });
+  const evSmart = simulate({ ...dynCommon, ev_charging: "smart" });
+  assert.ok(evSmart.base.cost < evEve.base.cost - 400, "smart dynamic EV charging beats evening peak prices dramatically");
+});
+
+test("solar boiler diverter uses real PV surplus and falls back cleanly without sun", () => {
+  // Without any solar panels, solar diverter falls back to evening (not fake midday sun)
+  const noPv = buildYear({ consumption_kwh: 0, pv_kwp: 0, boiler_kwh: 1500, boiler_mode: "solar" }).load;
+  near(noPv.reduce((a, b) => a + b, 0), 1500, 0.01, "solar boiler conserves energy even with 0 PV");
+  const middayNoPv = noPv.subarray(172 * 96 + 44, 172 * 96 + 60).reduce((a, b) => a + b, 0);
+  const eveningNoPv = noPv.subarray(172 * 96 + 72, 172 * 96 + 88).reduce((a, b) => a + b, 0);
+  assert.equal(middayNoPv, 0, "no solar panels → solar boiler does not draw midday power");
+  assert.ok(eveningNoPv > 3, "no solar panels → solar boiler tops up in evening");
+
+  // Extreme annual loads still conserve exact kWh without truncation
+  const extreme = buildYear({ consumption_kwh: 3500, pv_kwp: 4, boiler_kwh: 15000, boiler_mode: "solar", ev_kwh: 25000, ev_charging: "daytime" }).load;
+  near(extreme.reduce((a, b) => a + b, 0), 43500, 0.1, "extreme appliance loads conserve exact kWh");
+});
+
+test("roof orientations reshape solar curves and cloudiness adds realistic day-to-day variation", () => {
+  const daySum = (arr, d) => arr.subarray(d * 96, d * 96 + 96).reduce((a, b) => a + b, 0);
+  const south = buildYear({ consumption_kwh: 3500, pv_kwp: 4, yield_kwh_per_kwp: 1000, pv_orientation: "south" }).sun;
+  const ew = buildYear({ consumption_kwh: 3500, pv_kwp: 4, yield_kwh_per_kwp: 1000, pv_orientation: "east_west" }).sun;
+  const west = buildYear({ consumption_kwh: 3500, pv_kwp: 4, yield_kwh_per_kwp: 1000, pv_orientation: "west" }).sun;
+  const clear = buildYear({ consumption_kwh: 3500, pv_kwp: 4, yield_kwh_per_kwp: 1000, solar_weather: false }).sun;
+  near(ew.reduce((a, b) => a + b, 0), 4000, 0.01, "east-west preserves annual total");
+  near(west.reduce((a, b) => a + b, 0), 4000, 0.01, "west preserves annual total");
+
+  // East-West lowers midday peak and raises morning/evening direct solar self-consumption
+  const peakOf = (arr) => Math.max(...arr.subarray(172 * 96, 173 * 96));
+  assert.ok(peakOf(ew) < peakOf(south) * 0.88, "east-west significantly flattens midday peak vs south");
+  const rSouth = simulate({ consumption_kwh: 3500, pv_kwp: 4, pv_orientation: "south", battery_kwh: 0 });
+  const rEw = simulate({ consumption_kwh: 3500, pv_kwp: 4, pv_orientation: "east_west", battery_kwh: 0 });
+  const rWest = simulate({ consumption_kwh: 3500, pv_kwp: 4, pv_orientation: "west", battery_kwh: 0 });
+  assert.ok(rEw.pv.selfConsumed > rSouth.pv.selfConsumed + 50, "east-west boosts direct solar self-consumption");
+  assert.ok(rWest.pv.selfConsumed > rSouth.pv.selfConsumed + 40, "west-facing panels boost evening self-consumption vs south");
+
+  // Realistic cloudiness creates cloudy vs sunny summer days with mid-latitude day-to-day CV ~0.35–0.45
+  let minJun = Infinity, maxJun = 0;
+  for (let d = 152; d < 182; d++) { const s = daySum(south, d); minJun = Math.min(minJun, s); maxJun = Math.max(maxJun, s); }
+  assert.ok(maxJun > 2.2 * minJun, "June has realistic sunny vs cloudy day variation");
+  const cloudVals = Array.from({ length: DAYS }, (_, d) => dailySolarCloud(d));
+  const cMean = cloudVals.reduce((a, b) => a + b, 0) / DAYS;
+  const cCv = Math.sqrt(cloudVals.reduce((a, b) => a + (b - cMean) ** 2, 0) / DAYS) / cMean;
+  assert.ok(cCv >= 0.33 && cCv <= 0.48, `daily solar cloudiness CV matches mid-latitude weather (got ${cCv.toFixed(3)})`);
+  assert.ok(dailySolarCloud(172) > 1.0 && dailySolarCloud(355) < 0.8, "solstice weather factors match seasons");
+  assert.ok(Math.abs(daySum(clear, 160) - daySum(clear, 162)) < 0.5, "solar_weather:false keeps smooth clear-sky curve");
+});
+
+test("feed-in fee (terugleverkosten) raises battery value even under annual net metering", () => {
+  const base = { consumption_kwh: 3500, pv_kwp: 5, yield_kwh_per_kwp: 950, battery_kwh: 5, import_price: 0.30, export_price: 0.08, net_metering: "annual" };
+  const noFee = simulate({ ...base, feed_in_fee: 0 });
+  const withFee = simulate({ ...base, feed_in_fee: 0.115 });
+  assert.ok(noFee.battery.saving <= 0, "without feed-in fee, net metering makes battery worthless");
+  assert.ok(withFee.battery.saving > 80, `feed-in fee under net metering makes battery save money (got ${withFee.battery.saving})`);
+  assert.ok(withFee.pv.cost > noFee.pv.cost + 200, "feed-in fee increases solar-only grid bill");
+});
+
+test("dynamic battery grid export: double energy tax kills trading, tax refund unlocks it monotonically", () => {
+  const spot = new Float64Array(DAYS * 24);
+  for (let d = 0; d < DAYS; d++) {
+    for (let h = 0; h < 24; h++) spot[d * 24 + h] = h >= 18 && h < 21 ? 0.24 : h >= 1 && h < 5 ? 0.04 : 0.10;
+  }
+  const common = {
+    consumption_kwh: 3500, pv_kwp: 0, battery_kwh: 15, tariff: "dynamic", spot_prices: spot,
+    import_price: 0.28, export_price: 0.08, battery_grid_export: true, energy_tax: 0.134,
+  };
+  const noRefund = simulate({ ...common, tax_refund_on_export: false });
+  const withRefund = simulate({ ...common, tax_refund_on_export: true });
+  assert.equal(noRefund.battery.gridToGridExport, 0, "with 0.134/kWh double energy tax, 0.20 spot spread is not profitable to re-export");
+  assert.ok(withRefund.battery.gridToGridExport > 1000, "refunding energy tax unlocks profitable peak grid-export arbitrage");
+  assert.ok(withRefund.battery.taxRefunded > 150, "reports exact energy tax refunded on grid-to-grid cycles");
+  assert.ok(withRefund.battery.saving > noRefund.battery.saving + 100, "tax refund increases annual battery saving");
+
+  // Bigger battery never earns less under grid-export arbitrage
+  const s5 = simulate({ ...common, battery_kwh: 5, tax_refund_on_export: true }).battery.saving;
+  const s15 = withRefund.battery.saving;
+  const s20 = simulate({ ...common, battery_kwh: 20, tax_refund_on_export: true }).battery.saving;
+  assert.ok(s15 >= s5 && s20 >= s15, `monotonic trading savings: 5=${s5}, 15=${s15}, 20=${s20}`);
+});
+
+test("compareOptions ranks concrete upgrades honestly by payback on the user's own home", () => {
+  const spot = new Float64Array(DAYS * 24);
+  for (let d = 0; d < DAYS; d++) {
+    for (let h = 0; h < 24; h++) spot[d * 24 + h] = h >= 18 && h < 22 ? 0.30 : h >= 1 && h < 5 ? 0.05 : 0.12;
+  }
+  const opts = compareOptions({
+    consumption_kwh: 3500, pv_kwp: 5, yield_kwh_per_kwp: 950, import_price: 0.30, export_price: 0.05,
+    tariff: "dynamic", spot_prices: spot, ev_kwh: 2500, ev_charging: "evening", boiler_kwh: 1500, boiler_mode: "standard",
+    heat_pump_kwh: 3500, heat_pump_type: "all_electric",
+  });
+  const ids = opts.map((o) => o.id);
+  assert.ok(ids.includes("smart_ev") && ids.includes("solar_boiler") && ids.includes("smart_heat_pump") && ids.includes("solar") && ids.includes("battery"));
+  assert.equal(opts[0].id, "smart_ev", "zero-capex smart EV charging ranks #1 fastest payback");
+  assert.ok(opts.find((o) => o.id === "solar_boiler").paybackYears < opts.find((o) => o.id === "battery").paybackYears, "solar boiler diverter beats battery payback");
+});
+
+test("Daylight Saving Time shifts summer sunlight +1 h into the evening and raises direct self-use", () => {
+  assert.equal(isDstDay(172, "north"), true);
+  assert.equal(isDstDay(15, "north"), false);
+  assert.equal(isDstDay(15, "south"), true);
+  assert.equal(isDstDay(172, "south"), false);
+  assert.ok(solarShape(172, 20.2, "north", "south", true) > 0, "summer evening sun still shines after 20:00 civil time with DST");
+  assert.equal(solarShape(172, 20.2, "north", "south", false), 0, "without DST sun sets at 20:00");
+  const withDst = simulate({ consumption_kwh: 3500, pv_kwp: 4, battery_kwh: 0, dst: true });
+  const noDst = simulate({ consumption_kwh: 3500, pv_kwp: 4, battery_kwh: 0, dst: false });
+  assert.ok(withDst.pv.selfConsumed > noDst.pv.selfConsumed + 20, "DST raises summer evening direct solar self-consumption");
+});
+
+test("multi-currency support scales grid-charge margin and compareOptions capex cleanly", () => {
+  assert.ok(CURRENCIES.length >= 25, "ships 25+ world currencies");
+  // In JPY (~35 JPY/kWh), a tiny 0.5 JPY spread (~0.3 cents) must NOT trigger grid charging
+  const tinyJpySpread = simulate({
+    consumption_kwh: 3500, pv_kwp: 0, battery_kwh: 10, tariff: "daynight",
+    import_price: 35, night_price: 34.5, export_price: 10, currency: "¥", battery_cost_per_kwh: 90000,
+  });
+  assert.equal(tinyJpySpread.battery.gridCharged, 0, "high-unit currency margin prevents pointless cycling on tiny spread");
+
+  const jpyOpts = compareOptions({
+    consumption_kwh: 3500, pv_kwp: 5, import_price: 35, export_price: 10, currency: "¥",
+    pv_cost_per_kwp: 165000, battery_cost_per_kwh: 90000, boiler_kwh: 1500, boiler_mode: "standard",
+  });
+  const boilerOpt = jpyOpts.find((o) => o.id === "solar_boiler");
+  assert.ok(boilerOpt && boilerOpt.capex >= 50000, `boiler diverter capex scales to JPY (got ${boilerOpt?.capex})`);
+});
+
+test("projectLifetime and subsidies model inflation, interest and panel/battery degradation", () => {
+  const base = { consumption_kwh: 3500, pv_kwp: 4, yield_kwh_per_kwp: 950, battery_kwh: 5, import_price: 0.30, export_price: 0.08 };
+  const flat = projectLifetime({ ...base, price_inflation_pct: 0, interest_pct: 0, pv_degradation_pct: 0, battery_degradation_pct: 0 });
+  const worn = projectLifetime({ ...base, price_inflation_pct: 0, interest_pct: 3, pv_degradation_pct: 0.5, battery_degradation_pct: 2.0 });
+  const infl = projectLifetime({ ...base, price_inflation_pct: 3, interest_pct: 0, pv_degradation_pct: 0.5, battery_degradation_pct: 2.0 });
+  assert.equal(flat.pv.cumulative.length, 16, "returns year 0..15");
+  assert.ok(worn.battery.netValue < flat.battery.netValue - 400, "wear and interest reduce 15-yr net battery value");
+  assert.ok(infl.total.netValue > worn.total.netValue + 1000, "electricity price inflation improves 15-yr net value");
+
+  // 21% VAT refund / subsidy reduces net capex and payback
+  const noSub = simulate(base);
+  const withSub = simulate({ ...base, subsidy_pct: 21 });
+  near(withSub.battery.capex, noSub.battery.capex * 0.79, 0.01, "21% subsidy cuts battery capex by 21%");
+  assert.ok(withSub.battery.paybackYears < noSub.battery.paybackYears - 2, "21% subsidy shortens battery payback");
+});
+
+test("capacity tariff and peak shaving cut monthly 15-min peaks and protect dynamic grid charging", () => {
+  // Home with 7.4 kW evening EV charging in Flanders (~€50/kW/yr, 2.5 kW floor)
+  const baseIn = {
+    consumption_kwh: 3500, pv_kwp: 4, yield_kwh_per_kwp: 950, ev_kwh: 3000, ev_charging: "evening", ev_power_kw: 7.4,
+    import_price: 0.30, export_price: 0.05, capacity_tariff_per_kw_year: 50, capacity_min_kw: 2.5,
+  };
+  const noCap = simulate({ ...baseIn, capacity_tariff_per_kw_year: 0, battery_kwh: 10 });
+  const withCap = simulate({ ...baseIn, battery_kwh: 10 });
+
+  assert.ok(withCap.base.avgMonthlyPeakKw > 7, `EV spikes base monthly peak (${withCap.base.avgMonthlyPeakKw.toFixed(2)} kW)`);
+  assert.ok(withCap.battery.avgMonthlyPeakKw < withCap.pv.avgMonthlyPeakKw - 1.4, "10 kWh battery shaves >1.4 kW off monthly peaks");
+  assert.ok(withCap.battery.peakShavingSaving > 70, `peak shaving saves >€70/yr (${withCap.battery.peakShavingSaving.toFixed(0)})`);
+  assert.ok(withCap.battery.saving > noCap.battery.saving + 35, "capacity tariff meaningfully increases net battery saving even after reserve trade-offs");
+
+  // Dynamic night charging must respect peak_shaving_kw and never create a higher monthly peak
+  const spot = new Float64Array(8760);
+  for (let h = 0; h < 8760; h++) spot[h] = (h % 24 >= 1 && h % 24 <= 5) ? 0.04 : (h % 24 >= 17 && h % 24 <= 21) ? 0.32 : 0.14;
+  const dynNoCap = simulate({
+    consumption_kwh: 3500, pv_kwp: 0, battery_kwh: 10, tariff: "dynamic", spot_prices: spot,
+    import_price: 0.30, export_price: 0.08, capacity_tariff_per_kw_year: 0,
+  });
+  const dynCapped = simulate({
+    consumption_kwh: 3500, pv_kwp: 0, battery_kwh: 10, tariff: "dynamic", spot_prices: spot,
+    import_price: 0.30, export_price: 0.08, capacity_tariff_per_kw_year: 50, capacity_min_kw: 2.5, peak_shaving_kw: 2.5,
+  });
+  assert.ok(dynNoCap.battery.avgMonthlyPeakKw > 5, "uncapped 10 kWh dynamic night charging creates >5 kW grid peak");
+  assert.ok(dynCapped.battery.avgMonthlyPeakKw <= 2.51, `capped dynamic charging stays ≤2.5 kW (got ${dynCapped.battery.avgMonthlyPeakKw.toFixed(2)})`);
+  const pkInfo = monthlyPeaks(dynCapped.series.pvBat.importSeries, 2.5);
+  assert.equal(pkInfo.peaks.length, 12);
+  near(pkInfo.avgBilledKw, 2.5, 0.02, "billed peak stays at statutory 2.5 kW floor");
+});
+
+test("V2H models plugged-in schedule, avoids double-counting stationary battery, and enters compareOptions", () => {
+  // Day 0 = Thursday (weekday 3): away 08-17 on workdays; Day 2 = Saturday (weekday 5): home all day
+  assert.equal(isV2hPluggedIn(0, 12, "workdays"), false);
+  assert.equal(isV2hPluggedIn(0, 19, "workdays"), true);
+  assert.equal(isV2hPluggedIn(2, 12, "workdays"), true);
+  assert.equal(isV2hPluggedIn(0, 12, "home"), true);
+
+  const home = {
+    consumption_kwh: 4000, pv_kwp: 6, yield_kwh_per_kwp: 950, ev_kwh: 2500, ev_charging: "evening",
+    import_price: 0.30, export_price: 0.05, battery_kwh: 0, v2h_enabled: true, v2h_kwh: 20, v2h_power_kw: 7.4,
+  };
+  const v2hWork = simulate({ ...home, v2h_schedule: "workdays" });
+  const v2hPart = simulate({ ...home, v2h_schedule: "parttime" });
+  const v2hHome = simulate({ ...home, v2h_schedule: "home" });
+
+  assert.equal(v2hWork.battery.saving, 0, "zero stationary battery always gives zero stationary battery saving even with V2H");
+  assert.ok(v2hWork.v2h.saving > 50, `workdays V2H saves on weekends & late sun (${v2hWork.v2h.saving.toFixed(0)})`);
+  assert.ok(v2hPart.v2h.saving > v2hWork.v2h.saving, "part-time WFH catches more weekday solar than full office week");
+  assert.ok(v2hHome.v2h.saving > v2hPart.v2h.saving, "always-home V2H saves the most");
+  assert.ok(v2hHome.battery.selfSufficiencyPct > v2hHome.pv.selfSufficiencyPct + 25, "V2H strongly lifts self-sufficiency");
+
+  // Stationary battery on top of always-home V2H adds minimal extra saving (honest no-double-count)
+  const noV2hBat = simulate({ ...home, v2h_enabled: false, battery_kwh: 10 });
+  const withV2hBat = simulate({ ...home, v2h_schedule: "home", battery_kwh: 10 });
+  assert.ok(withV2hBat.battery.saving < noV2hBat.battery.saving * 0.25, "stationary battery adds little on top of always-home 20 kWh V2H");
+
+  // compareOptions suggests V2H for EV owners who haven't enabled it yet
+  const opts = compareOptions({ ...home, v2h_enabled: false });
+  assert.ok(opts.some((o) => o.id === "v2h"), "compareOptions includes V2H for EV owners");
+});
+
+test("second roof plane (pv2_kwp) and local_solar / local_temp weather arrays work cleanly", () => {
+  // Two-plane roof: 3 kWp East + 3 kWp West yields 6,000 kWh total and shifts morning/evening sun vs pure South
+  const south6 = simulate({ consumption_kwh: 3500, pv_kwp: 6, pv_orientation: "south", yield_kwh_per_kwp: 1000, battery_kwh: 0 });
+  const split6 = simulate({ consumption_kwh: 3500, pv_kwp: 3, pv_orientation: "east", pv2_kwp: 3, pv2_orientation: "west", yield_kwh_per_kwp: 1000, battery_kwh: 0 });
+  near(split6.pv.produced, 6000, 1, "two roof planes sum to exact total kWh");
+  near(split6.pv.capex, south6.pv.capex, 0.01, "two roof planes include both planes in solar capex");
+  assert.ok(split6.pv.selfConsumed > south6.pv.selfConsumed, "East + West split lifts direct self-consumption over pure South");
+
+  // Local irradiance & outdoor temperature arrays (8760 hourly values)
+  const localSolar = new Float64Array(8760);
+  const coldLocalT = new Float64Array(8760);
+  for (let d = 0; d < 365; d++) {
+    for (let h = 0; h < 24; h++) {
+      localSolar[d * 24 + h] = h >= 8 && h <= 16 ? 500 * Math.sin(Math.PI * (h - 7) / 10) : 0;
+      // Cold Jan/Feb snap (-6 °C) vs mild rest of year (14 °C)
+      coldLocalT[d * 24 + h] = d < 31 ? -6 : 14;
+    }
+  }
+  const dailyT = resolveLocalTemp(coldLocalT);
+  near(dailyT[0], -6, 0.01, "resolveLocalTemp averages hourly temperatures per day");
+  const rLoc = simulate({
+    consumption_kwh: 3500, pv_kwp: 4, yield_kwh_per_kwp: 1000, battery_kwh: 5,
+    heat_pump_kwh: 3500, local_solar: localSolar, local_temp: coldLocalT,
+  });
+  near(rLoc.pv.produced, 4000, 1, "local_solar normalises to exact annual PV yield");
+  // January must absorb a huge share of the heat-pump load due to the -6 °C local cold snap
+  const janLoad = rLoc.series.load.subarray(0, 31 * 96).reduce((a, b) => a + b, 0);
+  const julLoad = rLoc.series.load.subarray(181 * 96, 212 * 96).reduce((a, b) => a + b, 0);
+  assert.ok(janLoad > julLoad * 3, `local cold snap concentrates heat pump load in Jan (${janLoad.toFixed(0)} vs ${julLoad.toFixed(0)} kWh)`);
+});
+
+test("roof tilt angle shifts winter vs summer share and shading reduces annual output and low-angle sun", () => {
+  near(tiltSeasonFactor(172, 35), 1.0, 1e-9, "default 35° tilt is neutral");
+  assert.ok(tiltSeasonFactor(355, 55, "south") > 1.05, "steep 55° south roof boosts winter sun incidence");
+  assert.ok(tiltSeasonFactor(172, 55, "south") < 0.92, "steep 55° south roof lowers high summer noon incidence");
+  assert.ok(tiltSeasonFactor(355, 5, "south") < 0.85, "flat 5° roof reduces winter sun share");
+
+  const flatSun = buildYear({ consumption_kwh: 3500, pv_kwp: 4, yield_kwh_per_kwp: 1000, pv_tilt: 5 }).sun;
+  const steepSun = buildYear({ consumption_kwh: 3500, pv_kwp: 4, yield_kwh_per_kwp: 1000, pv_tilt: 60 }).sun;
+  near(flatSun.reduce((a, b) => a + b, 0), 4000, 0.1, "flat tilt conserves annual yield");
+  near(steepSun.reduce((a, b) => a + b, 0), 4000, 0.1, "steep tilt conserves annual yield");
+  const decFlat = flatSun.subarray(334 * 96, 365 * 96).reduce((a, b) => a + b, 0);
+  const decSteep = steepSun.subarray(334 * 96, 365 * 96).reduce((a, b) => a + b, 0);
+  assert.ok(decSteep > decFlat * 1.4, `steep roof yields much more in December (${decSteep.toFixed(0)} vs ${decFlat.toFixed(0)} kWh)`);
+
+  const unshaded = simulate({ consumption_kwh: 3500, pv_kwp: 4, yield_kwh_per_kwp: 1000, pv_shading_pct: 0, battery_kwh: 5 });
+  const shaded = simulate({ consumption_kwh: 3500, pv_kwp: 4, yield_kwh_per_kwp: 1000, pv_shading_pct: 20, battery_kwh: 5 });
+  near(shaded.pv.produced, 3200, 1, "20% shading cuts produced PV by 20%");
+  assert.ok(shaded.pv.saving < unshaded.pv.saving, "shading reduces solar savings");
+});
+
+test("pv_existing excludes already-owned solar panels from capex, payback, lifetime cashflow and compareOptions", () => {
+  const baseCfg = {
+    consumption_kwh: 11800, profile: "home", pv_kwp: 7.2, yield_kwh_per_kwp: 950,
+    battery_kwh: 10, import_price: 0.30, export_price: 0.08,
+    pv_cost_per_kwp: 1100, battery_cost_per_kwh: 600,
+    heat_pump_kwh: 3500, heat_pump_type: "all_electric", ev_kwh: 2500, ev_charging: "evening",
+  };
+  const buyingNew = simulate(baseCfg);
+  const owned = simulate({ ...baseCfg, pv_existing: true });
+
+  assert.equal(buyingNew.pvExisting, false);
+  assert.equal(owned.pvExisting, true);
+  // Physics and bills stay identical
+  near(owned.pv.produced, buyingNew.pv.produced, 1e-9, "same solar production");
+  near(owned.pv.cost, buyingNew.pv.cost, 1e-9, "same bill with solar");
+  near(owned.battery.cost, buyingNew.battery.cost, 1e-9, "same bill with battery");
+  near(owned.battery.saving, buyingNew.battery.saving, 1e-9, "same battery saving");
+
+  // Solar purchase price is excluded when panels are already owned
+  assert.equal(owned.pv.capex, 0);
+  assert.equal(owned.pv.paybackYears, null);
+  near(owned.battery.capex, 6000, 1e-9, "battery capex unchanged");
+  near(owned.battery.paybackTotalYears, owned.battery.paybackYears, 1e-9, "total payback equals storage-only payback");
+  assert.ok(buyingNew.pv.capex > 7000, "default pv_existing=false still counts solar capex");
+
+  // compareOptions omits solar panels when already owned
+  const optsNew = compareOptions(baseCfg);
+  const optsOwned = compareOptions({ ...baseCfg, pv_existing: true });
+  assert.ok(optsNew.some((o) => o.id === "solar"), "buying-new includes solar upgrade");
+  assert.ok(!optsOwned.some((o) => o.id === "solar"), "pv_existing omits solar upgrade");
+  assert.ok(optsOwned.some((o) => o.id === "battery"), "pv_existing still includes battery");
+
+  // projectLifetime total stream starts at -batCapex and matches battery stream (no sunk solar capex or sunk solar return)
+  const lpOwned = projectLifetime({ ...baseCfg, pv_existing: true }, owned);
+  near(lpOwned.pv.capex, 0, 1e-9, "lifetime pv capex is 0");
+  near(lpOwned.pv.netValue, 0, 1e-9, "lifetime pv netValue is 0");
+  near(lpOwned.total.capex, owned.battery.capex, 1e-9, "lifetime total capex equals battery capex");
+  near(lpOwned.total.cumulative[0], -owned.battery.capex, 1e-9, "lifetime total starts at -batCapex");
+  near(lpOwned.total.netValue, lpOwned.battery.netValue, 1e-9, "lifetime total net matches battery-only net");
+});
+
+test("projectLifetime subtracts annual maintenance and discounted inverter replacement at target year", () => {
+  const cfg = {
+    consumption_kwh: 4500, pv_kwp: 5, battery_kwh: 5, yield_kwh_per_kwp: 1000,
+    import_price: 0.35, export_price: 0.08, pv_cost_per_kwp: 1100, battery_cost_per_kwh: 600,
+    projection_years: 15, interest_pct: 0,
+  };
+  const base = projectLifetime(cfg);
+  const withOps = projectLifetime({
+    ...cfg,
+    annual_maintenance: 60,
+    inverter_replacement_cost: 1200,
+    inverter_replacement_year: 12,
+  });
+  // Exact 15-year difference at 0% discount: 15 * 60 + 1200 = 2100
+  near(base.total.netValue - withOps.total.netValue, 2100, 1e-6, "exact maintenance + year-12 replacement deduction");
+  // Year 11 has only 11 * 60 = 660 deducted; year 12 jumps by an extra 1200
+  near(base.total.cumulative[11] - withOps.total.cumulative[11], 660, 1e-6, "no replacement before year 12");
+  near(base.total.cumulative[12] - withOps.total.cumulative[12], 720 + 1200, 1e-6, "replacement incurred in year 12");
+  assert.ok(withOps.total.paybackYears > base.total.paybackYears, "lifecycle costs lengthen payback");
+  // Discounting applies to replacement cost when interest_pct > 0
+  const disc = projectLifetime({ ...cfg, interest_pct: 4, inverter_replacement_cost: 1200, inverter_replacement_year: 12 });
+  const discBase = projectLifetime({ ...cfg, interest_pct: 4 });
+  near(discBase.total.netValue - disc.total.netValue, 1200 / Math.pow(1.04, 12), 1e-6, "discounted inverter replacement");
+});

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Is a home battery worth it?</title>
+<style>
+:root{color-scheme:light dark}
+body{font:17px/1.5 system-ui,sans-serif;max-width:34rem;margin:0 auto;padding:24px 16px}
+label{display:block;margin-top:12px;font-weight:600}
+input,select{display:block;width:100%;box-sizing:border-box;font:inherit;padding:8px;margin-top:4px}
+details{margin-top:16px;padding:12px;border:1px solid;border-radius:10px}
+summary{cursor:pointer;font-weight:700}
+output{display:block;margin-top:24px;padding:16px;border:1px solid;border-left:5px solid;border-radius:10px}
+output[data-answer="yes"]{border-left-color:#2d6a4f}
+output[data-answer="maybe"]{border-left-color:#d49b1a}
+output[data-answer="no"]{border-left-color:#b8432f}
+.badge{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-bottom:8px}
+output[data-answer="yes"] .badge{background:#2d6a4f;color:#fff}
+output[data-answer="maybe"] .badge{background:#e9b530;color:#111}
+output[data-answer="no"] .badge{background:#b8432f;color:#fff}
+.sub{margin:6px 0 0;opacity:.85;font-size:15px}
+</style>
+</head>
+<body>
+<h1>Is a home battery worth it?</h1>
+<form id="form">
+  <label>Electricity use per year (kWh)<input name="consumption_kwh" type="number" min="0" value="3500"></label>
+  <label>Solar panels (kWp)<input name="pv_kwp" type="number" min="0" step="0.1" value="4"></label>
+  <label>Roof orientation<select name="pv_orientation"><option value="south">South (optimal)</option><option value="east_west">East–West</option><option value="flat">Flat roof</option><option value="west">West (afternoon)</option><option value="east">East (morning)</option></select></label>
+  <label>Solar yield per kWp per year (kWh)<input name="yield_kwh_per_kwp" type="number" min="0" value="950"></label>
+  <label>Price you pay per kWh<input name="import_price" type="number" min="0" step="0.01" value="0.30"></label>
+  <label>Price you get per exported kWh<input name="export_price" type="number" step="0.01" value="0.08"></label>
+  <label>Export / feed-in fee per kWh (optional)<input name="feed_in_fee" type="number" min="0" step="0.005" value="0"></label>
+  <label>Battery price per kWh, installed<input name="battery_cost_per_kwh" type="number" min="0" value="600"></label>
+  <label>Currency<select name="currency"></select></label>
+  <label>Subsidy / VAT refund (%)<input name="subsidy_pct" type="number" min="0" max="100" step="1" value="0"></label>
+  <details>
+    <summary>Extra appliances (optional)</summary>
+    <label>Heat pump (kWh/yr)<input name="heat_pump_kwh" type="number" min="0" step="100" value="0"></label>
+    <label>Heat pump type<select name="heat_pump_type"><option value="all_electric">All-electric</option><option value="smart">All-electric (smart / daytime boost)</option><option value="hybrid">Hybrid (gas below ~2°C)</option></select></label>
+    <label>Electric car (kWh/yr)<input name="ev_kwh" type="number" min="0" step="100" value="0"></label>
+    <label>EV charging<select name="ev_charging"><option value="evening">Evening (18–23h)</option><option value="night">Night (00–06h)</option><option value="daytime">Solar surplus (daytime)</option><option value="smart">Smart (cheapest hours)</option></select></label>
+    <label>Electric boiler (kWh/yr)<input name="boiler_kwh" type="number" min="0" step="100" value="0"></label>
+    <label>Boiler timing<select name="boiler_mode"><option value="standard">Morning / evening</option><option value="solar">Solar surplus diverter</option><option value="night">Night timer</option></select></label>
+    <label>Air conditioning (kWh/yr)<input name="ac_kwh" type="number" min="0" step="100" value="0"></label>
+    <label>Other appliance (kWh/yr)<input name="other_kwh" type="number" min="0" step="100" value="0"></label>
+  </details>
+</form>
+<output id="answer" for="form" aria-live="polite"></output>
+<script type="module">
+import { batteryVerdict, CURRENCIES } from "../sim/engine.js";
+
+const form = document.getElementById("form");
+const curSel = form.elements.currency;
+for (const c of CURRENCIES) {
+  const o = document.createElement("option");
+  o.value = c.symbol;
+  o.textContent = `${c.code} (${c.symbol}) — ${c.name}`;
+  curSel.appendChild(o);
+}
+const out = document.getElementById("answer");
+const TEXT = { yes: "Yes, a battery likely pays off.", maybe: "It is close.", no: "No, a battery probably does not pay off." };
+const fmt = (cur, n) => (n < 0 ? "−" : "+") + `${cur} ${Math.round(Math.abs(n)).toLocaleString("en-US")}`;
+
+function update() {
+  const input = Object.fromEntries([...new FormData(form)].map(([k, v]) => [k, ["currency", "pv_orientation", "heat_pump_type", "ev_charging", "boiler_mode"].includes(k) ? v : Number(v)]));
+  const v = batteryVerdict(input);
+  const cur = input.currency || "€";
+  out.dataset.answer = v.answer;
+  out.innerHTML = "";
+  const badge = document.createElement("span");
+  badge.className = "badge";
+  badge.textContent = v.answer;
+  const main = document.createElement("div");
+  main.style.fontWeight = "700";
+  main.textContent = v.saving <= 0
+    ? TEXT.no
+    : `${TEXT[v.answer]} Best size: ${v.kwh} kWh (saves about ${cur} ${Math.round(v.saving)}/yr, ${v.paybackYears.toFixed(1)} yr simple payback).`;
+  const sub = document.createElement("p");
+  sub.className = "sub";
+  sub.textContent = v.saving <= 0
+    ? "With these prices a battery adds little or nothing."
+    : `Over 12–15 years after net purchase (${cur} ${Math.round(v.capex)}), wear and interest: ${fmt(cur, v.low)} (cautious) · ${fmt(cur, v.expected)} (expected) · ${fmt(cur, v.high)} (favourable).`;
+  out.append(badge, main, sub);
+}
+form.addEventListener("input", update);
+form.addEventListener("submit", (e) => e.preventDefault());
+update();
+</script>
+</body>
+</html>

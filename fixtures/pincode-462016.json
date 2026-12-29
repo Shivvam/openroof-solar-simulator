@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "vintage": "2026-12-29",
+    "from": "2026-04-01",
+    "until": "2027-03-31",
+    "tier": 2,
+    "citation": "Synthetic fixture for Bhopal 462016",
+    "confidence": "MEDIUM"
+  },
+  "pincode": "462016",
+  "city": "Bhopal",
+  "district": "Bhopal",
+  "state": "MP",
+  "lat": 23.23,
+  "lon": 77.43,
+  "climate": "COMPOSITE",
+  "tier": "TIER_2",
+  "sunHours": 5.3,
+  "yieldPerKwp": 1520,
+  "soilingPct": 8,
+  "peakC": 44,
+  "discomIds": ["MPMKVVCL"],
+  "defaultDiscom": "MPMKVVCL",
+  "needsChoice": false,
+  "deemedKw": 10,
+  "meterFee": { "p1": 4000, "p3": 9000 },
+  "capexMult": 1.0,
+  "monthGhi": [4.6, 5.4, 6.2, 6.8, 6.9, 5.3, 3.8, 3.6, 4.7, 5.5, 4.9, 4.3],
+  "monthTempC": [18, 22, 28, 34, 38, 34, 28, 27, 27, 26, 22, 18]
+}

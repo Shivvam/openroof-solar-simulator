@@ -1,0 +1,546 @@
+// Smart-meter file parser: turns a CSV or Green Button XML export (15-min,
+// 30-min or hourly readings; energy or power; interval or cumulative meter
+// readings; HomeWizard/P1, Fluvius BE, NEM12 AU, Green Button XML US/CA,
+// Octopus UK/EU) into a full-year load array of 35,040 quarter-hour kWh values.
+// Pure functions, runs in the browser; the file never leaves the device.
+import { STEPS_PER_DAY, DAYS } from "./engine.js";
+
+const STEPS = STEPS_PER_DAY * DAYS; // 35,040
+const MONTH_START_DAY = [0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334];
+
+function validUtc(y, mo, d, h = 0, mi = 0, s = 0) {
+  if (mo < 1 || mo > 12 || d < 1 || d > 31 || h > 24 || mi > 59 || s > 59) return NaN;
+  if (h === 24 && (mi !== 0 || s !== 0)) return NaN;
+  const t = Date.UTC(y, mo - 1, d, h, mi, s);
+  const dt = new Date(t);
+  if (h < 24 && (dt.getUTCFullYear() !== y || dt.getUTCMonth() !== mo - 1 || dt.getUTCDate() !== d)) return NaN;
+  return t;
+}
+
+/** Parse a date-time string in the common export formats. Returns ms or NaN. */
+export function parseStamp(s, { mdFirst = false } = {}) {
+  s = String(s).trim().replace(/^"|"$/g, "");
+  if (!s) return NaN;
+  // ISO 8601 (with T or space, optional seconds and zone)
+  let m = s.match(/^(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{1,2}):(\d{2})(?::(\d{2}))?.*)?$/);
+  if (m) return validUtc(+m[1], +m[2], +m[3], +(m[4] || 0), +(m[5] || 0), +(m[6] || 0));
+  // European (dd-mm-yyyy) or US (mm/dd/yyyy when mdFirst is true)
+  m = s.match(/^(\d{1,2})[-/.](\d{1,2})[-/.](\d{4})(?:[T ,]+(\d{1,2}):(\d{2})(?::(\d{2}))?.*)?$/);
+  if (m) {
+    const day = mdFirst ? +m[2] : +m[1];
+    const month = mdFirst ? +m[1] : +m[2];
+    return validUtc(+m[3], month, day, +(m[4] || 0), +(m[5] || 0), +(m[6] || 0));
+  }
+  m = s.match(/^(\d{4})(\d{2})(\d{2})(\d{2})(\d{2})/); // yyyymmddhhmm
+  if (m) return validUtc(+m[1], +m[2], +m[3], +m[4], +m[5]);
+  if (!/[-/:T.]/.test(s) || /^-?[\d.,]+$/.test(s)) return NaN; // bare numbers are not dates
+  const t = Date.parse(s);
+  return Number.isFinite(t) ? t : NaN;
+}
+
+function toNumber(s, decimalComma = false) {
+  s = String(s).trim().replace(/^"|"$/g, "").replace(/\s/g, "");
+  if (!s) return NaN;
+  // 1.234,56 (European) vs 1,234.56 (US) vs 12,5 — "0,400" is ambiguous and follows the file-level hint
+  if (decimalComma && /^-?\d{1,3}(\.\d{3})+(,\d+)?$/.test(s)) s = s.replace(/\./g, "").replace(",", ".");
+  else if (!decimalComma && /^-?\d{1,3}(,\d{3})+(\.\d+)?$/.test(s)) s = s.replace(/,/g, "");
+  else if (/^-?\d+,\d+$/.test(s)) s = s.replace(",", ".");
+  const n = Number(s);
+  return Number.isFinite(n) ? n : NaN;
+}
+
+function splitCsvLine(line, d) {
+  const out = [];
+  let cur = "", inQuotes = false;
+  for (let i = 0; i < line.length; i++) {
+    const ch = line[i];
+    if (inQuotes) {
+      if (ch === '"') {
+        if (line[i + 1] === '"') { cur += '"'; i++; }
+        else inQuotes = false;
+      } else {
+        cur += ch;
+      }
+    } else if (ch === '"' && !cur.trim()) {
+      cur = "";
+      inQuotes = true;
+    } else if (ch === d) {
+      out.push(cur);
+      cur = "";
+    } else {
+      cur += ch;
+    }
+  }
+  out.push(cur);
+  return out;
+}
+
+function detectDelimiter(lines) {
+  const cands = [",", ";", "\t", "|"];
+  let best = ",", bestScore = -1;
+  for (const d of cands) {
+    const counts = lines.slice(0, 20).map((l) => splitCsvLine(l, d).length);
+    const mode = counts.sort((a, b) => a - b)[Math.floor(counts.length / 2)];
+    const score = mode > 1 ? mode * 10 - counts.filter((c) => c !== mode).length : -1;
+    if (score > bestScore) { bestScore = score; best = d; }
+  }
+  return best;
+}
+
+function unitFactor(header) {
+  const h = (header || "").toLowerCase();
+  if (/\bmwh\b/.test(h)) return { energy: true, k: 1000 };
+  if (/\bkwh\b/.test(h)) return { energy: true, k: 1 };
+  if (/\bwh\b/.test(h)) return { energy: true, k: 0.001 };
+  if (/\bkw\b/.test(h)) return { energy: false, k: 1 };
+  if (/\bw\b/.test(h) || /watt/.test(h)) return { energy: false, k: 0.001 };
+  return null; // unknown: decide from magnitudes
+}
+
+function medianInterval(readings, fallback = 15) {
+  const gaps = [];
+  for (let i = 1; i < Math.min(readings.length, 2000); i++) {
+    const g = (readings[i].t - readings[i - 1].t) / 60000;
+    if (g > 0 && g <= 1440) gaps.push(g);
+  }
+  if (!gaps.length) return fallback;
+  gaps.sort((a, b) => a - b);
+  return Math.round(gaps[Math.floor(gaps.length / 2)]);
+}
+
+/** Parse Australian AEMO NEM12 CSV (100/200/300 records, E* import & B* export registers). */
+function parseNem12(lines) {
+  const warnings = [];
+  const byTime = new Map();
+  let isImport = false, isExport = false, iv = 30, scale = 1, hasExport = false, foundInterval = 0;
+  for (const line of lines) {
+    const cols = splitCsvLine(line, ",");
+    const rec = (cols[0] || "").trim();
+    if (rec === "200") {
+      const suffix = (cols[4] || "").trim().toUpperCase();
+      const uom = (cols[7] || "kWh").trim().toLowerCase();
+      iv = Math.round(Number(cols[8]) || 30);
+      if (iv < 1 || iv > 1440) iv = 30;
+      if (!foundInterval) foundInterval = iv;
+      isImport = /^E\d/.test(suffix);
+      isExport = /^B\d/.test(suffix);
+      scale = uom === "wh" ? 0.001 : uom === "mwh" ? 1000 : uom === "kw" ? iv / 60 : uom === "w" ? iv / 60000 : 1;
+    } else if (rec === "300" && (isImport || isExport)) {
+      const m = (cols[1] || "").trim().match(/^(\d{4})(\d{2})(\d{2})$/);
+      if (!m) continue;
+      const dayStart = validUtc(+m[1], +m[2], +m[3], 0, 0);
+      if (Number.isNaN(dayStart)) continue;
+      const slots = Math.round(1440 / iv);
+      for (let s = 0; s < slots; s++) {
+        const raw = cols[2 + s];
+        if (raw === undefined) break;
+        const v = Number(raw.trim());
+        if (!Number.isFinite(v) || v < 0) continue;
+        const kwh = v * scale;
+        if (kwh >= 500) continue;
+        const t = dayStart + s * iv * 60000;
+        let o = byTime.get(t);
+        if (!o) { o = { t, kwh: 0, exp: 0, dt: iv }; byTime.set(t, o); }
+        if (isImport) o.kwh += kwh;
+        else { o.exp += kwh; if (kwh > 0) hasExport = true; }
+      }
+    }
+  }
+  const readings = [...byTime.values()].sort((a, b) => a.t - b.t);
+  if (readings.length < 10) throw new Error("NEM12 file contains fewer than 10 usable intervals.");
+  const interval = foundInterval || medianInterval(readings, 30);
+  if (!hasExport) for (const r of readings) delete r.exp;
+  return {
+    readings, interval, hasExport, multi: true, format: "nem12",
+    columns: { time: "NEM12", value: "NEM12 Import (E)", ...(hasExport ? { export: "NEM12 Export (B)" } : {}) },
+    warnings,
+  };
+}
+
+/** Parse North American Green Button ESPI XML (<IntervalReading> + <ReadingType>). */
+function parseGreenButtonXml(text) {
+  const warnings = [];
+  const tagVal = (chunk, name) => {
+    const m = chunk.match(new RegExp(`<(?:[\\w-]+:)?${name}\\b[^>]*>([^<]*)<\\/`, "i"));
+    return m ? m[1].trim() : null;
+  };
+  const linkHref = (chunk, rel) => {
+    const m = chunk.match(new RegExp(`<link\\b[^>]*\\brel=["']${rel}["'][^>]*\\bhref=["']([^"']+)["']`, "i"))
+      || chunk.match(new RegExp(`<link\\b[^>]*\\bhref=["']([^"']+)["'][^>]*\\brel=["']${rel}["']`, "i"));
+    return m ? m[1].trim() : null;
+  };
+  const parseRt = (chunk) => {
+    const mult = Number(tagVal(chunk, "powerOfTenMultiplier") ?? 0);
+    const uom = Number(tagVal(chunk, "uom") ?? 72); // 72 = Wh in ESPI
+    const flow = Number(tagVal(chunk, "flowDirection") ?? 1); // 1 = import, 19 = reverse/export
+    const commodity = Number(tagVal(chunk, "commodity") ?? 1); // 1 = electricity, 7 = gas
+    return {
+      mult: Number.isFinite(mult) ? mult : 0,
+      uom: Number.isFinite(uom) ? uom : 72,
+      isExport: flow === 19,
+      isGas: commodity === 7 || uom === 119 || uom === 169,
+    };
+  };
+  const entries = text.includes("<entry") ? text.split(/<entry\b[^>]*>/i).slice(1) : [text];
+  const rtByHref = new Map();
+  let defaultRt = { mult: 0, uom: 72, isExport: false, isGas: false };
+  for (const e of entries) {
+    if (/ReadingType\b/i.test(e)) {
+      const rt = parseRt(e);
+      const self = linkHref(e, "self");
+      if (self) rtByHref.set(self, rt);
+      if (!rt.isGas && !rt.isExport) defaultRt = rt;
+    }
+  }
+  const byTime = new Map();
+  let hasExport = false;
+  for (const e of entries) {
+    if (!/IntervalReading\b/i.test(e)) continue;
+    let rt = defaultRt;
+    if (/ReadingType\b/i.test(e)) {
+      rt = parseRt(e);
+    } else {
+      const up = linkHref(e, "up");
+      if (up) {
+        const upBase = up.replace(/\/IntervalBlock.*$/i, "");
+        for (const [href, cand] of rtByHref.entries()) {
+          if (href === up || up.includes(href) || href.includes(upBase)) { rt = cand; break; }
+        }
+      }
+      if (/reverse|export|generat/i.test(tagVal(e, "title") || "")) rt = { ...rt, isExport: true };
+    }
+    if (rt.isGas) continue;
+    const k = Math.pow(10, rt.mult) * (rt.uom === 72 ? 0.001 : 1);
+    let pos = 0;
+    const openRe = /<(?:[\w-]+:)?IntervalReading\b[^>]*>/gi;
+    const closeRe = /<\/(?:[\w-]+:)?IntervalReading>/gi;
+    while (true) {
+      openRe.lastIndex = pos;
+      const om = openRe.exec(e);
+      if (!om) break;
+      closeRe.lastIndex = om.index + om[0].length;
+      const cm = closeRe.exec(e);
+      if (!cm) break;
+      const block = e.slice(om.index, cm.index);
+      pos = cm.index + cm[0].length;
+      const startSec = Number(tagVal(block, "start"));
+      const durSec = Number(tagVal(block, "duration") ?? 900);
+      const val = Number(tagVal(block, "value"));
+      if (!Number.isFinite(startSec) || !Number.isFinite(val) || val < 0) continue;
+      const kwh = val * k;
+      if (kwh >= 500) continue;
+      const t = startSec * 1000;
+      const dt = Math.max(1, Math.round((Number.isFinite(durSec) && durSec > 0 ? durSec : 900) / 60));
+      let o = byTime.get(t);
+      if (!o) { o = { t, kwh: 0, exp: 0, dt }; byTime.set(t, o); }
+      if (rt.isExport) { o.exp += kwh; if (kwh > 0) hasExport = true; }
+      else o.kwh += kwh;
+    }
+  }
+  const readings = [...byTime.values()].sort((a, b) => a.t - b.t);
+  if (readings.length < 10) throw new Error("Green Button XML contains fewer than 10 usable readings.");
+  const interval = medianInterval(readings, 15);
+  if (!hasExport) for (const r of readings) delete r.exp;
+  return {
+    readings, interval, hasExport, multi: hasExport, format: "greenbutton",
+    columns: { time: "Green Button XML", value: "Green Button Import", ...(hasExport ? { export: "Green Button Export" } : {}) },
+    warnings,
+  };
+}
+
+/** Parse Belgian Fluvius pivoted CSV (Register = Afname Dag/Nacht, Injectie Dag/Nacht; Volume). */
+function parseFluvius(header, body, num) {
+  const findCol = (re) => header.findIndex((h) => re.test(h));
+  const regCol = findCol(/register|telwerk/i);
+  const volCol = findCol(/volume|waarde|value|hoeveelheid/i);
+  if (regCol < 0 || volCol < 0) return null;
+  const sample = body.slice(0, 80);
+  const looksFluvius = sample.some((r) => /afname|injectie|pr[eé]l[eè]vement|injection/i.test(r[regCol] || ""));
+  if (!looksFluvius) return null;
+
+  const dateCol = findCol(/van.*dat|start.*dat|^datum$|^date$/i);
+  const timeCol = findCol(/van.*tijd|start.*tijd|^tijd|^heure/i);
+  const typeCol = findCol(/metertype|energie|energy/i);
+  const unitCol = findCol(/eenheid|unit/i);
+  const dCol = dateCol >= 0 ? dateCol : 0;
+
+  const byTime = new Map();
+  let hasExport = false;
+  for (const r of body) {
+    if (typeCol >= 0 && /gas|aardgas/i.test(r[typeCol] || "")) continue;
+    const unitTxt = unitCol >= 0 ? (r[unitCol] || "").trim().toLowerCase() : "kwh";
+    if (/m3|m³/.test(unitTxt)) continue;
+    const scale = unitTxt === "wh" ? 0.001 : unitTxt === "mwh" ? 1000 : 1;
+    const stampStr = timeCol >= 0 && timeCol !== dCol ? `${r[dCol]} ${r[timeCol]}` : r[dCol];
+    const t = parseStamp(stampStr, { mdFirst: false });
+    const v = num(r[volCol]);
+    if (Number.isNaN(t) || Number.isNaN(v) || v < 0) continue;
+    const kwh = v * scale;
+    if (kwh >= 500) continue;
+    const reg = (r[regCol] || "").toLowerCase();
+    const isExp = /inject|terug|export/.test(reg);
+    const isImp = /afname|pr[eé]l[eè]v|import|verbruik/.test(reg);
+    if (!isExp && !isImp) continue;
+    let o = byTime.get(t);
+    if (!o) { o = { t, kwh: 0, exp: 0, dt: 15 }; byTime.set(t, o); }
+    if (isExp) { o.exp += kwh; if (kwh > 0) hasExport = true; }
+    else o.kwh += kwh;
+  }
+  const readings = [...byTime.values()].sort((a, b) => a.t - b.t);
+  if (readings.length < 10) throw new Error("Fluvius CSV contains fewer than 10 usable electricity readings.");
+  const interval = medianInterval(readings, 15);
+  for (const r of readings) r.dt = interval;
+  if (!hasExport) for (const r of readings) delete r.exp;
+  return {
+    readings, interval, hasExport, multi: true, format: "fluvius",
+    columns: { time: header[dCol] || "Fluvius", value: "Fluvius Afname", ...(hasExport ? { export: "Fluvius Injectie" } : {}) },
+    warnings: [],
+  };
+}
+
+/**
+ * Parse smart-meter CSV or Green Button XML text.
+ * Supports generic CSV, HomeWizard/P1, Fluvius (BE), NEM12 (AU), Green Button XML (US/CA) & Octopus (UK/EU).
+ * Returns { readings: [{t, kwh, exp?, dt}], interval (min), columns, warnings, format? }.
+ */
+export function parseCsv(text) {
+  const trimmed = String(text || "").replace(/^\uFEFF/, "").trim();
+  if (/^<\?xml\b|^<feed\b/i.test(trimmed) || /<(?:[\w-]+:)?IntervalReading\b/i.test(trimmed)) {
+    return parseGreenButtonXml(trimmed);
+  }
+  const warnings = [];
+  const lines = trimmed.split(/\r?\n/).map((l) => l.trim()).filter((l) => l && !l.startsWith("#"));
+  if (lines.length < 2) throw new Error("The file has fewer than 10 rows.");
+  if (/^100,NEM12\b/i.test(lines[0]) || (lines.some((l) => /^200,/.test(l)) && lines.some((l) => /^300,\d{8},/.test(l)))) {
+    return parseNem12(lines);
+  }
+  if (lines.length < 10) throw new Error("The file has fewer than 10 rows.");
+  const d = detectDelimiter(lines);
+  const rows = lines.map((l) => splitCsvLine(l, d));
+  // header = first row with a non-numeric, non-date cell
+  let headerIdx = -1;
+  for (let i = 0; i < Math.min(5, rows.length); i++) {
+    if (rows[i].some((c) => Number.isNaN(toNumber(c, true)) && Number.isNaN(toNumber(c, false)) && Number.isNaN(parseStamp(c)) && Number.isNaN(parseStamp(c, { mdFirst: true })))) { headerIdx = i; break; }
+  }
+  const header = headerIdx >= 0 ? rows[headerIdx].map((c) => c.trim().replace(/^"|"$/g, "")) : [];
+  const body = rows.slice(headerIdx + 1).filter((r) => r.length >= 2);
+  // decimal comma? semicolon files, or any value with a comma not followed by exactly three digits, or no dots at all among comma numbers
+  const flat = body.slice(0, 300).flat();
+  const dec = d === ";" || flat.some((c) => /^-?\d+,\d{1,2}$/.test(c.trim()) || /^-?\d+,\d{4,}$/.test(c.trim())) || (flat.some((c) => /^-?\d+,\d{3}$/.test(c.trim())) && !flat.some((c) => /^-?\d+\.\d+$/.test(c.trim())));
+  const num = (c) => toNumber(c, dec);
+  // Fluvius (Belgium) pivoted Register/Volume format
+  if (header.length >= 4) {
+    const fluvius = parseFluvius(header, body, num);
+    if (fluvius) return fluvius;
+  }
+  const ncol = Math.max(...body.slice(0, 50).map((r) => r.length));
+  // time column: the one that parses as a date most often; a separate date+time pair is merged
+  const sample = body.slice(0, 200), N = sample.length;
+  const stampScore = (ci) => sample.filter((r) => !Number.isNaN(parseStamp(r[ci] ?? "")) || !Number.isNaN(parseStamp(r[ci] ?? "", { mdFirst: true }))).length;
+  let tCol = -1, tBest = 0;
+  for (let ci = 0; ci < ncol; ci++) { const sc = stampScore(ci); if (sc > tBest) { tBest = sc; tCol = ci; } }
+  if (tCol < 0 || tBest < N * 0.5) throw new Error("No date/time column found. Expected something like 2026-03-01 14:15 or 01-03-2026 14:15.");
+  // Detect US mm/dd/yyyy vs European dd/mm/yyyy across the full file (default European when ambiguous)
+  let aGt12 = 0, bGt12 = 0;
+  const stride = Math.max(1, Math.floor(body.length / 1000));
+  for (let i = 0; i < body.length; i += stride) {
+    const m = String(body[i][tCol] ?? "").trim().match(/^(\d{1,2})[-/.](\d{1,2})[-/.](\d{4})\b/);
+    if (!m) continue;
+    if (+m[1] > 12) aGt12++;
+    if (+m[2] > 12) bGt12++;
+  }
+  const mdFirst = bGt12 > 0 && aGt12 === 0;
+  // date-only column followed by a time column (e.g. "Datum;Tijd;kWh")
+  let timeCol = -1;
+  if (tCol + 1 < ncol) {
+    const isDateOnly = sample.every((r) => /^\s*"?\d{1,2}[-/.]\d{1,2}[-/.]\d{4}"?\s*$|^\s*"?\d{4}-\d{2}-\d{2}"?\s*$/.test(r[tCol] ?? ""));
+    const nextIsTime = sample.every((r) => /^\s*"?\d{1,2}:\d{2}(:\d{2})?"?\s*$/.test(r[tCol + 1] ?? ""));
+    if (isDateOnly && nextIsTime) timeCol = tCol + 1;
+  }
+  // value columns. Named files: every import column is summed (e.g. HomeWizard "Import T1 kWh" +
+  // "Import T2 kWh" = normal + off-peak tariff) and every export column is kept apart, so a home
+  // that already has solar keeps both sides of its meter. Unnamed files: the single best column.
+  const numScore = (ci) => sample.filter((r) => !Number.isNaN(num(r[ci] ?? ""))).length;
+  const pref = /kwh|consum|import|verbruik|afname|pr[eé]l[eè]v|levering|bezug|consommation|consumo|usage|energy|value|wh\b|\bkw\b/i;
+  const anti = /export|terug|einspeis|inject|generat|product|solar|pv|feed|teruglever|return/i;
+  const skip = /max|\bl[123]\b|volt|amp|current|gas|m3|m³|price|prijs|preis|prix|cost|kosten|estimat|valid|status|qualit|flag/i; // phase peaks, voltage, gas, prices, flags
+  const numeric = [];
+  for (let ci = 0; ci < ncol; ci++) if (ci !== tCol && ci !== timeCol && numScore(ci) >= N * 0.5) numeric.push(ci);
+  // grid export only; solar *production* columns (inverter data) are not export and are left out
+  const exportRe = /export|terug|einspeis|inject|feed|return/i, productionRe = /generat|product|solar|\bpv\b|opwek|erzeug/i;
+  const named = (re) => numeric.filter((ci) => header[ci] && !skip.test(header[ci]) && !productionRe.test(header[ci]) && re.test(header[ci]));
+  const expCols = named(exportRe);
+  let impCols = named(pref).filter((ci) => !expCols.includes(ci) && !anti.test(header[ci]));
+  if (!impCols.length) {
+    let vCol = -1, vBest = -1;
+    for (const ci of numeric) {
+      if (header[ci] && skip.test(header[ci])) continue;
+      let sc = numScore(ci);
+      if (header[ci] && anti.test(header[ci])) sc -= 2000;
+      if (sc > vBest) { vBest = sc; vCol = ci; }
+    }
+    if (vCol < 0 || vBest < 0) throw new Error("No numeric consumption column found.");
+    impCols = [vCol];
+  }
+  const multi = impCols.length > 1 || expCols.length > 0;
+  let interval = 0, negatives = 0;
+
+  // one column → interval energies in kWh
+  function series(ci) {
+    let pts = [];
+    for (const r of body) {
+      const t = parseStamp(timeCol >= 0 ? `${r[tCol]} ${r[timeCol]}` : r[tCol], { mdFirst });
+      const v = num(r[ci]);
+      if (Number.isNaN(t) || Number.isNaN(v)) continue;
+      pts.push({ t, v });
+    }
+    pts.sort((a, b) => a.t - b.t);
+    pts = pts.filter((p, i) => i === 0 || p.t !== pts[i - 1].t); // drop duplicates
+    if (pts.length < 10) throw new Error("Fewer than 10 usable readings.");
+    // interval from the median gap
+    const gaps = [];
+    for (let i = 1; i < Math.min(pts.length, 2000); i++) gaps.push((pts[i].t - pts[i - 1].t) / 60000);
+    gaps.sort((a, b) => a - b);
+    const iv = Math.round(gaps[Math.floor(gaps.length / 2)]);
+    if (!(iv >= 1 && iv <= 1440)) throw new Error("Could not determine the reading interval.");
+    if (!interval) interval = iv;
+    // cumulative meter readings? (never decreasing, rising over the file, not a tiny interval ramp)
+    let increasing = 0;
+    for (let i = 1; i < pts.length; i++) if (pts[i].v >= pts[i - 1].v) increasing++;
+    const span = pts[pts.length - 1].v - pts[0].v;
+    const cumulative = pts[0].v >= 0 && increasing > (pts.length - 1) * 0.995 && span > 0
+      && (pts[0].v > 50 || pts[pts.length - 1].v > 50 || (pts.length >= 96 && span > 1));
+    const unit = unitFactor(header[ci]);
+    let out = [];
+    if (cumulative) {
+      const k = unit ? unit.k : pts[pts.length - 1].v - pts[0].v > 200000 ? 0.001 : 1; // Wh vs kWh counters
+      for (let i = 1; i < pts.length; i++) out.push({ t: pts[i - 1].t, kwh: (pts[i].v - pts[i - 1].v) * k, dt: (pts[i].t - pts[i - 1].t) / 60000 });
+      warnings.push("Cumulative meter readings detected; differences between readings were used.");
+    } else {
+      // energy per interval, or average power
+      let energy = unit ? unit.energy : true, k = unit ? unit.k : 1;
+      if (!unit) {
+        // values above 50 at the 90th percentile look like watts, not kWh per interval
+        const typical = pts.map((p) => p.v).sort((a, b) => a - b)[Math.floor(pts.length * 0.9)];
+        if (typical > 50) { energy = false; k = 0.001; warnings.push("Values look like watts; converted to kWh."); }
+      }
+      for (const p of pts) out.push({ t: p.t, kwh: energy ? p.v * k : (p.v * k * iv) / 60, dt: iv });
+    }
+    negatives += pts.filter((p) => p.v < 0).length / pts.length;
+    return out.filter((r) => r.kwh >= 0 && r.kwh < 500);
+  }
+  // sum columns per timestamp
+  function summed(cols) {
+    const by = new Map();
+    for (const ci of cols) for (const r of series(ci)) {
+      const o = by.get(r.t);
+      if (o) o.kwh += r.kwh; else by.set(r.t, { ...r });
+    }
+    return [...by.values()].sort((a, b) => a.t - b.t);
+  }
+  const readings = summed(impCols);
+  if (expCols.length) {
+    const exp = new Map(summed(expCols).map((r) => [r.t, r.kwh]));
+    for (const r of readings) r.exp = exp.get(r.t) || 0;
+  }
+  if (interval > 60) warnings.push(`Readings are every ${interval} minutes; the simulator works best with 15 or 60 minute data.`);
+  if (!expCols.length && negatives > 0.05) warnings.push("Some readings are negative (export). Only consumption from the grid is used; if you already have solar, your real use is higher than shown.");
+  const names = (cols) => cols.map((ci) => header[ci] || `column ${ci + 1}`).join(" + ");
+  return {
+    readings, interval, hasExport: expCols.length > 0, multi,
+    columns: { time: header[tCol] || `column ${tCol + 1}`, value: names(impCols), ...(expCols.length ? { export: names(expCols) } : {}) },
+    warnings: [...new Set(warnings)],
+  };
+}
+
+/**
+ * Build the engine's 35,040-step load array from readings.
+ * Full year of data (≥ 330 days): resampled day by day, aligned to 1 January of the data year.
+ * Shorter: an average weekday/weekend shape from the data, spread over the
+ * engine's seasonal curve and scaled to the annualised total.
+ */
+export function toYear(readings, { key = "kwh", fillFrom = null } = {}) {
+  const val = (r) => r[key] || 0;
+  if (!readings.length) throw new Error("No readings.");
+  const t0 = readings[0].t, t1 = readings[readings.length - 1].t + readings[readings.length - 1].dt * 60000;
+  const days = (t1 - t0) / 86400000;
+  const total = readings.reduce((a, r) => a + val(r), 0);
+  const out = new Float64Array(STEPS);
+  if (days >= 330) {
+    // place each reading into quarter-hour buckets of a standard 365-day year
+    // (29 Feb folded into 28 Feb; overlapping years averaged per calendar slot)
+    const lastDate = new Int32Array(STEPS).fill(-2147483648);
+    const slotHits = new Uint16Array(STEPS);
+    for (const r of readings) {
+      const steps = Math.max(1, Math.round(r.dt / 15));
+      const per = val(r) / steps;
+      for (let s = 0; s < steps; s++) {
+        const ms = r.t + s * 15 * 60000;
+        const dt = new Date(ms);
+        const mo = dt.getUTCMonth();
+        const dom = mo === 1 && dt.getUTCDate() === 29 ? 28 : dt.getUTCDate();
+        const doy = MONTH_START_DAY[mo] + (dom - 1);
+        const q = dt.getUTCHours() * 4 + Math.floor(dt.getUTCMinutes() / 15);
+        const idx = doy * STEPS_PER_DAY + q;
+        const absDay = Math.floor(ms / 86400000);
+        if (lastDate[idx] !== absDay) { lastDate[idx] = absDay; slotHits[idx]++; }
+        out[idx] += per;
+      }
+    }
+    for (let i = 0; i < STEPS; i++) if (slotHits[i] > 1) out[i] /= slotHits[i];
+    // fill small gaps (empty days) with the mean day
+    const dayTot = [];
+    for (let d = 0; d < DAYS; d++) { let s = 0; for (let i = 0; i < 96; i++) s += out[d * 96 + i]; dayTot.push(s); }
+    const nonEmpty = dayTot.filter((x) => x > 0.01);
+    const mean = nonEmpty.reduce((a, b) => a + b, 0) / Math.max(1, nonEmpty.length);
+    // export legitimately has empty (winter) days: a second series reuses the first one's gaps (fillFrom)
+    const fills = fillFrom || [];
+    if (!fillFrom) for (let d = 0; d < DAYS; d++) if (dayTot[d] <= 0.01) fills.push([d, (d + 7) % DAYS]);
+    for (const [d, src] of fills) for (let i = 0; i < 96; i++) out[d * 96 + i] = out[src * 96 + i] || (fillFrom ? 0 : mean / 96);
+    return { load: out, days: Math.round(days), kwhYear: out.reduce((a, b) => a + b, 0), mode: "full", filledDays: fills.length, fillFrom: fills };
+  }
+  // short span: average shapes
+  const wk = new Float64Array(96), we = new Float64Array(96); let nwk = 0, nwe = 0;
+  const dayOf = new Map();
+  for (const r of readings) {
+    const d = Math.floor((r.t - t0) / 86400000); const key = d;
+    if (!dayOf.has(key)) dayOf.set(key, { arr: new Float64Array(96), weekend: [0, 6].includes(new Date(r.t).getUTCDay()) });
+    const rec = dayOf.get(key);
+    const steps = Math.max(1, Math.round(r.dt / 15)), per = val(r) / steps;
+    for (let s = 0; s < steps; s++) { const ms = r.t + s * 15 * 60000; const q = Math.floor(((ms % 86400000) + 86400000) % 86400000 / (15 * 60000)); rec.arr[q] += per; }
+  }
+  for (const rec of dayOf.values()) { const tot = rec.arr.reduce((a, b) => a + b, 0); if (tot < 0.05) continue; if (rec.weekend) { for (let i = 0; i < 96; i++) we[i] += rec.arr[i]; nwe++; } else { for (let i = 0; i < 96; i++) wk[i] += rec.arr[i]; nwk++; } }
+  if (!nwk && !nwe) throw new Error("No complete days in the data.");
+  if (!nwk) { wk.set(we); nwk = nwe; } if (!nwe) { we.set(wk); nwe = nwk; }
+  for (let i = 0; i < 96; i++) { wk[i] /= nwk; we[i] /= nwe; }
+  const perDay = total / Math.max(1, dayOf.size);
+  // seasonal curve as in the engine (more in winter), scaled so the year matches perDay × 365 after accounting for season of the sample
+  const season = (d) => 1 + 0.15 * Math.cos((2 * Math.PI * (d - 10)) / DAYS);
+  const sampleDay = Math.floor((new Date(t0).getTime() - Date.UTC(new Date(t0).getUTCFullYear(), 0, 1)) / 86400000);
+  const sampleSeason = season((sampleDay + Math.floor(days / 2)) % DAYS);
+  for (let d = 0; d < DAYS; d++) {
+    const weekend = (d + 3) % 7 >= 5, shape = weekend ? we : wk;
+    const f = season(d) / sampleSeason;
+    for (let i = 0; i < 96; i++) out[d * 96 + i] = shape[i] * f;
+  }
+  return { load: out, days: Math.round(days), kwhYear: out.reduce((a, b) => a + b, 0), mode: "shape", perDay };
+}
+
+/** One call: CSV text → engine input pieces + a human summary. */
+export function importMeterCsv(text) {
+  const parsed = parseCsv(text);
+  const year = toYear(parsed.readings);
+  const warnings = parsed.warnings.slice();
+  let exportYear = null;
+  if (parsed.hasExport) {
+    // A home with solar: the export side is kept as measured. It needs a full year, because solar
+    // surplus follows the seasons far more than consumption does.
+    if (year.mode === "full") exportYear = toYear(parsed.readings, { key: "exp", fillFrom: year.fillFrom });
+    else warnings.push("Export to the grid needs a full year of data; with a shorter file only your consumption from the grid is used.");
+  }
+  return {
+    ...year, interval: parsed.interval, columns: parsed.columns, warnings, readings: parsed.readings.length,
+    ...(parsed.format ? { format: parsed.format } : {}),
+    ...(exportYear ? { export: exportYear.load, exportKwhYear: exportYear.kwhYear } : {}),
+  };
+}
