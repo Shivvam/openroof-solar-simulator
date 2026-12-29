@@ -21,6 +21,25 @@ importers:
         specifier: ^2.1.0
         version: 2.1.9(@types/node@22.20.8)
 
+  apps/web-nextjs:
+    dependencies:
+      '@india-solar/engine':
+        specifier: workspace:*
+        version: link:../../packages/engine-india
+      '@india-solar/proposal-pdf':
+        specifier: workspace:*
+        version: link:../../packages/proposal-pdf
+      '@india-solar/seo-gates':
+        specifier: workspace:*
+        version: link:../../packages/seo-gates
+      react:
+        specifier: ^18.3.1
+        version: 18.3.1
+    devDependencies:
+      '@types/react':
+        specifier: ^18.3.12
+        version: 18.3.33
+
   packages/data-pipeline:
     dependencies:
       '@india-solar/engine':
@@ -51,6 +70,12 @@ importers:
       '@types/react':
         specifier: ^18.3.12
         version: 18.3.33
+
+  packages/seo-gates:
+    dependencies:
+      '@india-solar/engine':
+        specifier: workspace:*
+        version: link:../engine-india
 
 packages:
 
