@@ -9,3 +9,4 @@ export * from "./battery/indiaBatteryDispatch.js";
 export * from "./billing/indiaBillingEngine.js";
 export * from "./finance/indiaCashflowEngine.js";
 export * from "./compare/compareIndiaScenarios.js";
+export * from "./proposal/indiaProposalEngine.js";

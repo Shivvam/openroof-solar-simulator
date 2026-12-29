@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "vintage": "2026-12-29",
+    "from": "2026-04-01",
+    "until": "2027-03-31",
+    "tier": 2,
+    "citation": "BLOCKED: Verify MPMKVVCL FY26-27 final tariff order (MPERC)",
+    "confidence": "LOW"
+  },
+  "id": "MPMKVVCL",
+  "state": "MP",
+  "regulator": "MPERC",
+  "tariffRef": "MPERC-FIXTURE-2026-27",
+  "status": "BLOCKED",
+  "cycle": "MONTHLY",
+  "fixed": { "p1": 120, "p3": 250 },
+  "slabs": [
+    { "from": 0, "to": 100, "rate": 4.5 },
+    { "from": 100, "to": 300, "rate": 6.8 },
+    { "from": 300, "to": null, "rate": 8.2 }
+  ],
+  "fppa": 0.15,
+  "dutyPct": 9,
+  "metering": {
+    "domestic": "NET",
+    "ci": "NET_BILLING",
+    "settlement": "ANNUAL",
+    "capRule": "sanctionedKw",
+    "deemedKw": 10,
+    "dtCapPct": 80,
+    "exportRate": 3.2,
+    "meterFee": { "p1": 4000, "p3": 9000 },
+    "vnm": false
+  }
+}

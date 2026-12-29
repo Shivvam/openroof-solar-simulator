@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "vintage": "2026-12-29",
+    "from": "2026-04-01",
+    "until": "2027-03-31",
+    "tier": 1,
+    "citation": "BLOCKED: Confirm live PM Surya Ghar portal orders before production (values inherited from ref/constants.json)",
+    "confidence": "MEDIUM"
+  },
+  "endDate": { "value": "2027-03-31", "citation": "MNRE PM Surya Ghar operational guidelines" },
+  "applicationCap": { "value": 10000000, "citation": "MNRE PM Surya Ghar 1 crore household target" },
+  "pauseWindow": { "from": "2026-12-18", "until": "2027-01-04T16:00:00+05:30", "citation": "pmsuryaghar.gov.in notice (confirm Tier-1)" },
+  "extension": { "ordered": false, "until": null, "citation": "No gazetted extension recorded as of 2026-12-29" }
+}
