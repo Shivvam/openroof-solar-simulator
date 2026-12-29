@@ -6,3 +6,6 @@ export * from "./pv/indiaPvModel.js";
 export * from "./billing/slabMath.js";
 export * from "./load/indiaLoadModel.js";
 export * from "./battery/indiaBatteryDispatch.js";
+export * from "./billing/indiaBillingEngine.js";
+export * from "./finance/indiaCashflowEngine.js";
+export * from "./compare/compareIndiaScenarios.js";

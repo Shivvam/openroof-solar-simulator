@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "vintage": "2026-12-29",
+    "from": "2026-04-01",
+    "until": "2027-03-31",
+    "tier": 3,
+    "citation": "BLOCKED: Confirm OEM datasheet Voc/Vmp & MPPT windows (reference values)",
+    "confidence": "LOW"
+  },
+  "modules": {
+    "400": { "voc": 37.2, "vmp": 31.1, "glassSqm": 1.95 },
+    "540": { "voc": 49.5, "vmp": 41.6, "glassSqm": 2.58 },
+    "550": { "voc": 49.9, "vmp": 42.0, "glassSqm": 2.58 },
+    "600": { "voc": 51.8, "vmp": 43.4, "glassSqm": 2.7 },
+    "610": { "voc": 52.1, "vmp": 43.8, "glassSqm": 2.7 }
+  },
+  "inverters": [
+    { "kva": 3, "maxVdc": 550, "mpptMinVdc": 100, "mpptMaxVdc": 500, "mppts": 1 },
+    { "kva": 5, "maxVdc": 600, "mpptMinVdc": 120, "mpptMaxVdc": 550, "mppts": 2 },
+    { "kva": 8, "maxVdc": 1000, "mpptMinVdc": 160, "mpptMaxVdc": 850, "mppts": 2 },
+    { "kva": 10, "maxVdc": 1000, "mpptMinVdc": 200, "mpptMaxVdc": 850, "mppts": 2 },
+    { "kva": 20, "maxVdc": 1100, "mpptMinVdc": 200, "mpptMaxVdc": 950, "mppts": 2 },
+    { "kva": 50, "maxVdc": 1100, "mpptMinVdc": 200, "mpptMaxVdc": 1000, "mppts": 4 }
+  ]
+}
