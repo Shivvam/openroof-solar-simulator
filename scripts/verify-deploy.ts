@@ -1,6 +1,6 @@
 /**
- * Live deployment checks (not run in offline pnpm gate).
- * Run with: DEPLOY_URL=https://your-domain pnpm verify:deploy
+ * Live deployment checks (not run in offline npm gate).
+ * Run with: DEPLOY_URL=https://your-domain npm run verify:deploy
  */
 const url = process.env.DEPLOY_URL;
 if (!url) {

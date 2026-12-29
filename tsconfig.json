@@ -1,19 +1,26 @@
 {
   "extends": "./tsconfig.base.json",
   "compilerOptions": {
-    "jsx": "react-jsx",
-    "lib": ["ES2022", "DOM", "DOM.Iterable"]
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "preserve",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "allowJs": true,
+    "incremental": true,
+    "isolatedModules": true,
+    "plugins": [{ "name": "next" }]
   },
   "include": [
+    "next-env.d.ts",
+    ".next/types/**/*.ts",
     "scripts/**/*.ts",
     "tests/**/*.ts",
     "packages/*/src/**/*.ts",
     "packages/*/src/**/*.tsx",
     "packages/*/test/**/*.ts",
     "packages/*/test/**/*.tsx",
-    "apps/web-nextjs/src/**/*.ts",
-    "apps/web-nextjs/src/**/*.tsx",
-    "apps/web-nextjs/test/**/*.ts"
+    "src/**/*.ts",
+    "src/**/*.tsx"
   ],
   "exclude": ["node_modules", "vendor", ".next", "dist"]
 }

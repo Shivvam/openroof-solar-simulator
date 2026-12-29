@@ -40,8 +40,8 @@ export function runGate(arg: string) {
   const ids = extractPhaseIds(phase);
 
   console.log(`[gate] P0..P${phase}: requiring ${ids.length} test IDs`);
-  execSync("pnpm typecheck", { stdio: "inherit" });
-  execSync("pnpm lint", { stdio: "inherit" });
+  execSync("npm run typecheck", { stdio: "inherit" });
+  execSync("npm run lint", { stdio: "inherit" });
 
   const tmpReport = path.join(ROOT, ".gate-report.json");
   if (fs.existsSync(tmpReport)) fs.unlinkSync(tmpReport);

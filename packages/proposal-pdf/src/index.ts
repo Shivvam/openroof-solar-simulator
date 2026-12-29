@@ -1,5 +1,5 @@
 import React from "react";
-import { Document, Page, Text, View, StyleSheet, renderToBuffer } from "@react-pdf/renderer";
+import { Document, Page, Text, View, StyleSheet, renderToBuffer, type DocumentProps } from "@react-pdf/renderer";
 import { ENGINEERING_DISCLAIMER, type Output } from "@india-solar/engine";
 
 const styles = StyleSheet.create({
@@ -98,9 +98,9 @@ export function EngineerPackDoc({ output }: { output: Output }) {
 }
 
 export async function generateSalesPdf(output: Output, brand?: BrandOpts): Promise<Buffer> {
-  return renderToBuffer(h(SalesPackDoc, { output, brand }) as unknown as React.ReactElement);
+  return renderToBuffer(h(SalesPackDoc, { output, brand }) as unknown as React.ReactElement<DocumentProps>);
 }
 
 export async function generateEngineerPdf(output: Output): Promise<Buffer> {
-  return renderToBuffer(h(EngineerPackDoc, { output }) as unknown as React.ReactElement);
+  return renderToBuffer(h(EngineerPackDoc, { output }) as unknown as React.ReactElement<DocumentProps>);
 }

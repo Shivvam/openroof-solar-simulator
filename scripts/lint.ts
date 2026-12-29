@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const ROOT = process.cwd();
-const SCAN_DIRS = ["packages", "apps", "scripts"];
+const SCAN_DIRS = ["packages", "src", "scripts"];
 const MAX_LINES = 300;
 const BANNED_IN_ENGINE = [/\bwindow\b/, /\bdocument\b/, /\bfetch\s*\(/, /node:fs/, /Date\.now\s*\(/, /Math\.random\s*\(/];
 const errors: string[] = [];

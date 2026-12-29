@@ -13,6 +13,7 @@
     "noEmit": true,
     "baseUrl": ".",
     "paths": {
+      "@/*": ["src/*"],
       "@india-solar/engine": ["packages/engine-india/src/index.ts"],
       "@india-solar/proposal-pdf": ["packages/proposal-pdf/src/index.ts"],
       "@india-solar/seo-gates": ["packages/seo-gates/src/index.ts"],

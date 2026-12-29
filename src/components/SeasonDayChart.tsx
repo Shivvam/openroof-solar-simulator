@@ -1,0 +1,115 @@
+"use client";
+import React, { useState } from "react";
+import type { HourPoint, RichSimulationResult } from "@india-solar/engine";
+
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+function polyline(pts: HourPoint[], key: "pvKw" | "loadKw" | "expKw" | "impKw", maxKw: number, w: number, h: number, pad: number) {
+  return pts
+    .map((p, i) => {
+      const x = pad + (i / 23) * (w - pad * 2);
+      const y = h - pad - (Math.max(0, p[key]) / maxKw) * (h - pad * 2);
+      return `${x.toFixed(1)},${y.toFixed(1)}`;
+    })
+    .join(" ");
+}
+
+export function SeasonDayChart({ seasons }: { seasons: RichSimulationResult["seasons"] }) {
+  const [tab, setTab] = useState<"summer" | "monsoon" | "winter">("summer");
+  const cur = seasons[tab];
+  const maxKw = Math.max(
+    1,
+    ...cur.points.map((p) => Math.max(p.pvKw, p.loadKw, p.impKw, p.expKw)),
+  );
+  const w = 640, h = 210, pad = 28;
+
+  return (
+    <div className="card">
+      <div className="row-between mb-1">
+        <h3 style={{ margin: 0 }}>3-Season Indian Day Profile</h3>
+        <div className="row-wrap">
+          {(["summer", "monsoon", "winter"] as const).map((k) => (
+            <button
+              key={k}
+              type="button"
+              className={`btn btn-sm ${tab === k ? "btn-active" : ""}`}
+              onClick={() => setTab(k)}
+            >
+              {k === "summer" ? "Apr–May" : k === "monsoon" ? "Jul–Aug" : "Dec–Jan"}
+            </button>
+          ))}
+        </div>
+      </div>
+      <p className="small muted" style={{ marginTop: 0 }}>{cur.label} — hourly average kW (IST, 15-min simulation).</p>
+      <svg viewBox={`0 0 ${w} ${h}`} style={{ width: "100%", height: "auto" }} role="img" aria-label={`Day profile chart for ${cur.label}`}>
+        <line x1={pad} y1={h - pad} x2={w - pad} y2={h - pad} stroke="#cbd5e1" />
+        <line x1={pad} y1={pad} x2={pad} y2={h - pad} stroke="#cbd5e1" />
+        <text x={pad - 4} y={pad + 4} textAnchor="end" fontSize={10} fill="#64748b">{maxKw.toFixed(1)}</text>
+        <text x={pad - 4} y={h - pad} textAnchor="end" fontSize={10} fill="#64748b">0</text>
+        {[0, 6, 12, 18, 23].map((hr) => (
+          <text key={hr} x={pad + (hr / 23) * (w - pad * 2)} y={h - 10} textAnchor="middle" fontSize={10} fill="#64748b">
+            {String(hr).padStart(2, "0")}:00
+          </text>
+        ))}
+        <polyline fill="none" stroke="#d97706" strokeWidth={2.5} points={polyline(cur.points, "pvKw", maxKw, w, h, pad)} />
+        <polyline fill="none" stroke="#1d4ed8" strokeWidth={2.2} points={polyline(cur.points, "loadKw", maxKw, w, h, pad)} />
+        <polyline fill="none" stroke="#059669" strokeWidth={1.6} strokeDasharray="4 3" points={polyline(cur.points, "expKw", maxKw, w, h, pad)} />
+        <polyline fill="none" stroke="#dc2626" strokeWidth={1.4} strokeDasharray="3 3" points={polyline(cur.points, "impKw", maxKw, w, h, pad)} />
+      </svg>
+      <div className="row-wrap small muted mt-1">
+        <span style={{ color: "#d97706" }}>● PV Solar</span>
+        <span style={{ color: "#1d4ed8" }}>● Load</span>
+        <span style={{ color: "#059669" }}>-- Export</span>
+        <span style={{ color: "#dc2626" }}>-- Grid Import</span>
+      </div>
+    </div>
+  );
+}
+
+export function MonthlyGenChart({ monthKwh }: { monthKwh: number[] }) {
+  const max = Math.max(1, ...monthKwh);
+  return (
+    <div className="card">
+      <h3 style={{ marginTop: 0 }}>Monthly Generation (kWh)</h3>
+      <div className="stack" style={{ gap: 6 }}>
+        {monthKwh.map((kwh, idx) => (
+          <div className="bar-row" key={MONTHS[idx]}>
+            <span>{MONTHS[idx]}</span>
+            <div className="bar-track">
+              <div className="bar-fill" style={{ width: `${(kwh / max) * 100}%`, background: "#f59e0b" }} />
+            </div>
+            <span style={{ textAlign: "right", fontVariantNumeric: "tabular-nums" }}>{kwh}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export function LossWaterfall({ lossPct }: { lossPct: RichSimulationResult["output"]["generation"]["lossPct"] }) {
+  const items = [
+    { label: "Temp", pct: lossPct.temperature, color: "#ef4444" },
+    { label: "Soiling", pct: lossPct.soiling, color: "#f97316" },
+    { label: "Shading", pct: lossPct.shading, color: "#eab308" },
+    { label: "Wiring", pct: lossPct.wiring, color: "#64748b" },
+    { label: "Inverter", pct: lossPct.inverter, color: "#3b82f6" },
+    { label: "Outage", pct: lossPct.outage, color: "#7c3aed" },
+  ];
+  const max = Math.max(10, ...items.map((x) => x.pct));
+  return (
+    <div className="card">
+      <h3 style={{ marginTop: 0 }}>Loss Waterfall (%)</h3>
+      <div className="stack" style={{ gap: 6 }}>
+        {items.map((it) => (
+          <div className="bar-row" key={it.label}>
+            <span>{it.label}</span>
+            <div className="bar-track">
+              <div className="bar-fill" style={{ width: `${Math.min(100, (it.pct / max) * 100)}%`, background: it.color }} />
+            </div>
+            <span style={{ textAlign: "right", fontVariantNumeric: "tabular-nums" }}>{it.pct.toFixed(1)}%</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
