@@ -35,22 +35,30 @@ export async function GET(req: Request, ctx: { params: Promise<{ id: string }> }
   if (!pin || !pack) return Response.json({ error: "UNKNOWN_LOCATION_OR_DISCOM" }, { status: 404 });
   if (!hasCompleteDiscomTariff(pack)) return Response.json({ error: "DISCOM_TARIFF_UNAVAILABLE", discomId: pack.id }, { status: 422 });
 
-  const output = buildIndiaProposal({ input: parsed.data, pack, pincode: pin });
-  const brand = {
-    company: parsed.data.epc?.company,
-    rep: parsed.data.epc?.rep,
-    customer: parsed.data.epc?.customer?.trim() || undefined,
-  };
-  const pdf = packType === "engineer"
-    ? await generateEngineerPdf(output, brand)
-    : await generateSalesPdf(output, brand);
+  try {
+    const output = buildIndiaProposal({ input: parsed.data, pack, pincode: pin });
+    const brand = {
+      company: parsed.data.epc?.company,
+      rep: parsed.data.epc?.rep,
+      customer: parsed.data.epc?.customer?.trim() || undefined,
+    };
+    const pdf = packType === "engineer"
+      ? await generateEngineerPdf(output, brand)
+      : await generateSalesPdf(output, brand);
 
-  return new Response(new Uint8Array(pdf), {
-    status: 200,
-    headers: {
-      "Content-Type": "application/pdf",
-      "Content-Disposition": `inline; filename="${id}-${packType}.pdf"`,
-      "Cache-Control": "private, max-age=300",
-    },
-  });
+    return new Response(new Uint8Array(pdf), {
+      status: 200,
+      headers: {
+        "Content-Type": "application/pdf",
+        "Content-Disposition": `inline; filename="${id}-${packType}.pdf"`,
+        "Cache-Control": "private, max-age=300",
+      },
+    });
+  } catch (err) {
+    console.error("[api/proposal/[id]] PDF generation failed", err);
+    return Response.json(
+      { error: err instanceof Error ? err.message : "PDF_GENERATION_FAILED" },
+      { status: 500 },
+    );
+  }
 }
