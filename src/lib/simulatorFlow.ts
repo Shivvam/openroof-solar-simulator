@@ -6,13 +6,23 @@ import {
   sizeIndiaArray,
   type InputRaw,
   type Output,
+  type Pincode,
 } from "@india-solar/engine";
-import { lookupDiscom, lookupPincode } from "./fixtures.js";
+import { hasCompleteDiscomTariff, lookupDiscom, lookupPincode } from "./fixtures.js";
 
-export function canAdvanceFromStep1(pincode: string, chosenDiscomId?: string): { ok: boolean; needsChoice: boolean; reason?: string } {
-  const pin = lookupPincode(pincode);
+export function canAdvanceFromStep1(
+  pincode: string,
+  chosenDiscomId?: string,
+  resolvedPin?: Pincode | null,
+): { ok: boolean; needsChoice: boolean; reason?: string } {
+  const pin = resolvedPin !== undefined ? resolvedPin : lookupPincode(pincode);
   if (!pin) return { ok: false, needsChoice: false, reason: "PINCODE_NOT_FOUND" };
   if (pin.needsChoice && !chosenDiscomId) return { ok: false, needsChoice: true, reason: "DISCOM_CHOICE_REQUIRED" };
+  const targetDiscom = chosenDiscomId || pin.defaultDiscom;
+  const pack = lookupDiscom(targetDiscom);
+  if (!pack || !hasCompleteDiscomTariff(pack)) {
+    return { ok: false, needsChoice: pin.needsChoice, reason: "DISCOM_TARIFF_UNAVAILABLE" };
+  }
   return { ok: true, needsChoice: pin.needsChoice };
 }
 

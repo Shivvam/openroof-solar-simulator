@@ -1,0 +1,883 @@
+{
+  "meta": {
+    "citation": "Tier-3 interim pincode shard from CC BY-SA gist (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha) + official DISCOM district rules (data/discom_district_map.json). Replace with India Post data.gov.in CSV for Tier-1.",
+    "confidence": "LOW",
+    "from": "2026-04-01",
+    "tier": 3,
+    "until": "2027-03-31",
+    "vintage": "2026-12-29"
+  },
+  "prefix3": "440",
+  "records": [
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440001",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440002",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440003",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440005",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440006",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440007",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440008",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440010",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440012",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440013",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440014",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440015",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440016",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440017",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440018",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440019",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440020",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440021",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440022",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440023",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440024",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440025",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440026",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440027",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440030",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440032",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440033",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440034",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440035",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nagpur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nagpur",
+      "lat": 21.1458,
+      "lon": 79.0882,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "440036",
+      "state": "MH",
+      "tier": "TIER_2"
+    }
+  ]
+}

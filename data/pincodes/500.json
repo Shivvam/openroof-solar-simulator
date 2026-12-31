@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "vintage": "2026-12-29",
+    "from": "2026-04-01",
+    "until": "2027-03-31",
+    "tier": 1,
+    "citation": "TGSPDCL Solar Rooftop Net Metering Guidelines (https://tgsouthernpower.org/uploads/documents/pdf/renewable-energy/Solar%20Rooftop%20Net%20metering%20Guidelines.pdf); TGSPDCL Net Metering FAQ (https://webportal.tgsouthernpower.org/TGSPDCL/framework/skins/CPDCL_SKIN/Pdfs/FAQ.pdf); Global Solar Atlas Hyderabad Solargis v2.2.68 (https://globalsolaratlas.info/)",
+    "confidence": "MEDIUM"
+  },
+  "prefix3": "500",
+  "records": [
+    {
+      "meta": {
+        "vintage": "2026-12-29",
+        "from": "2026-04-01",
+        "until": "2027-03-31",
+        "tier": 1,
+        "citation": "TGSPDCL Guidelines: LT app processing fee Rs.2500, single-phase eligible up to 5 kW; canonical ID TGSPDCL (formerly TSSPDCL); BLOCKED: physical bi-directional meter hardware cost not specified in retrieved PDF",
+        "confidence": "MEDIUM"
+      },
+      "pincode": "500001",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "state": "TG",
+      "lat": 17.3845,
+      "lon": 78.4665,
+      "climate": "HOT_DRY",
+      "tier": "TIER_1",
+      "sunHours": 5.28,
+      "yieldPerKwp": 1589,
+      "discomIds": [
+        "TGSPDCL"
+      ],
+      "defaultDiscom": "TGSPDCL",
+      "needsChoice": false,
+      "deemedKw": 5,
+      "meterFee": {
+        "p1": 2500,
+        "p3": 2500
+      },
+      "capexMult": 1.03
+    }
+  ]
+}

@@ -1,0 +1,4073 @@
+{
+  "meta": {
+    "citation": "Tier-3 interim pincode shard from CC BY-SA gist (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha) + official DISCOM district rules (data/discom_district_map.json). Replace with India Post data.gov.in CSV for Tier-1.",
+    "confidence": "LOW",
+    "from": "2026-04-01",
+    "tier": 3,
+    "until": "2027-03-31",
+    "vintage": "2026-12-29"
+  },
+  "prefix3": "431",
+  "records": [
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431001",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431002",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431003",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431004",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431005",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431006",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431007",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431008",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431009",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431010",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431101",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431102",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431103",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431104",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431105",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431106",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431107",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431109",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431110",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431111",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431112",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431113",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431114",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431115",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431116",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431117",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431118",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431120",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431121",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Beed",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Beed",
+      "lat": 18.9891,
+      "lon": 75.7601,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431122",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Beed",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Beed",
+      "lat": 18.9891,
+      "lon": 75.7601,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431123",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Beed",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Beed",
+      "lat": 18.9891,
+      "lon": 75.7601,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431124",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Beed",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Beed",
+      "lat": 18.9891,
+      "lon": 75.7601,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431125",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Beed",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Beed",
+      "lat": 18.9891,
+      "lon": 75.7601,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431126",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Beed",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Beed",
+      "lat": 18.9891,
+      "lon": 75.7601,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431127",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Beed",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Beed",
+      "lat": 18.9891,
+      "lon": 75.7601,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431128",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Beed",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Beed",
+      "lat": 18.9891,
+      "lon": 75.7601,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431129",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Beed",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Beed",
+      "lat": 18.9891,
+      "lon": 75.7601,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431130",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Beed",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Beed",
+      "lat": 18.9891,
+      "lon": 75.7601,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431131",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431132",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431133",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431134",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431135",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431136",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431137",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Beed",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Beed",
+      "lat": 18.9891,
+      "lon": 75.7601,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431142",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Beed",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Beed",
+      "lat": 18.9891,
+      "lon": 75.7601,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431143",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Beed",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Beed",
+      "lat": 18.9891,
+      "lon": 75.7601,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431144",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431147",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431148",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431150",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431151",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Chhatrapati Sambhajinagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Chhatrapati Sambhajinagar",
+      "lat": 19.8762,
+      "lon": 75.3433,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431202",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Jalna",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Jalna",
+      "lat": 19.8333,
+      "lon": 75.8833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431203",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Jalna",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Jalna",
+      "lat": 19.8333,
+      "lon": 75.8833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431204",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Jalna",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Jalna",
+      "lat": 19.8333,
+      "lon": 75.8833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431205",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Jalna",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Jalna",
+      "lat": 19.8333,
+      "lon": 75.8833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431206",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Jalna",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Jalna",
+      "lat": 19.8333,
+      "lon": 75.8833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431207",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Jalna",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Jalna",
+      "lat": 19.8333,
+      "lon": 75.8833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431208",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Jalna",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Jalna",
+      "lat": 19.8333,
+      "lon": 75.8833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431209",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Jalna",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Jalna",
+      "lat": 19.8333,
+      "lon": 75.8833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431211",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Jalna",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Jalna",
+      "lat": 19.8333,
+      "lon": 75.8833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431212",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Jalna",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Jalna",
+      "lat": 19.8333,
+      "lon": 75.8833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431213",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Parbhani",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Parbhani",
+      "lat": 19.2667,
+      "lon": 76.7833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431401",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Parbhani",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Parbhani",
+      "lat": 19.2667,
+      "lon": 76.7833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431402",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Hingoli",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Hingoli",
+      "lat": 19.7167,
+      "lon": 77.15,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431501",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Jalna",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Jalna",
+      "lat": 19.8333,
+      "lon": 75.8833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431502",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Jalna",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Jalna",
+      "lat": 19.8333,
+      "lon": 75.8833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431503",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Jalna",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Jalna",
+      "lat": 19.8333,
+      "lon": 75.8833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431504",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Parbhani",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Parbhani",
+      "lat": 19.2667,
+      "lon": 76.7833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431505",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Parbhani",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Parbhani",
+      "lat": 19.2667,
+      "lon": 76.7833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431506",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Jalna",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Jalna",
+      "lat": 19.8333,
+      "lon": 75.8833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431507",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Parbhani",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Parbhani",
+      "lat": 19.2667,
+      "lon": 76.7833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431508",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Hingoli",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Hingoli",
+      "lat": 19.7167,
+      "lon": 77.15,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431509",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Parbhani",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Parbhani",
+      "lat": 19.2667,
+      "lon": 76.7833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431510",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Parbhani",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Parbhani",
+      "lat": 19.2667,
+      "lon": 76.7833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431511",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Hingoli",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Hingoli",
+      "lat": 19.7167,
+      "lon": 77.15,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431512",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Hingoli",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Hingoli",
+      "lat": 19.7167,
+      "lon": 77.15,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431513",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Parbhani",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Parbhani",
+      "lat": 19.2667,
+      "lon": 76.7833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431514",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Beed",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Beed",
+      "lat": 18.9891,
+      "lon": 75.7601,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431515",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Parbhani",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Parbhani",
+      "lat": 19.2667,
+      "lon": 76.7833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431516",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Beed",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Beed",
+      "lat": 18.9891,
+      "lon": 75.7601,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431517",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Beed",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Beed",
+      "lat": 18.9891,
+      "lon": 75.7601,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431518",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Beed",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Beed",
+      "lat": 18.9891,
+      "lon": 75.7601,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431519",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Beed",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Beed",
+      "lat": 18.9891,
+      "lon": 75.7601,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431520",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Parbhani",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Parbhani",
+      "lat": 19.2667,
+      "lon": 76.7833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431521",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Latur",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Latur",
+      "lat": 18.4,
+      "lon": 76.5833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431522",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Beed",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Beed",
+      "lat": 18.9891,
+      "lon": 75.7601,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431523",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Beed",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Beed",
+      "lat": 18.9891,
+      "lon": 75.7601,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431530",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Parbhani",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Parbhani",
+      "lat": 19.2667,
+      "lon": 76.7833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431536",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Parbhani",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Parbhani",
+      "lat": 19.2667,
+      "lon": 76.7833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431537",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Parbhani",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Parbhani",
+      "lat": 19.2667,
+      "lon": 76.7833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431540",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Parbhani",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Parbhani",
+      "lat": 19.2667,
+      "lon": 76.7833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431541",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Hingoli",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Hingoli",
+      "lat": 19.7167,
+      "lon": 77.15,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431542",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431601",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431602",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431603",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431604",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431605",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431606",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Hingoli",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Hingoli",
+      "lat": 19.7167,
+      "lon": 77.15,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431701",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Hingoli",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Hingoli",
+      "lat": 19.7167,
+      "lon": 77.15,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431702",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Hingoli",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Hingoli",
+      "lat": 19.7167,
+      "lon": 77.15,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431703",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431704",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Hingoli",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Hingoli",
+      "lat": 19.7167,
+      "lon": 77.15,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431705",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431707",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431708",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431709",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431710",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431711",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431712",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431713",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431714",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431715",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431716",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431717",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431718",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431719",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Parbhani",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Parbhani",
+      "lat": 19.2667,
+      "lon": 76.7833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431720",
+      "state": "MH",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431722",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431723",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431731",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431736",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431741",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431742",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431743",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431745",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431746",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431750",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431801",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431802",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431803",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431804",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431805",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431806",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431807",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431808",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431809",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431810",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nanded",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nanded",
+      "lat": 19.15,
+      "lon": 77.3333,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "431811",
+      "state": "MH",
+      "tier": "TIER_2"
+    }
+  ]
+}

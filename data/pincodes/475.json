@@ -1,0 +1,477 @@
+{
+  "meta": {
+    "citation": "Tier-3 interim pincode shard from CC BY-SA gist (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha) + official DISCOM district rules (data/discom_district_map.json). Replace with India Post data.gov.in CSV for Tier-1.",
+    "confidence": "LOW",
+    "from": "2026-04-01",
+    "tier": 3,
+    "until": "2027-03-31",
+    "vintage": "2026-12-29"
+  },
+  "prefix3": "475",
+  "records": [
+    {
+      "capexMult": 1.0,
+      "city": "Gwalior",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Gwalior",
+      "lat": 26.2183,
+      "lon": 78.1828,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "475001",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Gwalior",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Gwalior",
+      "lat": 26.2183,
+      "lon": 78.1828,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "475002",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Gwalior",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Gwalior",
+      "lat": 26.2183,
+      "lon": 78.1828,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "475005",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Bhind",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhind",
+      "lat": 26.5642,
+      "lon": 78.7883,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "475110",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Bhind",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhind",
+      "lat": 26.5642,
+      "lon": 78.7883,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "475115",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Gwalior",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Gwalior",
+      "lat": 26.2183,
+      "lon": 78.1828,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "475220",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Gwalior",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Gwalior",
+      "lat": 26.2183,
+      "lon": 78.1828,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "475330",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Datia",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Datia",
+      "lat": 25.6653,
+      "lon": 78.4609,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "475335",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Datia",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Datia",
+      "lat": 25.6653,
+      "lon": 78.4609,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "475336",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Datia",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Datia",
+      "lat": 25.6653,
+      "lon": 78.4609,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "475661",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Datia",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Datia",
+      "lat": 25.6653,
+      "lon": 78.4609,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "475671",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Datia",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Datia",
+      "lat": 25.6653,
+      "lon": 78.4609,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "475673",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Datia",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Datia",
+      "lat": 25.6653,
+      "lon": 78.4609,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "475675",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Datia",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Datia",
+      "lat": 25.6653,
+      "lon": 78.4609,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "475682",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Datia",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Datia",
+      "lat": 25.6653,
+      "lon": 78.4609,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "475685",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Datia",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Datia",
+      "lat": 25.6653,
+      "lon": 78.4609,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "475686",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "vintage": "2026-12-30",
+    "from": "2026-04-01",
+    "until": "2027-03-31",
+    "tier": 1,
+    "citation": "MPERC Retail Supply Tariff Order FY 2026-27 (P.No. 140/2025 dt 2026-03-26, Tariff_LT_Year_26_27.pdf pp. 199-201), portal.mpcz.in duty (9%<=100u, 12%>100u), rooftop.mpcz.in Rs 1000 app fee. BLOCKED: live FPPAS, exportRate, hardware meter cost.",
+    "confidence": "HIGH"
+  },
+  "id": "MPPooKVVCL",
+  "aliases": [
+    "MPEZ"
+  ],
+  "state": "MP",
+  "regulator": "MPERC",
+  "tariffRef": "MPERC P.No. 140/2025 dated 2026-03-26 (FY 2026-27)",
+  "status": "FINAL",
+  "cycle": "MONTHLY",
+  "variants": [
+    "URBAN",
+    "RURAL"
+  ],
+  "defaultVariant": "URBAN",
+  "energyModel": {
+    "mode": "TELESCOPIC",
+    "wheelingIncludedInSlabs": true,
+    "wheelingPerKwh": 0,
+    "slabs": [
+      {
+        "from": 0,
+        "to": 50,
+        "rate": 4.71
+      },
+      {
+        "from": 50,
+        "to": 150,
+        "rate": 5.67
+      },
+      {
+        "from": 150,
+        "to": 300,
+        "rate": 7.05
+      },
+      {
+        "from": 300,
+        "to": null,
+        "rate": 7.24
+      }
+    ]
+  },
+  "fixedModel": {
+    "mode": "DEEMED_LOAD_PER_UNIT",
+    "deemedLoadRule": {
+      "belowThresholdBands": [
+        {
+          "from": 0,
+          "to": 50,
+          "urban": 81,
+          "rural": 67
+        },
+        {
+          "from": 50,
+          "to": 150,
+          "urban": 134,
+          "rural": 111
+        }
+      ],
+      "aboveThresholdUnits": 150,
+      "unitsPerStep": 15,
+      "urbanPerStep": 30,
+      "ruralPerStep": 28
+    }
+  },
+  "surcharges": [
+    {
+      "code": "FPPAS",
+      "basis": "PER_KWH",
+      "value": 0,
+      "dynamicMonthly": true,
+      "vintage": null
+    }
+  ],
+  "dutyModel": {
+    "mode": "TIERED_PERCENT",
+    "basis": "ENERGY_ONLY",
+    "tiers": [
+      {
+        "from": 0,
+        "to": 100,
+        "ratePct": 9
+      },
+      {
+        "from": 100,
+        "to": null,
+        "ratePct": 12
+      }
+    ]
+  },
+  "metering": {
+    "domestic": "NET",
+    "ci": "NET",
+    "settlement": "ANNUAL",
+    "capRule": "sanctionedKw",
+    "deemedKw": 10,
+    "dtCapPct": 80,
+    "exportRate": null,
+    "networkChargePerKwh": 0,
+    "solarFixedRebatePerKw": 0,
+    "fees": {
+      "applicationFee": 1000,
+      "labTestingFee": {
+        "p1": 4150,
+        "p3WholeCurrent": 7720,
+        "p3CtPt": 12450
+      },
+      "meterHardwareCost": {
+        "p1": null,
+        "p3WholeCurrent": null,
+        "p3CtPt": null
+      }
+    },
+    "vnm": true
+  },
+  "verificationBenchmarks": {
+    "assumptions": "1-Ph urban domestic, FPPAS=0, duty on energy",
+    "kwh150Inr": 1032.8,
+    "kwh350Inr": 3208.64,
+    "kwh700Inr": 6736.72
+  }
+}

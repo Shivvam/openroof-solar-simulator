@@ -1,0 +1,191 @@
+{
+  "vintage": "2026-12-30",
+  "confirm": "Validated v2 static baseline calibrated to 2026-12-30. Every price benchmark is canonical pre-GST INR.",
+  "scheme": {
+    "installSubmitBy": "2027-03-31",
+    "loanCutoffBy": "2027-02-28",
+    "janSamarthCutoffDate": "2027-02-28",
+    "applicationCap": 10000000,
+    "directNonUlaCap": 7200000,
+    "ulaCap": 2800000,
+    "pausedFrom": "2026-12-18",
+    "vendorRegistrationPausedFrom": "2026-12-22",
+    "vendorActiveQueueCapPct": 25,
+    "modeSwitchLastDate": "2026-12-31",
+    "inverterDetailsUpdateBy": "2027-01-15",
+    "reopensAt": "2027-01-04T16:00:00+05:30",
+    "giveItUpFrom": "2027-01-01",
+    "vendorSelectDays": 7,
+    "agreementUploadDays": 7,
+    "loanApplyDays": 7,
+    "installCompleteDays": 30,
+    "rwaExemptFromTimers": true,
+    "dbtStatutoryDays": 15,
+    "dbtPracticalDays": 45,
+    "dbtLagDays": 45,
+    "extensionOrdered": false,
+    "extensionUntil": null
+  },
+  "cfa": {
+    "cfaBasis": "MODULE_DC_CLAUSE_5K",
+    "first2PerKw": 30000,
+    "thirdPerKw": 18000,
+    "cap": 78000,
+    "specialMult": 1.1,
+    "specialCap": 85800,
+    "rwaPerKw": 18000,
+    "rwaSpecialPerKw": 19800,
+    "rwaMaxKw": 500,
+    "rwaKwPerHome": 3,
+    "rwaCapIncludesIndividual": true,
+    "special": ["UK", "HP", "JK", "LA", "SK", "AR", "AS", "MN", "ML", "MZ", "NL", "TR", "AN", "LD"]
+  },
+  "topups": {
+    "DL": { "status": "ACTIVE_RULES", "perKw": 26000, "maxKw": 3, "cap": 78000, "rwaPerKw": 11000, "rwaMaxKw": 500, "residentialGbi": 0, "ulaMaxGrossKwh": 400, "ulaMaxKw": 3 },
+    "UP": { "status": "ACTIVE_RULES", "perKw": 15000, "maxKw": 2, "cap": 30000 },
+    "TN": { "status": "ACTIVE_RULES", "bands": [[1, 5000], [2, 10000], [3, 22000]], "cap": 22000, "consumerLimit": 100000 },
+    "RJ": { "status": "ACTIVE_RULES", "flat": 17000, "minKw": 1.1, "applyByDefault": false },
+    "WB": { "status": "ACTIVE_RULES", "perKw": 5000, "cap": 15000, "scStOnly": true, "applyByDefault": false },
+    "MP": { "status": "VERIFIED_NONE" },
+    "GJ": { "status": "ACTIVE_RULES", "mode": "CONSUMER_SHARE_CAP", "generalSharePct": 10, "scStSharePct": 5, "maxKwHardCliff": 2.18, "from": "2026-10-22", "applyByDefault": false, "confidence": "MEDIUM", "note": "BLOCKED_TIER1_PDF: Verify primary GEDA/Gujarat Energy Dept GR text; plants >2.18 kWp receive central subsidy only." },
+    "BR": { "status": "ACTIVE_RULES", "mode": "PER_KW", "perKw": 10000, "maxKw": 2, "cap": 20000, "consumerLimit": 500000, "from": "2026-08-14", "applyByDefault": false, "confidence": "MEDIUM", "note": "BLOCKED_TIER1_PDF: Verify primary Bihar Energy Dept GR (trackers conflict Rs 10k/kW cap 20k vs Rs 15k/kW)." },
+    "MH": { "status": "ACTIVE_RULES", "mode": "TARGETED_LOW_USAGE", "name": "SMART", "maxMonthlyKwh": 100, "maxKw": 1, "minPerKw": 10000, "maxPerKw": 17500, "applyByDefault": false, "confidence": "MEDIUM", "note": "Targeted to <100 u/mo households (1 kW); general MH households receive central subsidy only." },
+    "KA": { "status": "VERIFIED_NONE" },
+    "KL": { "status": "VERIFIED_NONE" },
+    "TG": { "status": "VERIFIED_NONE" },
+    "AP": { "status": "VERIFIED_NONE" },
+    "PB": { "status": "VERIFIED_NONE" },
+    "UK": { "status": "VERIFIED_NONE" },
+    "HP": { "status": "VERIFIED_NONE" },
+    "AN": { "status": "UNVERIFIED_CHECK_PORTAL" },
+    "AR": { "status": "UNVERIFIED_CHECK_PORTAL" }, "AS": { "status": "UNVERIFIED_CHECK_PORTAL" },
+    "CG": { "status": "UNVERIFIED_CHECK_PORTAL" },
+    "CH": { "status": "UNVERIFIED_CHECK_PORTAL" }, "DN": { "status": "UNVERIFIED_CHECK_PORTAL" },
+    "GA": { "status": "UNVERIFIED_CHECK_PORTAL" },
+    "HR": { "status": "UNVERIFIED_CHECK_PORTAL" },
+    "JH": { "status": "UNVERIFIED_CHECK_PORTAL" }, "JK": { "status": "UNVERIFIED_CHECK_PORTAL" },
+    "LA": { "status": "UNVERIFIED_CHECK_PORTAL" }, "LD": { "status": "UNVERIFIED_CHECK_PORTAL" },
+    "ML": { "status": "UNVERIFIED_CHECK_PORTAL" },
+    "MN": { "status": "UNVERIFIED_CHECK_PORTAL" }, "MZ": { "status": "UNVERIFIED_CHECK_PORTAL" },
+    "NL": { "status": "UNVERIFIED_CHECK_PORTAL" }, "OD": { "status": "UNVERIFIED_CHECK_PORTAL" },
+    "PY": { "status": "UNVERIFIED_CHECK_PORTAL" },
+    "SK": { "status": "UNVERIFIED_CHECK_PORTAL" },
+    "TR": { "status": "UNVERIFIED_CHECK_PORTAL" }
+  },
+  "delhiBill": {
+    "basis": "GROSS_INCL_SOLAR",
+    "fullMaxKwh": 200,
+    "partialMaxKwh": 400,
+    "partialCapInr": 800,
+    "savingIncentivePctLe200": 50
+  },
+  "gst": {
+    "effective": "2025-09-22",
+    "equipShare": 0.7,
+    "equipRate": 0.05,
+    "serviceShare": 0.3,
+    "serviceRate": 0.18,
+    "compositeEffective": 0.089,
+    "batteryStandaloneRate": 0.18,
+    "hybridBatteryGstMode": "SEPARATE_18_CONSERVATIVE",
+    "inverterStandaloneRate": 0.18,
+    "extraStructureRate": 0.18,
+    "defaultHybridBatteryMode": "SPLIT_INVOICE"
+  },
+  "loans": {
+    "jansamarth": { "max": 200000, "maxKw": 3, "ratePct": 5.75, "maxMonths": 120, "confidence": "HIGH" },
+    "sbi": { "max": 600000, "le2LRatePct": 6.5, "ratePctAbove2L": 8.65, "maxMonths": 120, "status": "NEEDS_LIVE_CHECK" }
+  },
+  "pricingBasisPolicy": {
+    "onGridDcrPreGstMidInrBasis": "PRE_GST",
+    "batteryPackPreGstInrMidBasis": "PRE_GST",
+    "legacyV1OnGridMidInrBasis": "INCL_GST_MARKET_BENCHMARK"
+  },
+  "sizing": {
+    "modulesW": [400, 540, 550, 600, 610],
+    "glassSqm": { "400": 1.997, "540": 2.574, "550": 2.574, "600": 2.701, "610": 2.701 },
+    "roofMult": 1.35,
+    "mismatchLoss": 0.015,
+    "iamB0": 0.05,
+    "albedo": 0.2
+  },
+  "onGridDcrPreGstMidInr": { "1": 62000, "2": 115000, "3": 165000, "4": 215000, "5": 257000, "10": 478000 },
+  "nonDcrDiscountPct": 0.08,
+  "hybridInverterDeltaPreGstInr": { "3": 16000, "5": 25000, "8": 38000, "10": 48000 },
+  "structureAdderPreGstPerKw": {
+    "STANDARD_TILT": 0,
+    "FLUSH_TIN": -1500,
+    "ELEVATED_2M": 5500,
+    "PERGOLA_HEAVY": 11500
+  },
+  "battery": {
+    "LFP": {
+      "rtePct": 90,
+      "dodPct": 85,
+      "chargeC": 0.5,
+      "dischargeC": 0.8,
+      "cycles": 4500,
+      "years": 12,
+      "fadePctYr": 1.8,
+      "maintInrYr": 0,
+      "packsKwh": [2.56, 5.12, 10.24, 15.36],
+      "packPreGstInrMid": { "2.56": 40000, "5.12": 76500, "10.24": 148000, "15.36": 215000 }
+    },
+    "LEAD": {
+      "rtePct": 78,
+      "dodPct": 50,
+      "chargeC": 0.15,
+      "dischargeC": 0.25,
+      "cycles": 500,
+      "years": 4,
+      "fadePctYr": 5.0,
+      "maintInrYr": 600,
+      "packsKwh": [3.6, 5.0, 7.2],
+      "packPreGstInrMid": { "3.6": 31000, "5.0": 42500, "7.2": 61000 }
+    }
+  },
+  "lifecycle": {
+    "invReplYr": 11,
+    "stringInvReplPreGstInr": { "3": 16000, "5": 23000, "10": 45000 },
+    "hybridInvReplPreGstInr": { "3": 32000, "5": 42000, "10": 85000 },
+    "invReplLaborInr": 4000,
+    "omDiyInrYr": 400,
+    "omAmcPreGstInrYr": { "le3": 2200, "le5": 3800, "le10": 6500, "gt10PerKw": 600 },
+    "omEscPct": 5.0,
+    "bessReplRealFactorLfp": 0.75,
+    "bessReplRealFactorLead": 1.0
+  },
+  "emissions": {
+    "ceaVintage": "v22.0 (Aug 2026, FY 2025-26)",
+    "gridWeightedAvgKgPerKwh": 0.675,
+    "gridCombinedMarginKgPerKwh": 0.705,
+    "treeAbsorptionKgPerYr": 22.0,
+    "treeLife25YrKg": 550.0
+  },
+  "capexTierMult": {
+    "TIER_1": 1.03,
+    "TIER_2": 1.0,
+    "TIER_3_RURAL": 1.08,
+    "HILL_ISLAND_SPECIAL": 1.15
+  },
+  "epcMaterialSplitPct": {
+    "modules": 50,
+    "inverter": 13,
+    "structure": 14,
+    "cablingProtection": 10,
+    "earthingLa": 9,
+    "fastenersMisc": 4
+  },
+  "finance": {
+    "degradationPct": 0.6,
+    "tariffEscPct": 4.0,
+    "discountPctRes": 7.5,
+    "discountPctCi": 10.0,
+    "years": 25,
+    "ciAdPct": 40.0,
+    "ciDefaultTaxPct": 25.168,
+    "ppaInrPerKwh": 4.5,
+    "ppaEscPct": 2.0,
+    "ppaYears": 15
+  }
+}

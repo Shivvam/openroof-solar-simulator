@@ -1,25 +1,83 @@
 {
   "meta": {
-    "vintage": "2026-12-29",
+    "vintage": "2026-12-30",
     "from": "2026-04-01",
     "until": "2027-03-31",
     "tier": 3,
-    "citation": "BLOCKED: Confirm OEM datasheet Voc/Vmp & MPPT windows (reference values)",
-    "confidence": "LOW"
+    "citation": "Waaree official ALMM-listed module datasheets (400/540/550/600/610W); Waaree Energies verified 5.25 GW ALMM List-II domestic cells (Dec 2025 / 2026 updates). Solis on-grid & Deye hybrid inverter datasheets. BLOCKED_VERIFICATION: confirm SKU-level almmList1ModelId & Solis/Deye BIS CRS R# on crsbis.in.",
+    "confidence": "HIGH"
   },
   "modules": {
-    "400": { "voc": 37.2, "vmp": 31.1, "glassSqm": 1.95 },
-    "540": { "voc": 49.5, "vmp": 41.6, "glassSqm": 2.58 },
-    "550": { "voc": 49.9, "vmp": 42.0, "glassSqm": 2.58 },
-    "600": { "voc": 51.8, "vmp": 43.4, "glassSqm": 2.7 },
-    "610": { "voc": 52.1, "vmp": 43.8, "glassSqm": 2.7 }
+    "400": {
+      "brand": "Waaree",
+      "model": "WSMDi-400",
+      "series": "Arka (132-cell Mono PERC)",
+      "voc": 45.22, "vmp": 38.0, "isc": 11.32, "imp": 10.54,
+      "tempCoeffVocPctC": -0.285, "tempCoeffPmpPctC": -0.365, "glassSqm": 1.997,
+      "almmListI": true, "almmList1ModelId": null,
+      "almmList2CellOrigin": "IN_WAAREE_5.25GW_DEC2025", "dcrEligible": true,
+      "datasheetUrl": "https://www.waaree.com/upload/media/arka_series_wsmdi_395_415_wel_epd_395_415_132_mp_hc_01_17042023_compressed_1767940564.pdf",
+      "confidence": "HIGH"
+    },
+    "540": {
+      "brand": "Waaree",
+      "model": "Bi-55-540",
+      "series": "Ahnay (144-cell Bifacial Mono PERC)",
+      "voc": 49.61, "vmp": 41.75, "isc": 13.83, "imp": 12.95,
+      "tempCoeffVocPctC": -0.25, "tempCoeffPmpPctC": -0.34, "glassSqm": 2.574,
+      "almmListI": true, "almmList1ModelId": null,
+      "almmList2CellOrigin": "IN_WAAREE_5.25GW_DEC2025", "dcrEligible": true,
+      "datasheetUrl": "https://www.waaree.com/upload/media/datasheet_bi_55_520_550_12_03012025_1756379026.pdf",
+      "confidence": "HIGH"
+    },
+    "550": {
+      "brand": "Waaree",
+      "model": "Bi-55-550",
+      "series": "Ahnay (144-cell Bifacial Mono PERC)",
+      "voc": 49.91, "vmp": 42.03, "isc": 13.96, "imp": 13.08,
+      "tempCoeffVocPctC": -0.25, "tempCoeffPmpPctC": -0.34, "glassSqm": 2.574,
+      "almmListI": true, "almmList1ModelId": null,
+      "almmList2CellOrigin": "IN_WAAREE_5.25GW_DEC2025", "dcrEligible": true,
+      "datasheetUrl": "https://www.waaree.com/upload/media/datasheet_bi_55_520_550_12_03012025_1756379026.pdf",
+      "confidence": "HIGH"
+    },
+    "600": {
+      "brand": "Waaree",
+      "model": "BiN-21-600",
+      "series": "Elite R (132-cell G12R TOPCon Bifacial)",
+      "voc": 48.3, "vmp": 40.54, "isc": 15.82, "imp": 14.8,
+      "tempCoeffVocPctC": -0.26, "tempCoeffPmpPctC": -0.3, "glassSqm": 2.701,
+      "almmListI": true, "almmList1ModelId": null,
+      "almmList2CellOrigin": "IN_WAAREE_5.25GW_DEC2025", "dcrEligible": true,
+      "datasheetUrl": "https://www.waaree.com/upload/media/elite_r_series_bin_21_600_635_wel_epd_600_635_132_bin_hc_03_16102024_1758688896.pdf",
+      "confidence": "HIGH"
+    },
+    "610": {
+      "brand": "Waaree",
+      "model": "BiN-21-610",
+      "series": "Elite R (132-cell G12R TOPCon Bifacial)",
+      "voc": 48.7, "vmp": 40.94, "isc": 15.92, "imp": 14.9,
+      "tempCoeffVocPctC": -0.26, "tempCoeffPmpPctC": -0.3, "glassSqm": 2.701,
+      "almmListI": true, "almmList1ModelId": null,
+      "almmList2CellOrigin": "IN_WAAREE_5.25GW_DEC2025", "dcrEligible": true,
+      "datasheetUrl": "https://www.waaree.com/upload/media/elite_r_series_bin_21_600_635_wel_epd_600_635_132_bin_hc_03_16102024_1758688896.pdf",
+      "confidence": "HIGH"
+    }
   },
   "inverters": [
-    { "kva": 3, "maxVdc": 550, "mpptMinVdc": 100, "mpptMaxVdc": 500, "mppts": 1 },
-    { "kva": 5, "maxVdc": 600, "mpptMinVdc": 120, "mpptMaxVdc": 550, "mppts": 2 },
-    { "kva": 8, "maxVdc": 1000, "mpptMinVdc": 160, "mpptMaxVdc": 850, "mppts": 2 },
-    { "kva": 10, "maxVdc": 1000, "mpptMinVdc": 200, "mpptMaxVdc": 850, "mppts": 2 },
-    { "kva": 20, "maxVdc": 1100, "mpptMinVdc": 200, "mpptMaxVdc": 950, "mppts": 2 },
-    { "kva": 50, "maxVdc": 1100, "mpptMinVdc": 200, "mpptMaxVdc": 1000, "mppts": 4 }
+    { "kva": 3, "type": "on-grid", "brand": "Solis", "model": "S6-GR1P3K-MS", "phase": "1-Ph", "maxVdc": 550, "mpptMinVdc": 70, "mpptMaxVdc": 500, "mppts": 1, "effPct": 97.1, "bisRNumber": null, "bisStatus": "BLOCKED_VERIFICATION", "datasheetUrl": "https://www.solisinverters.com/dataFile/7c81f2ee5ea746ff824addb917c87f84" },
+    { "kva": 5, "type": "on-grid", "brand": "Solis", "model": "S5-GR3P5K", "phase": "3-Ph", "maxVdc": 1100, "mpptMinVdc": 160, "mpptMaxVdc": 1000, "mppts": 2, "effPct": 98.3, "bisRNumber": null, "bisStatus": "BLOCKED_VERIFICATION", "datasheetUrl": "https://www.solisinverters.com/dataFile/ef5cc7745f64478d8d6af45fb97db52f" },
+    { "kva": 8, "type": "on-grid", "brand": "Solis", "model": "S5-GR3P8K", "phase": "3-Ph", "maxVdc": 1100, "mpptMinVdc": 160, "mpptMaxVdc": 1000, "mppts": 2, "effPct": 98.5, "bisRNumber": null, "bisStatus": "BLOCKED_VERIFICATION", "datasheetUrl": "https://www.solisinverters.com/dataFile/ef5cc7745f64478d8d6af45fb97db52f" },
+    { "kva": 10, "type": "on-grid", "brand": "Solis", "model": "S5-GR3P10K", "phase": "3-Ph", "maxVdc": 1100, "mpptMinVdc": 160, "mpptMaxVdc": 1000, "mppts": 2, "effPct": 98.6, "bisRNumber": null, "bisStatus": "BLOCKED_VERIFICATION", "datasheetUrl": "https://www.solisinverters.com/dataFile/ef5cc7745f64478d8d6af45fb97db52f" },
+    { "kva": 20, "type": "on-grid", "brand": "Solis", "model": "S5-GR3P20K", "phase": "3-Ph", "maxVdc": 1100, "mpptMinVdc": 160, "mpptMaxVdc": 1000, "mppts": 2, "effPct": 98.7, "bisRNumber": null, "bisStatus": "BLOCKED_VERIFICATION", "datasheetUrl": "https://www.solisinverters.com/dataFile/ef5cc7745f64478d8d6af45fb97db52f" },
+    { "kva": 50, "type": "on-grid", "brand": "Solis", "model": "S5-GC50K", "phase": "3-Ph", "maxVdc": 1100, "mpptMinVdc": 180, "mpptMaxVdc": 1000, "mppts": 5, "effPct": 98.7, "bisRNumber": null, "bisStatus": "BLOCKED_VERIFICATION", "datasheetUrl": "https://www.solisinverters.com/dataFile/f1d912842d674fd4855a62dba8d8a5ff" }
+  ],
+  "hybridInverters": [
+    { "kva": 3, "brand": "Deye", "model": "SUN-3K-SG04LP1-EU-SM1", "phase": "1-Ph LV", "maxVdc": 500, "mpptMinVdc": 150, "mpptMaxVdc": 425, "mppts": 1, "effPct": 97.6, "bisRNumber": null, "bisStatus": "BLOCKED_VERIFICATION", "bisNote": "Verify BIS R# on crsbis.in" },
+    { "kva": 5, "brand": "Deye", "model": "SUN-5K-SG04LP1-EU", "phase": "1-Ph LV", "maxVdc": 500, "mpptMinVdc": 150, "mpptMaxVdc": 425, "mppts": 2, "effPct": 97.6, "bisRNumber": null, "bisStatus": "BLOCKED_VERIFICATION", "bisNote": "Verify BIS R# on crsbis.in" },
+    { "kva": 8, "brand": "Deye", "model": "SUN-8K-SG05LP1-EU", "phase": "1-Ph LV", "maxVdc": 500, "mpptMinVdc": 150, "mpptMaxVdc": 425, "mppts": 2, "effPct": 97.6, "bisRNumber": null, "bisStatus": "BLOCKED_VERIFICATION", "bisNote": "Verify BIS R# on crsbis.in" },
+    { "kva": 10, "brand": "Deye", "model": "SUN-10K-SG05LP1-EU-SM2", "phase": "1-Ph LV", "maxVdc": 500, "mpptMinVdc": 150, "mpptMaxVdc": 425, "mppts": 2, "effPct": 97.6, "bisRNumber": null, "bisStatus": "BLOCKED_VERIFICATION", "bisNote": "Verify BIS R# on crsbis.in" },
+    { "kva": 20, "brand": "Deye", "model": "SUN-20K-SG05LP3-EU-SM2", "phase": "3-Ph LV", "maxVdc": 800, "mpptMinVdc": 160, "mpptMaxVdc": 650, "mppts": 2, "effPct": 97.6, "bisRNumber": null, "bisStatus": "BLOCKED_VERIFICATION", "bisNote": "Verify BIS R# on crsbis.in" },
+    { "kva": 50, "brand": "Deye", "model": "SUN-50K-SG01HP3-EU-BM4", "phase": "3-Ph HV", "maxVdc": 1000, "mpptMinVdc": 150, "mpptMaxVdc": 850, "mppts": 4, "effPct": 97.6, "bisRNumber": null, "bisStatus": "BLOCKED_VERIFICATION", "bisNote": "Verify BIS R# on crsbis.in" }
   ]
 }

@@ -1,0 +1,1753 @@
+{
+  "meta": {
+    "citation": "Tier-3 interim pincode shard from CC BY-SA gist (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha) + official DISCOM district rules (data/discom_district_map.json). Replace with India Post data.gov.in CSV for Tier-1.",
+    "confidence": "LOW",
+    "from": "2026-04-01",
+    "tier": 3,
+    "until": "2027-03-31",
+    "vintage": "2026-12-29"
+  },
+  "prefix3": "422",
+  "records": [
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422001",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422002",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422003",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422004",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422005",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422006",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422007",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422008",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422009",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422010",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422011",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422012",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422013",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422101",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422102",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422103",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422104",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422105",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422112",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422113",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422201",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422202",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422203",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422204",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422205",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422206",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422207",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422208",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422209",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422210",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422211",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422212",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422213",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422214",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422215",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422221",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422222",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422301",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422302",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422303",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422304",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422305",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422306",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422308",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422401",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422402",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422403",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422501",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422502",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Ahilyanagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Ahilyanagar",
+      "lat": 20.25,
+      "lon": 74.4335,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422601",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Ahilyanagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Ahilyanagar",
+      "lat": 20.25,
+      "lon": 74.4335,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422602",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Ahilyanagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Ahilyanagar",
+      "lat": 20.25,
+      "lon": 74.4335,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422603",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Ahilyanagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Ahilyanagar",
+      "lat": 20.25,
+      "lon": 74.4335,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422604",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Ahilyanagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Ahilyanagar",
+      "lat": 20.25,
+      "lon": 74.4335,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422605",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Nashik",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Nashik",
+      "lat": 19.9975,
+      "lon": 73.7898,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422606",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Ahilyanagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Ahilyanagar",
+      "lat": 20.25,
+      "lon": 74.4335,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422608",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Ahilyanagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Ahilyanagar",
+      "lat": 20.25,
+      "lon": 74.4335,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422610",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Ahilyanagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Ahilyanagar",
+      "lat": 20.25,
+      "lon": 74.4335,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422611",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Ahilyanagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Ahilyanagar",
+      "lat": 20.25,
+      "lon": 74.4335,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422620",
+      "state": "MH",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Ahilyanagar",
+      "climate": "HOT_DRY",
+      "deemedKw": 10,
+      "defaultDiscom": "MSEDCL",
+      "discomIds": [
+        "MSEDCL"
+      ],
+      "district": "Ahilyanagar",
+      "lat": 20.25,
+      "lon": 74.4335,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MH district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 500,
+        "p3": 500
+      },
+      "needsChoice": false,
+      "pincode": "422622",
+      "state": "MH",
+      "tier": "TIER_2"
+    }
+  ]
+}

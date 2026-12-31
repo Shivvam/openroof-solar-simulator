@@ -11,7 +11,7 @@ export const INDIA_TZ_OFFSET_MIN = 330; // IST UTC+05:30
 
 export type ModuleW = 400 | 540 | 550 | 600 | 610;
 export const GLASS_SQM: Record<string, number> = {
-  "400": 1.95, // fallback estimate when ref/constants.json has null (marked unverified)
+  "400": CONSTANTS.sizing.glassSqm["400"],
   "540": CONSTANTS.sizing.glassSqm["540"],
   "550": CONSTANTS.sizing.glassSqm["550"],
   "600": CONSTANTS.sizing.glassSqm["600"],

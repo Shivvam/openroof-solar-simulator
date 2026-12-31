@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
-import { MetaSchema, DiscomPackSchema } from "@india-solar/engine";
+import { MetaSchema, DiscomPackSchema, DiscomPackV2Schema } from "@india-solar/engine";
 import {
   ALL_STATES_UTS,
   canonicalJson,
@@ -38,7 +38,8 @@ describe("P5 data pipeline", () => {
       const obj = JSON.parse(fs.readFileSync(f, "utf8"));
       expect(MetaSchema.safeParse(obj.meta).success, f).toBe(true);
       if (f.endsWith("subsidy.json")) expect(SubsidyDataSchema.safeParse(obj).success).toBe(true);
-      if (f.includes("/discoms/")) expect(DiscomPackSchema.safeParse(obj).success).toBe(true);
+      if (f.includes("/discoms/v2/")) expect(DiscomPackV2Schema.safeParse(obj).success, f).toBe(true);
+      else if (f.includes("/discoms/")) expect(DiscomPackSchema.safeParse(obj).success, f).toBe(true);
     }
   });
 

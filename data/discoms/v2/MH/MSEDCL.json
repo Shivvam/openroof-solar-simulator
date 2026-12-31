@@ -1,0 +1,101 @@
+{
+  "meta": {
+    "vintage": "2026-12-30",
+    "from": "2026-04-01",
+    "until": "2027-03-31",
+    "tier": 1,
+    "citation": "MERC MYT Order Case No. 75 of 2025 dated 2026-03-25 (Annexure II FY 2026-27 LT-I(B)). Fixed p3 updated to 435 (verify primary Annexure II). BLOCKED: live monthly FAC, residential smart-meter ToD, meter hardware cost.",
+    "confidence": "HIGH"
+  },
+  "id": "MSEDCL",
+  "aliases": [
+    "MAHAVITARAN"
+  ],
+  "state": "MH",
+  "regulator": "MERC",
+  "tariffRef": "MERC Case No. 75 of 2025 dated 2026-03-25 (FY 2026-27)",
+  "status": "FINAL",
+  "cycle": "MONTHLY",
+  "variants": [
+    "URBAN"
+  ],
+  "defaultVariant": "URBAN",
+  "energyModel": {
+    "mode": "TELESCOPIC",
+    "wheelingIncludedInSlabs": true,
+    "wheelingPerKwh": 1.6,
+    "slabs": [
+      {
+        "from": 0,
+        "to": 100,
+        "rate": 5.56
+      },
+      {
+        "from": 100,
+        "to": 300,
+        "rate": 12.4
+      },
+      {
+        "from": 300,
+        "to": 500,
+        "rate": 16.63
+      },
+      {
+        "from": 500,
+        "to": null,
+        "rate": 19.13
+      }
+    ]
+  },
+  "fixedModel": {
+    "mode": "FLAT_BY_PHASE",
+    "flatByPhase": {
+      "p1": 130,
+      "p3": 435
+    }
+  },
+  "surcharges": [
+    {
+      "code": "FAC",
+      "basis": "PER_KWH",
+      "value": 0,
+      "dynamicMonthly": true,
+      "vintage": null
+    }
+  ],
+  "dutyModel": {
+    "mode": "PERCENT_OF_ENERGY_PLUS_FIXED",
+    "ratePct": 16
+  },
+  "metering": {
+    "domestic": "NET",
+    "ci": "NET_BILLING",
+    "settlement": "ANNUAL",
+    "capRule": "sanctionedKw",
+    "deemedKw": 10,
+    "dtCapPct": 70,
+    "exportRate": 2.82,
+    "networkChargePerKwh": 0,
+    "solarFixedRebatePerKw": 0,
+    "fees": {
+      "applicationFee": 500,
+      "labTestingFee": {
+        "p1": null,
+        "p3WholeCurrent": null,
+        "p3CtPt": null
+      },
+      "meterHardwareCost": {
+        "p1": null,
+        "p3WholeCurrent": null,
+        "p3CtPt": null
+      }
+    },
+    "vnm": true
+  },
+  "verificationBenchmarks": {
+    "assumptions": "1-Ph domestic, FAC=0 (3-Ph fixed Rs 435: 1868.76 / 4990.90 / 12322.68)",
+    "kwh150Inr": 1514.96,
+    "kwh350Inr": 4637.1,
+    "kwh700Inr": 11968.88
+  }
+}

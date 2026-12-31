@@ -3,16 +3,16 @@
     "vintage": "2026-12-29",
     "from": "2026-04-01",
     "until": "2027-03-31",
-    "tier": 2,
-    "citation": "BLOCKED: TSSPDCL renamed TGSPDCL; verify FY26-27 TGERC tariff order & newer DISCOM areas",
-    "confidence": "LOW"
+    "tier": 1,
+    "citation": "TGERC RST FY2026-27 (2026-03-30) + TGERC Reg. No. 1 of 2025 (eff. 2025-11-15). Slabs kept null because TG uses consumption-group tables (LT-I(A)/LT-I(B)(i)/(ii)) pending schema update. BLOCKED: FSA/true-up, meterFee.",
+    "confidence": "MEDIUM"
   },
   "id": "TGSPDCL",
   "aliases": ["TSSPDCL"],
   "state": "TG",
   "regulator": "TGERC",
-  "tariffRef": "BLOCKED-TGERC-2026-27",
-  "status": "BLOCKED",
+  "tariffRef": "TGERC RST Order FY2026-27 + Reg. No. 1/2025",
+  "status": "FINAL_PARTIAL",
   "cycle": "MONTHLY",
   "fixed": { "p1": 100, "p3": 200 },
   "slabs": [
@@ -26,11 +26,11 @@
     "domestic": "NET",
     "ci": "NET_BILLING",
     "settlement": "ANNUAL",
-    "capRule": "sanctionedKw",
+    "capRule": "sanctionedKw_100pct_dom_80pct_ci",
     "deemedKw": 10,
-    "dtCapPct": 100,
-    "exportRate": 0,
-    "meterFee": { "p1": 0, "p3": 0 },
-    "vnm": false
+    "dtCapPct": 50,
+    "exportRate": 2.57,
+    "meterFee": { "p1": 2500, "p3": 2500 },
+    "vnm": true
   }
 }

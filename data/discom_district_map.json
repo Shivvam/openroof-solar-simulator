@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "vintage": "2026-12-29",
+    "from": "2026-04-01",
+    "until": "2027-03-31",
+    "tier": 1,
+    "citation": "MPMKVVCL 16 districts (https://portal.mpcz.in/); MSEDCL zones/circles excl. Mumbai 400* (https://www.mahadiscom.in/); DERC/Delhi multi-DISCOM fallback (https://www.derc.gov.in/).",
+    "confidence": "MEDIUM"
+  },
+  "rules": {
+    "DL": {
+      "fallback": {
+        "discomIds": ["BSES_RAJDHANI", "BSES_YAMUNA", "TPDDL", "NDMC"],
+        "defaultDiscom": "BSES_RAJDHANI",
+        "needsChoice": true,
+        "tier": "TIER_1",
+        "climate": "COMPOSITE",
+        "deemedKw": 10,
+        "meterFee": { "p1": 1000, "p3": 1000 },
+        "citation": "BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM"
+      }
+    },
+    "MP": {
+      "districts": {
+        "BHOPAL": { "display": "Bhopal", "discomIds": ["MPMKVVCL"], "defaultDiscom": "MPMKVVCL", "tier": "TIER_2", "climate": "COMPOSITE" },
+        "VIDISHA": { "display": "Vidisha", "discomIds": ["MPMKVVCL"], "defaultDiscom": "MPMKVVCL", "tier": "TIER_2", "climate": "COMPOSITE" },
+        "RAISEN": { "display": "Raisen", "discomIds": ["MPMKVVCL"], "defaultDiscom": "MPMKVVCL", "tier": "TIER_3_RURAL", "climate": "COMPOSITE" },
+        "RAJGARH": { "display": "Rajgarh", "discomIds": ["MPMKVVCL"], "defaultDiscom": "MPMKVVCL", "tier": "TIER_3_RURAL", "climate": "COMPOSITE" },
+        "BETUL": { "display": "Betul", "discomIds": ["MPMKVVCL"], "defaultDiscom": "MPMKVVCL", "tier": "TIER_3_RURAL", "climate": "COMPOSITE" },
+        "HOSHANGABAD": { "display": "Narmadapuram", "discomIds": ["MPMKVVCL"], "defaultDiscom": "MPMKVVCL", "tier": "TIER_2", "climate": "COMPOSITE" },
+        "NARMADAPURAM": { "display": "Narmadapuram", "discomIds": ["MPMKVVCL"], "defaultDiscom": "MPMKVVCL", "tier": "TIER_2", "climate": "COMPOSITE" },
+        "SEHORE": { "display": "Sehore", "discomIds": ["MPMKVVCL"], "defaultDiscom": "MPMKVVCL", "tier": "TIER_3_RURAL", "climate": "COMPOSITE" },
+        "HARDA": { "display": "Harda", "discomIds": ["MPMKVVCL"], "defaultDiscom": "MPMKVVCL", "tier": "TIER_3_RURAL", "climate": "COMPOSITE" },
+        "GWALIOR": { "display": "Gwalior", "discomIds": ["MPMKVVCL"], "defaultDiscom": "MPMKVVCL", "tier": "TIER_2", "climate": "COMPOSITE" },
+        "BHIND": { "display": "Bhind", "discomIds": ["MPMKVVCL"], "defaultDiscom": "MPMKVVCL", "tier": "TIER_3_RURAL", "climate": "COMPOSITE" },
+        "MORENA": { "display": "Morena", "discomIds": ["MPMKVVCL"], "defaultDiscom": "MPMKVVCL", "tier": "TIER_3_RURAL", "climate": "COMPOSITE" },
+        "SHEOPUR": { "display": "Sheopur", "discomIds": ["MPMKVVCL"], "defaultDiscom": "MPMKVVCL", "tier": "TIER_3_RURAL", "climate": "COMPOSITE" },
+        "SHIVPURI": { "display": "Shivpuri", "discomIds": ["MPMKVVCL"], "defaultDiscom": "MPMKVVCL", "tier": "TIER_3_RURAL", "climate": "COMPOSITE" },
+        "DATIA": { "display": "Datia", "discomIds": ["MPMKVVCL"], "defaultDiscom": "MPMKVVCL", "tier": "TIER_3_RURAL", "climate": "COMPOSITE" },
+        "ASHOK NAGAR": { "display": "Ashoknagar", "discomIds": ["MPMKVVCL"], "defaultDiscom": "MPMKVVCL", "tier": "TIER_3_RURAL", "climate": "COMPOSITE" },
+        "ASHOKNAGAR": { "display": "Ashoknagar", "discomIds": ["MPMKVVCL"], "defaultDiscom": "MPMKVVCL", "tier": "TIER_3_RURAL", "climate": "COMPOSITE" },
+        "GUNA": { "display": "Guna", "discomIds": ["MPMKVVCL"], "defaultDiscom": "MPMKVVCL", "tier": "TIER_3_RURAL", "climate": "COMPOSITE" }
+      },
+      "defaults": { "deemedKw": 10, "meterFee": { "p1": 4150, "p3": 12450 } },
+      "excluded": "MPPKVVCL (Indore/Ujjain) and MPPooKVVCL (Jabalpur/Rewa/Sagar) districts excluded until tariff orders are ingested."
+    },
+    "MH": {
+      "excludePrefixes": ["400"],
+      "districts": {
+        "AHMED NAGAR": { "display": "Ahilyanagar", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_2", "climate": "HOT_DRY" },
+        "AKOLA": { "display": "Akola", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_2", "climate": "HOT_DRY" },
+        "AMRAVATI": { "display": "Amravati", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_2", "climate": "HOT_DRY" },
+        "AURANGABAD": { "display": "Chhatrapati Sambhajinagar", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_2", "climate": "HOT_DRY" },
+        "BEED": { "display": "Beed", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_3_RURAL", "climate": "HOT_DRY" },
+        "BHANDARA": { "display": "Bhandara", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_3_RURAL", "climate": "COMPOSITE" },
+        "BULDHANA": { "display": "Buldhana", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_3_RURAL", "climate": "HOT_DRY" },
+        "CHANDRAPUR": { "display": "Chandrapur", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_2", "climate": "HOT_DRY" },
+        "DHULE": { "display": "Dhule", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_2", "climate": "HOT_DRY" },
+        "GADCHIROLI": { "display": "Gadchiroli", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_3_RURAL", "climate": "COMPOSITE" },
+        "GONDIA": { "display": "Gondia", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_3_RURAL", "climate": "COMPOSITE" },
+        "HINGOLI": { "display": "Hingoli", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_3_RURAL", "climate": "HOT_DRY" },
+        "JALGAON": { "display": "Jalgaon", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_2", "climate": "HOT_DRY" },
+        "JALNA": { "display": "Jalna", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_3_RURAL", "climate": "HOT_DRY" },
+        "KOLHAPUR": { "display": "Kolhapur", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_2", "climate": "WARM_HUMID" },
+        "LATUR": { "display": "Latur", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_2", "climate": "HOT_DRY" },
+        "NAGPUR": { "display": "Nagpur", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_2", "climate": "HOT_DRY" },
+        "NANDED": { "display": "Nanded", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_2", "climate": "HOT_DRY" },
+        "NANDURBAR": { "display": "Nandurbar", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_3_RURAL", "climate": "HOT_DRY" },
+        "NASHIK": { "display": "Nashik", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_2", "climate": "HOT_DRY" },
+        "OSMANABAD": { "display": "Dharashiv", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_3_RURAL", "climate": "HOT_DRY" },
+        "PARBHANI": { "display": "Parbhani", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_3_RURAL", "climate": "HOT_DRY" },
+        "PUNE": { "display": "Pune", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_1", "climate": "COMPOSITE" },
+        "RAIGARH(MH)": { "display": "Raigad", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_2", "climate": "WARM_HUMID" },
+        "RATNAGIRI": { "display": "Ratnagiri", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_3_RURAL", "climate": "WARM_HUMID" },
+        "SANGLI": { "display": "Sangli", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_2", "climate": "HOT_DRY" },
+        "SATARA": { "display": "Satara", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_2", "climate": "COMPOSITE" },
+        "SINDHUDURG": { "display": "Sindhudurg", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_3_RURAL", "climate": "WARM_HUMID" },
+        "SOLAPUR": { "display": "Solapur", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_2", "climate": "HOT_DRY" },
+        "THANE": { "display": "Thane", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_1", "climate": "WARM_HUMID" },
+        "WARDHA": { "display": "Wardha", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_3_RURAL", "climate": "HOT_DRY" },
+        "WASHIM": { "display": "Washim", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_3_RURAL", "climate": "HOT_DRY" },
+        "YAVATMAL": { "display": "Yavatmal", "discomIds": ["MSEDCL"], "defaultDiscom": "MSEDCL", "tier": "TIER_3_RURAL", "climate": "HOT_DRY" }
+      },
+      "defaults": { "deemedKw": 10, "meterFee": { "p1": 500, "p3": 500 } },
+      "excluded": "Mumbai City/Suburban and 400* overlap (BEST/AEML/TATA_POWER/MSEDCL) excluded pending multi-DISCOM tariff packs."
+    }
+  }
+}

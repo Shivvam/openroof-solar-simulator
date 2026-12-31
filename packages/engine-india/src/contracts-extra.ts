@@ -146,7 +146,7 @@ export function decodeInputFromUrl(token: string): Input {
 export function exportJsonSchemas() {
   return {
     $schema: "https://json-schema.org/draft/2020-12/schema",
-    title: "IndiaSolarSimContracts",
+    title: "OpenRoofContracts",
     definitions: {
       Input: { type: "object", required: ["asOf", "location"], description: "Validated by InputSchema (Zod)" },
       Output: { type: "object", required: ["meta", "layout", "generation", "money", "bom", "artifacts"] },

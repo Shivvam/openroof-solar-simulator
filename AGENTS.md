@@ -1,4 +1,4 @@
-# India Solar Sim v5: agent rules
+# OpenRoof — Open source solar BESS proposal maker: agent rules
 Fork `michaelversluis/energysimulator-engine` (Apache-2.0) into an India-only solar, battery and EPC-proposal platform.
 
 ## Load only
@@ -8,10 +8,10 @@ This file + `phases/P<n>.md` for the current phase + the keys you need from `ref
 P0 fork+harness · P1 contracts · P2 physics · P3 money · P4 proposal · P5 data · P6 web · P7 SEO/GEO/launch
 
 ## Loop
-1. Read `STATUS.md`, then the phase file.
+1. Read `docs/STATUS.md`, then the phase file.
 2. Write the listed tests first; test name starts with its ID.
 3. Implement until `pnpm gate P<n>` exits 0.
-4. Append to `STATUS.md`: phase, commit, gate result, open `BLOCKED` items (max 5 lines). Commit. Continue to the next phase.
+4. Append to `docs/STATUS.md`: phase, commit, gate result, open `BLOCKED` items (max 5 lines). Commit. Continue to the next phase.
 
 ## Hard rules
 - TypeScript strict ESM, pnpm workspaces, Vitest, Zod, Next.js App Router.

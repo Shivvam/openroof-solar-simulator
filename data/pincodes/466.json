@@ -1,0 +1,535 @@
+{
+  "meta": {
+    "citation": "Tier-3 interim pincode shard from CC BY-SA gist (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha) + official DISCOM district rules (data/discom_district_map.json). Replace with India Post data.gov.in CSV for Tier-1.",
+    "confidence": "LOW",
+    "from": "2026-04-01",
+    "tier": 3,
+    "until": "2027-03-31",
+    "vintage": "2026-12-29"
+  },
+  "prefix3": "466",
+  "records": [
+    {
+      "capexMult": 1.08,
+      "city": "Sehore",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Sehore",
+      "lat": 23.2,
+      "lon": 77.0833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "466001",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Sehore",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Sehore",
+      "lat": 23.2,
+      "lon": 77.0833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "466111",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Sehore",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Sehore",
+      "lat": 23.2,
+      "lon": 77.0833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "466113",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Sehore",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Sehore",
+      "lat": 23.2,
+      "lon": 77.0833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "466114",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Sehore",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Sehore",
+      "lat": 23.2,
+      "lon": 77.0833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "466115",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Sehore",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Sehore",
+      "lat": 23.2,
+      "lon": 77.0833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "466116",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Sehore",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Sehore",
+      "lat": 23.2,
+      "lon": 77.0833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "466118",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Sehore",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Sehore",
+      "lat": 23.2,
+      "lon": 77.0833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "466120",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Sehore",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Sehore",
+      "lat": 23.2,
+      "lon": 77.0833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "466125",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Sehore",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Sehore",
+      "lat": 23.2,
+      "lon": 77.0833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "466221",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Sehore",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Sehore",
+      "lat": 23.2,
+      "lon": 77.0833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "466331",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Sehore",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Sehore",
+      "lat": 23.2,
+      "lon": 77.0833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "466445",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Sehore",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Sehore",
+      "lat": 23.2,
+      "lon": 77.0833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "466446",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Sehore",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Sehore",
+      "lat": 23.2,
+      "lon": 77.0833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "466448",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Sehore",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Sehore",
+      "lat": 23.2,
+      "lon": 77.0833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "466554",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Sehore",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Sehore",
+      "lat": 23.2,
+      "lon": 77.0833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "466651",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Sehore",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Sehore",
+      "lat": 23.2,
+      "lon": 77.0833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "466661",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Sehore",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Sehore",
+      "lat": 23.2,
+      "lon": 77.0833,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "466665",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    }
+  ]
+}

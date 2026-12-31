@@ -125,11 +125,22 @@ export const SubsidyDataSchema = z.object({
   extension: z.object({ ordered: z.boolean(), until: z.string().nullable(), citation: z.string().min(1) }),
 });
 
-export function validateClimateRow(row: { meta?: Meta; yieldPerKwp: number; aprMayDaily: number; julAugDaily: number }) {
+export function validateClimateRow(row: {
+  meta?: Meta;
+  yieldPerKwp: number;
+  aprMayDaily: number;
+  julAugDaily: number;
+  novDecDaily?: number;
+  northeastMonsoonCoast?: boolean;
+}) {
   const errors: string[] = [];
   if (!row.meta || !MetaSchema.safeParse(row.meta).success) errors.push("MISSING_META");
   if (row.yieldPerKwp < 1100 || row.yieldPerKwp > 1900) errors.push(`YIELD_OUT_OF_RANGE: ${row.yieldPerKwp}`);
-  if (row.julAugDaily >= row.aprMayDaily) errors.push("MONSOON_CHECK_FAILED");
+  if (row.northeastMonsoonCoast) {
+    if (row.novDecDaily !== undefined && row.novDecDaily >= row.aprMayDaily) errors.push("NE_MONSOON_CHECK_FAILED");
+  } else if (row.julAugDaily >= row.aprMayDaily) {
+    errors.push("MONSOON_CHECK_FAILED");
+  }
   return { ok: errors.length === 0, errors };
 }
 

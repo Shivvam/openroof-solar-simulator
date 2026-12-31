@@ -1,14 +1,39 @@
 {
   "meta": {
-    "vintage": "2026-12-29",
-    "from": "2026-04-01",
+    "vintage": "2026-12-30",
+    "from": "2024-02-13",
     "until": "2027-03-31",
     "tier": 1,
-    "citation": "BLOCKED: Confirm live PM Surya Ghar portal orders before production (values inherited from ref/constants.json)",
-    "confidence": "MEDIUM"
+    "citation": "MNRE Operational Guidelines (Jul 2025) + PIB PRID 2351419 (2026-12-18) + pmsuryaghar.gov.in (2026-12-28): 1 Cr cap (72L direct + 28L ULA), 96,77,338 apps as of 28 Dec 2026; mode switch lock 2026-12-31; Give-It-Up opens 2027-01-01; vendor registration paused 2026-12-22 (25% active-queue cap); regular reopens 2027-01-04T16:00+05:30; inverter update deadline 2027-01-15; JanSamarth cutoff 2027-02-28 (verify primary OM PDF).",
+    "confidence": "HIGH"
   },
-  "endDate": { "value": "2027-03-31", "citation": "MNRE PM Surya Ghar operational guidelines" },
-  "applicationCap": { "value": 10000000, "citation": "MNRE PM Surya Ghar 1 crore household target" },
-  "pauseWindow": { "from": "2026-12-18", "until": "2027-01-04T16:00:00+05:30", "citation": "pmsuryaghar.gov.in notice (confirm Tier-1)" },
-  "extension": { "ordered": false, "until": null, "citation": "No gazetted extension recorded as of 2026-12-29" }
+  "endDate": {
+    "value": "2027-03-31",
+    "citation": "MNRE Guidelines & pmsuryaghar.gov.in"
+  },
+  "applicationCap": {
+    "value": 10000000,
+    "citation": "PIB PRID 2351419: 72 lakh direct non-ULA + 28 lakh ULA"
+  },
+  "pauseWindow": {
+    "from": "2026-12-18",
+    "until": "2027-01-04T16:00:00+05:30",
+    "citation": "PIB PRID 2351419 (2026-12-18 press release; vendor tracking noted pause from 2026-12-10)"
+  },
+  "extension": {
+    "ordered": false,
+    "until": null,
+    "citation": "No gazetted Phase 2.0 extension beyond 2027-03-31 as of 2026-12-30"
+  },
+  "v2Timeline": {
+    "vendorRegistrationPausedFrom": "2026-12-22",
+    "vendorActiveQueueCapPct": 25,
+    "modeSwitchLastDate": "2026-12-31",
+    "giveItUpOpenDate": "2027-01-01",
+    "inverterDetailsUpdateBy": "2027-01-15",
+    "janSamarthCutoffDate": "2027-02-28",
+    "dbtStatutoryDays": 15,
+    "dbtPracticalDays": 45,
+    "appsAsOf20261228": 9677338
+  }
 }

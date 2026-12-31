@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "vintage": "2026-12-29",
+    "from": "2021-10-01",
+    "until": "2027-03-31",
+    "tier": 1,
+    "citation": "DERC 2021-09-30 schedule confirmed in force (derc.gov.in); Oct-2026 FPPAS 7.43% (PPAC_Order 10-12-2026); Delhi Gazette 2026-09-17 GROSS_INCL_SOLAR. BLOCKED: hardware meterFee, per-kW fixed load band & 8%/7% surcharges pending schema update.",
+    "confidence": "MEDIUM"
+  },
+  "id": "BSES_YAMUNA",
+  "aliases": ["BYPL"],
+  "state": "DL",
+  "regulator": "DERC",
+  "tariffRef": "DERC Schedule 2021-09-30 + PPAC 2026-12-10",
+  "status": "FINAL_PARTIAL",
+  "cycle": "MONTHLY",
+  "fixed": { "p1": 100, "p3": 150 },
+  "slabs": [
+    { "from": 0, "to": 200, "rate": 3.0 },
+    { "from": 200, "to": 400, "rate": 4.5 },
+    { "from": 400, "to": 800, "rate": 6.5 },
+    { "from": 800, "to": 1200, "rate": 7.0 },
+    { "from": 1200, "to": null, "rate": 8.0 }
+  ],
+  "fppa": 0,
+  "dutyPct": 5,
+  "freeUnits": { "kwh": 200, "basis": "GROSS_INCL_SOLAR", "cliff": true, "partialMaxKwh": 400, "partialCapInr": 800 },
+  "metering": {
+    "domestic": "NET",
+    "ci": "NET_BILLING",
+    "settlement": "ANNUAL",
+    "capRule": "sanctionedKw",
+    "deemedKw": 10,
+    "dtCapPct": 100,
+    "exportRate": 0,
+    "meterFee": { "p1": 1000, "p3": 1000 },
+    "vnm": true
+  }
+}

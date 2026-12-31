@@ -1,6 +1,7 @@
 import { InputSchema, buildIndiaProposal } from "@india-solar/engine";
 import { generateEngineerPdf, generateSalesPdf } from "@india-solar/proposal-pdf";
-import { lookupDiscom, lookupPincode } from "../../../../lib/fixtures.js";
+import { hasCompleteDiscomTariff, lookupDiscom } from "../../../../lib/fixtures.js";
+import { resolvePincodeServer } from "../../../../lib/pincodeStore.js";
 import { SIGN_SECRET } from "../../../../lib/handlers.js";
 import { verifyStatelessPdfSig } from "../../../../lib/rateLimit.js";
 
@@ -29,18 +30,20 @@ export async function GET(req: Request, ctx: { params: Promise<{ id: string }> }
   if (!parsed.success) {
     return Response.json({ error: "INVALID_INPUT", issues: parsed.error.issues }, { status: 400 });
   }
-  const pin = lookupPincode(parsed.data.location.pincode);
+  const pin = resolvePincodeServer(parsed.data.location.pincode);
   const pack = lookupDiscom(parsed.data.location.discomId);
   if (!pin || !pack) return Response.json({ error: "UNKNOWN_LOCATION_OR_DISCOM" }, { status: 404 });
+  if (!hasCompleteDiscomTariff(pack)) return Response.json({ error: "DISCOM_TARIFF_UNAVAILABLE", discomId: pack.id }, { status: 422 });
 
   const output = buildIndiaProposal({ input: parsed.data, pack, pincode: pin });
+  const brand = {
+    company: parsed.data.epc?.company,
+    rep: parsed.data.epc?.rep,
+    customer: parsed.data.epc?.customer?.trim() || undefined,
+  };
   const pdf = packType === "engineer"
-    ? await generateEngineerPdf(output)
-    : await generateSalesPdf(output, {
-        company: parsed.data.epc?.company,
-        rep: parsed.data.epc?.rep,
-        customer: parsed.data.epc?.customer,
-      });
+    ? await generateEngineerPdf(output, brand)
+    : await generateSalesPdf(output, brand);
 
   return new Response(new Uint8Array(pdf), {
     status: 200,

@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "citation": "Tier-3 interim pincode shard from CC BY-SA gist (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha) + official DISCOM district rules (data/discom_district_map.json). Replace with India Post data.gov.in CSV for Tier-1.",
+    "confidence": "LOW",
+    "from": "2026-04-01",
+    "tier": 3,
+    "until": "2027-03-31",
+    "vintage": "2026-12-29"
+  },
+  "prefix3": "480",
+  "records": [
+    {
+      "capexMult": 1.08,
+      "city": "Betul",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Betul",
+      "lat": 21.9153,
+      "lon": 77.8961,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "480441",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    }
+  ]
+}

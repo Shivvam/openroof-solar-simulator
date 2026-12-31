@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "vintage": "2026-12-30",
+    "from": "2026-04-01",
+    "until": "2027-03-31",
+    "tier": 1,
+    "citation": "DERC Tariff Schedule FY 2021-22 (primary PDF), DERC PPAC Order Oct 2026 (7.43%), Delhi Solar Policy 2023 2nd Amendment (2026-09-17). BLOCKED: primary pension surcharge confirmation, physical net-meter hardware cost, live Dec-2026 PPAC.",
+    "confidence": "HIGH"
+  },
+  "id": "BSES_YAMUNA",
+  "aliases": [
+    "BYPL"
+  ],
+  "state": "DL",
+  "regulator": "DERC",
+  "tariffRef": "DERC Tariff Schedule FY 2021-22 (in force FY 2026-27) + Monthly PPAC",
+  "status": "FINAL",
+  "cycle": "MONTHLY",
+  "variants": [
+    "URBAN"
+  ],
+  "defaultVariant": "URBAN",
+  "energyModel": {
+    "mode": "TELESCOPIC",
+    "wheelingIncludedInSlabs": true,
+    "wheelingPerKwh": 0,
+    "slabs": [
+      {
+        "from": 0,
+        "to": 200,
+        "rate": 3
+      },
+      {
+        "from": 200,
+        "to": 400,
+        "rate": 4.5
+      },
+      {
+        "from": 400,
+        "to": 800,
+        "rate": 6.5
+      },
+      {
+        "from": 800,
+        "to": 1200,
+        "rate": 7
+      },
+      {
+        "from": 1200,
+        "to": null,
+        "rate": 8
+      }
+    ]
+  },
+  "fixedModel": {
+    "mode": "PER_KW_BANDED",
+    "loadBands": [
+      {
+        "minKw": 0,
+        "maxKw": 2,
+        "rate": 20,
+        "basis": "PER_KW"
+      },
+      {
+        "minKw": 2,
+        "maxKw": 5,
+        "rate": 50,
+        "basis": "PER_KW"
+      },
+      {
+        "minKw": 5,
+        "maxKw": 15,
+        "rate": 100,
+        "basis": "PER_KW"
+      },
+      {
+        "minKw": 15,
+        "maxKw": 25,
+        "rate": 200,
+        "basis": "PER_KW"
+      },
+      {
+        "minKw": 25,
+        "maxKw": null,
+        "rate": 250,
+        "basis": "PER_KW"
+      }
+    ]
+  },
+  "surcharges": [
+    {
+      "code": "RA_DEFICIT",
+      "basis": "PERCENT_OF_ENERGY_PLUS_FIXED",
+      "value": 8,
+      "dynamicMonthly": false,
+      "vintage": "2021-09"
+    },
+    {
+      "code": "PENSION",
+      "basis": "PERCENT_OF_ENERGY_PLUS_FIXED",
+      "value": 7,
+      "dynamicMonthly": false,
+      "vintage": "2026-07"
+    },
+    {
+      "code": "PPAC",
+      "basis": "PERCENT_OF_ENERGY_PLUS_FIXED",
+      "value": 7.43,
+      "dynamicMonthly": true,
+      "vintage": "2026-10"
+    }
+  ],
+  "dutyModel": {
+    "mode": "PERCENT_OF_ENERGY",
+    "ratePct": 5
+  },
+  "freeUnits": {
+    "enabledByDefault": false,
+    "schemeName": "Delhi Domestic Electricity Subsidy (Opt-In)",
+    "basis": "GROSS_INCL_SOLAR",
+    "fullMaxKwh": 200,
+    "partialMaxKwh": 400,
+    "partialPct": 50,
+    "partialCapInr": 800,
+    "cliff": true
+  },
+  "metering": {
+    "domestic": "NET",
+    "ci": "NET_BILLING",
+    "settlement": "ANNUAL",
+    "capRule": "sanctionedKw",
+    "deemedKw": 10,
+    "dtCapPct": 100,
+    "exportRate": 0,
+    "networkChargePerKwh": 0,
+    "solarFixedRebatePerKw": 0,
+    "fees": {
+      "applicationFee": 1000,
+      "labTestingFee": {
+        "p1": null,
+        "p3WholeCurrent": null,
+        "p3CtPt": null
+      },
+      "meterHardwareCost": {
+        "p1": null,
+        "p3WholeCurrent": null,
+        "p3CtPt": null
+      }
+    },
+    "vnm": true
+  },
+  "verificationBenchmarks": {
+    "assumptions": "3 kW sanctioned load, Oct-2026 PPAC 7.43%",
+    "kwh150Inr": null,
+    "kwh350Inr": null,
+    "kwh700Inr": null
+  }
+}

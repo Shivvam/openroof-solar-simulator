@@ -1,0 +1,854 @@
+{
+  "meta": {
+    "citation": "Tier-3 interim pincode shard from CC BY-SA gist (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha) + official DISCOM district rules (data/discom_district_map.json). Replace with India Post data.gov.in CSV for Tier-1.",
+    "confidence": "LOW",
+    "from": "2026-04-01",
+    "tier": 3,
+    "until": "2027-03-31",
+    "vintage": "2026-12-29"
+  },
+  "prefix3": "464",
+  "records": [
+    {
+      "capexMult": 1.0,
+      "city": "Vidisha",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Vidisha",
+      "lat": 23.5333,
+      "lon": 77.8167,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464001",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Vidisha",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Vidisha",
+      "lat": 23.5333,
+      "lon": 77.8167,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464111",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Vidisha",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Vidisha",
+      "lat": 23.5333,
+      "lon": 77.8167,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464113",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Vidisha",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Vidisha",
+      "lat": 23.5333,
+      "lon": 77.8167,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464114",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Vidisha",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Vidisha",
+      "lat": 23.5333,
+      "lon": 77.8167,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464220",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Vidisha",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Vidisha",
+      "lat": 23.5333,
+      "lon": 77.8167,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464221",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Vidisha",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Vidisha",
+      "lat": 23.5333,
+      "lon": 77.8167,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464224",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Vidisha",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Vidisha",
+      "lat": 23.5333,
+      "lon": 77.8167,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464226",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Vidisha",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Vidisha",
+      "lat": 23.5333,
+      "lon": 77.8167,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464228",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Vidisha",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Vidisha",
+      "lat": 23.5333,
+      "lon": 77.8167,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464240",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Vidisha",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Vidisha",
+      "lat": 23.5333,
+      "lon": 77.8167,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464258",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Vidisha",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Vidisha",
+      "lat": 23.5333,
+      "lon": 77.8167,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464331",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Vidisha",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Vidisha",
+      "lat": 23.5333,
+      "lon": 77.8167,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464337",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Raisen",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Raisen",
+      "lat": 23.3333,
+      "lon": 77.8,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464551",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Raisen",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Raisen",
+      "lat": 23.3333,
+      "lon": 77.8,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464651",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Raisen",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Raisen",
+      "lat": 23.3333,
+      "lon": 77.8,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464661",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Raisen",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Raisen",
+      "lat": 23.3333,
+      "lon": 77.8,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464665",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Raisen",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Raisen",
+      "lat": 23.3333,
+      "lon": 77.8,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464668",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Raisen",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Raisen",
+      "lat": 23.3333,
+      "lon": 77.8,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464671",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Raisen",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Raisen",
+      "lat": 23.3333,
+      "lon": 77.8,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464672",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Raisen",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Raisen",
+      "lat": 23.3333,
+      "lon": 77.8,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464770",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Raisen",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Raisen",
+      "lat": 23.3333,
+      "lon": 77.8,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464774",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Raisen",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Raisen",
+      "lat": 23.3333,
+      "lon": 77.8,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464776",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Raisen",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Raisen",
+      "lat": 23.3333,
+      "lon": 77.8,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464881",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Raisen",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Raisen",
+      "lat": 23.3333,
+      "lon": 77.8,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464884",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Raisen",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Raisen",
+      "lat": 23.3333,
+      "lon": 77.8,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464886",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Raisen",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Raisen",
+      "lat": 23.3333,
+      "lon": 77.8,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464986",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.08,
+      "city": "Raisen",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Raisen",
+      "lat": 23.3333,
+      "lon": 77.8,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464990",
+      "state": "MP",
+      "tier": "TIER_3_RURAL"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "464993",
+      "state": "MP",
+      "tier": "TIER_2"
+    }
+  ]
+}

@@ -3,33 +3,35 @@
     "vintage": "2026-12-29",
     "from": "2026-04-01",
     "until": "2027-03-31",
-    "tier": 2,
-    "citation": "BLOCKED: Verify MPMKVVCL FY26-27 final tariff order (MPERC)",
-    "confidence": "LOW"
+    "tier": 1,
+    "citation": "MPERC P.No.140/2025 FY2026-27 (mperc.in), portal.mpcz.in duty (9%<=100u, 12%>100u), RG-39(II)/2024 + ARG-39(II)(i)/2026. BLOCKED: exportRate, hardware meter cost, Nov-26 FPPAS, unit-banded urban fixed charge (schema pending). Lab testing charges incl GST shown as meterFee (waived under PMSG).",
+    "confidence": "MEDIUM"
   },
   "id": "MPMKVVCL",
+  "aliases": [],
   "state": "MP",
   "regulator": "MPERC",
-  "tariffRef": "MPERC-FIXTURE-2026-27",
-  "status": "BLOCKED",
+  "tariffRef": "MPERC P.No.140/2025 dated 2026-03-26",
+  "status": "FINAL_PARTIAL",
   "cycle": "MONTHLY",
-  "fixed": { "p1": 120, "p3": 250 },
+  "fixed": { "p1": 134, "p3": 250 },
   "slabs": [
-    { "from": 0, "to": 100, "rate": 4.5 },
-    { "from": 100, "to": 300, "rate": 6.8 },
-    { "from": 300, "to": null, "rate": 8.2 }
+    { "from": 0, "to": 50, "rate": 4.71 },
+    { "from": 50, "to": 150, "rate": 5.67 },
+    { "from": 150, "to": 300, "rate": 7.05 },
+    { "from": 300, "to": null, "rate": 7.24 }
   ],
-  "fppa": 0.15,
-  "dutyPct": 9,
+  "fppa": 0,
+  "dutyPct": 12,
   "metering": {
     "domestic": "NET",
-    "ci": "NET_BILLING",
+    "ci": "NET",
     "settlement": "ANNUAL",
     "capRule": "sanctionedKw",
     "deemedKw": 10,
     "dtCapPct": 80,
-    "exportRate": 3.2,
-    "meterFee": { "p1": 4000, "p3": 9000 },
-    "vnm": false
+    "exportRate": 0,
+    "meterFee": { "p1": 4150, "p3": 12450 },
+    "vnm": true
   }
 }

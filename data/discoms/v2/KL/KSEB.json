@@ -1,0 +1,222 @@
+{
+  "meta": {
+    "vintage": "2026-12-30",
+    "from": "2025-04-01",
+    "until": "2027-03-31",
+    "tier": 1,
+    "citation": "KSERC Retail Tariff Order dt 2024-12-05 (eff. 2025-04-01 to 2027-03-31). BLOCKED: 1-Ph fixed 301-500u & 3-Ph 151-200/301-500u, live fuel surcharge, exportRate, meterFee.",
+    "confidence": "MEDIUM"
+  },
+  "id": "KSEB",
+  "aliases": [
+    "KSEBL"
+  ],
+  "state": "KL",
+  "regulator": "KSERC",
+  "tariffRef": "KSERC Retail Tariff Order dated 2024-12-05 (FY 2025-27)",
+  "status": "FINAL_PARTIAL",
+  "cycle": "MONTHLY",
+  "variants": [
+    "URBAN"
+  ],
+  "defaultVariant": "URBAN",
+  "energyModel": {
+    "mode": "HYBRID_TELESCOPIC_CLIFF",
+    "wheelingIncludedInSlabs": true,
+    "wheelingPerKwh": 0,
+    "groups": [
+      {
+        "maxCycleUnits": 250,
+        "groupCode": "LT-I_TELESCOPIC",
+        "mode": "TELESCOPIC",
+        "slabs": [
+          {
+            "from": 0,
+            "to": 50,
+            "rate": 3.35
+          },
+          {
+            "from": 50,
+            "to": 100,
+            "rate": 4.25
+          },
+          {
+            "from": 100,
+            "to": 150,
+            "rate": 5.35
+          },
+          {
+            "from": 150,
+            "to": 200,
+            "rate": 7.2
+          },
+          {
+            "from": 200,
+            "to": 250,
+            "rate": 8.5
+          }
+        ]
+      },
+      {
+        "maxCycleUnits": null,
+        "groupCode": "LT-I_NON_TELESCOPIC",
+        "mode": "NON_TELESCOPIC",
+        "slabs": [
+          {
+            "from": 250,
+            "to": 300,
+            "rate": 6.75
+          },
+          {
+            "from": 300,
+            "to": 350,
+            "rate": 7.6
+          },
+          {
+            "from": 350,
+            "to": 400,
+            "rate": 7.95
+          },
+          {
+            "from": 400,
+            "to": 500,
+            "rate": 8.25
+          },
+          {
+            "from": 500,
+            "to": null,
+            "rate": 9.2
+          }
+        ]
+      }
+    ]
+  },
+  "fixedModel": {
+    "mode": "CONSUMPTION_BANDED",
+    "consumptionBands": [
+      {
+        "from": 0,
+        "to": 50,
+        "p1": 50,
+        "p3": 130
+      },
+      {
+        "from": 50,
+        "to": 100,
+        "p1": 85,
+        "p3": 175
+      },
+      {
+        "from": 100,
+        "to": 150,
+        "p1": 105,
+        "p3": 205
+      },
+      {
+        "from": 150,
+        "to": 200,
+        "p1": 140,
+        "p3": null
+      },
+      {
+        "from": 200,
+        "to": 250,
+        "p1": 160,
+        "p3": 235
+      },
+      {
+        "from": 250,
+        "to": 300,
+        "p1": 220,
+        "p3": 240
+      },
+      {
+        "from": 300,
+        "to": 350,
+        "p1": null,
+        "p3": null
+      },
+      {
+        "from": 350,
+        "to": 400,
+        "p1": null,
+        "p3": null
+      },
+      {
+        "from": 400,
+        "to": 500,
+        "p1": null,
+        "p3": null
+      },
+      {
+        "from": 500,
+        "to": null,
+        "p1": 310,
+        "p3": 310
+      }
+    ]
+  },
+  "surcharges": [
+    {
+      "code": "FPPAS",
+      "basis": "PER_KWH",
+      "value": 0,
+      "dynamicMonthly": true,
+      "vintage": null
+    }
+  ],
+  "dutyModel": {
+    "mode": "PERCENT_OF_ENERGY",
+    "ratePct": 10
+  },
+  "tod": [
+    {
+      "block": "SOLAR",
+      "from": 6,
+      "to": 18,
+      "mult": 0.9,
+      "appliesTo": "DOMESTIC_3PH_GT_250U"
+    },
+    {
+      "block": "PEAK",
+      "from": 18,
+      "to": 22,
+      "mult": 1.25,
+      "appliesTo": "DOMESTIC_3PH_GT_250U"
+    },
+    {
+      "block": "OFF_PEAK",
+      "from": 22,
+      "to": 6,
+      "mult": 1,
+      "appliesTo": "DOMESTIC_3PH_GT_250U"
+    }
+  ],
+  "metering": {
+    "domestic": "NET",
+    "ci": "NET_BILLING",
+    "settlement": "ANNUAL",
+    "deemedKw": 10,
+    "dtCapPct": null,
+    "exportRate": null,
+    "fees": {
+      "applicationFee": null,
+      "labTestingFee": {
+        "p1": null,
+        "p3WholeCurrent": null,
+        "p3CtPt": null
+      },
+      "meterHardwareCost": {
+        "p1": null,
+        "p3WholeCurrent": null,
+        "p3CtPt": null
+      }
+    }
+  },
+  "verificationBenchmarks": {
+    "assumptions": "1-Ph domestic, 10% duty on energy; 350u null until KSERC 301-350u fixed band pinned",
+    "kwh150Inr": 817.25,
+    "kwh350Inr": null,
+    "kwh700Inr": 7394
+  }
+}

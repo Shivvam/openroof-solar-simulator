@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "vintage": "2026-12-29",
+    "from": "2026-04-01",
+    "until": "2027-03-31",
+    "tier": 1,
+    "citation": "MERC Case No. 75 of 2025 (2026-03-25) LT-I(B) Residential — NO 100-unit free cliff. Slabs store energy+wheeling (Rs 1.60/kWh) combined; duty 16%. BLOCKED: FAC, residential ToD, hardware meterFee.",
+    "confidence": "MEDIUM"
+  },
+  "id": "MSEDCL",
+  "aliases": [],
+  "state": "MH",
+  "regulator": "MERC",
+  "tariffRef": "MERC Case No. 75/2025 dated 2026-03-25",
+  "status": "FINAL_PARTIAL",
+  "cycle": "MONTHLY",
+  "fixed": { "p1": 130, "p3": 435 },
+  "slabs": [
+    { "from": 0, "to": 100, "rate": 5.56 },
+    { "from": 100, "to": 300, "rate": 12.4 },
+    { "from": 300, "to": 500, "rate": 16.63 },
+    { "from": 500, "to": null, "rate": 19.13 }
+  ],
+  "fppa": 0,
+  "dutyPct": 16,
+  "metering": {
+    "domestic": "NET",
+    "ci": "NET_BILLING",
+    "settlement": "ANNUAL",
+    "capRule": "sanctionedKw_or_5MW",
+    "deemedKw": 10,
+    "dtCapPct": 70,
+    "exportRate": 2.82,
+    "meterFee": { "p1": 500, "p3": 500 },
+    "vnm": true
+  }
+}

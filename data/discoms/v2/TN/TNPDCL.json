@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "vintage": "2026-12-30",
+    "from": "2026-05-10",
+    "until": "2027-03-31",
+    "tier": 1,
+    "citation": "TNERC Orders No. 4, 5 & 7/2026 + G.O.(Ms) No. 50 (2026-05-10). BLOCKED: primary PDF confirmation of Rs 0 fixed, domestic solar networkChargePerKwh, exportRate, meterFee.",
+    "confidence": "MEDIUM"
+  },
+  "id": "TNPDCL",
+  "aliases": [
+    "TANGEDCO",
+    "TNEB"
+  ],
+  "state": "TN",
+  "regulator": "TNERC",
+  "tariffRef": "TNERC Orders No. 4, 5 & 7 of 2026 + G.O.(Ms) No. 50 (2026-05-10)",
+  "status": "FINAL_PARTIAL",
+  "cycle": "BIMONTHLY",
+  "variants": [
+    "URBAN"
+  ],
+  "defaultVariant": "URBAN",
+  "energyModel": {
+    "mode": "CONSUMPTION_GROUP",
+    "wheelingIncludedInSlabs": true,
+    "wheelingPerKwh": 0,
+    "groups": [
+      {
+        "maxCycleUnits": 500,
+        "groupCode": "LT-IA_TIER1",
+        "mode": "TELESCOPIC",
+        "slabs": [
+          {
+            "from": 0,
+            "to": 200,
+            "rate": 0
+          },
+          {
+            "from": 200,
+            "to": 400,
+            "rate": 4.7
+          },
+          {
+            "from": 400,
+            "to": 500,
+            "rate": 6.3
+          }
+        ]
+      },
+      {
+        "maxCycleUnits": null,
+        "groupCode": "LT-IA_TIER2",
+        "mode": "TELESCOPIC",
+        "slabs": [
+          {
+            "from": 0,
+            "to": 100,
+            "rate": 0
+          },
+          {
+            "from": 100,
+            "to": 400,
+            "rate": 4.7
+          },
+          {
+            "from": 400,
+            "to": 500,
+            "rate": 6.3
+          },
+          {
+            "from": 500,
+            "to": 600,
+            "rate": 8.4
+          },
+          {
+            "from": 600,
+            "to": 800,
+            "rate": 9.45
+          },
+          {
+            "from": 800,
+            "to": 1000,
+            "rate": 10.5
+          },
+          {
+            "from": 1000,
+            "to": null,
+            "rate": 11.55
+          }
+        ]
+      }
+    ]
+  },
+  "fixedModel": {
+    "mode": "FLAT_BY_PHASE",
+    "flatByPhase": {
+      "p1": 0,
+      "p3": 0
+    }
+  },
+  "surcharges": [],
+  "dutyModel": {
+    "mode": "NONE",
+    "ratePct": 0
+  },
+  "metering": {
+    "domestic": "NET",
+    "ci": "NET_BILLING",
+    "settlement": "ANNUAL",
+    "deemedKw": 10,
+    "dtCapPct": null,
+    "exportRate": null,
+    "networkChargePerKwh": null,
+    "fees": {
+      "applicationFee": null,
+      "labTestingFee": {
+        "p1": null,
+        "p3WholeCurrent": null,
+        "p3CtPt": null
+      },
+      "meterHardwareCost": {
+        "p1": null,
+        "p3WholeCurrent": null,
+        "p3CtPt": null
+      }
+    }
+  },
+  "verificationBenchmarks": {
+    "assumptions": "Bi-monthly energy / 2 (300/700/1400 bi-monthly kWh)",
+    "kwh150Inr": 235,
+    "kwh350Inr": 1912.5,
+    "kwh700Inr": 5745
+  }
+}

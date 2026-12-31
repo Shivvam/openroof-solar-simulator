@@ -1,59 +1,61 @@
-import type { Metadata } from "next";
-import Link from "next/link";
+import type { Metadata, Viewport } from "next";
 import React from "react";
+import { JsonLd } from "../components/JsonLd.js";
+import { SiteFooter } from "../components/SiteFooter.js";
+import { SiteHeader } from "../components/SiteHeader.js";
+import { DEFAULT_DESCRIPTION, DEFAULT_TITLE, OG_IMAGE_PATH, SITE_NAME, buildSiteJsonLd } from "../lib/seoMeta.js";
+import { SITE_URL } from "../lib/seoData.js";
 import "./globals.css";
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+};
 
 export const metadata: Metadata = {
   title: {
-    default: "India Solar Sim — Rooftop Solar, Battery & Subsidy Simulator",
-    template: "%s | India Solar Sim",
+    default: DEFAULT_TITLE,
+    template: `%s | ${SITE_NAME}`,
   },
-  description:
-    "India-only rooftop solar, LFP/lead-acid battery, PM Surya Ghar subsidy, composite GST, and DISCOM net-metering simulator with dual-pack PDF proposals.",
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://indiasolarsim.in"),
+  description: DEFAULT_DESCRIPTION,
+  keywords: [
+    "free solar simulator India",
+    "solar and battery simulator India",
+    "BESS estimator India",
+    "solar panel size calculator India",
+    "rooftop solar cost estimator India",
+    "free solar proposal PDF generator",
+    "PM Surya Ghar subsidy simulator",
+  ],
+  openGraph: {
+    type: "website",
+    siteName: SITE_NAME,
+    title: DEFAULT_TITLE,
+    description: DEFAULT_DESCRIPTION,
+    url: SITE_URL,
+    locale: "en_IN",
+    images: [{ url: OG_IMAGE_PATH, width: 1200, height: 630, alt: DEFAULT_TITLE }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: DEFAULT_TITLE,
+    description: DEFAULT_DESCRIPTION,
+    images: [OG_IMAGE_PATH],
+  },
+  robots: { index: true, follow: true },
+  metadataBase: new URL(SITE_URL),
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en-IN">
       <body>
-        <header className="site-header">
-          <div className="header-inner">
-            <Link href="/" className="brand">
-              <span className="brand-dot" aria-hidden="true" />
-              India Solar Sim
-            </Link>
-            <nav className="nav" aria-label="Primary navigation">
-              <Link href="/">Simulator</Link>
-              <Link href="/solar-subsidy/madhya-pradesh">Subsidy</Link>
-              <Link href="/solar-panel/bhopal">City Prices</Link>
-              <Link href="/discom/MPMKVVCL/net-metering">Net Metering</Link>
-              <Link href="/epc-tools/size-calculator">EPC Tools</Link>
-              <Link href="/for-installers">For Installers</Link>
-              <Link href="/for-installers/embed">Embed</Link>
-            </nav>
-          </div>
-        </header>
+        <JsonLd data={buildSiteJsonLd()} />
+        <SiteHeader />
+
         {children}
-        <footer className="site-footer">
-          <div className="footer-inner">
-            <div>
-              <strong>India Solar Sim</strong> — Independent India rooftop solar &amp; battery modeling tool.
-              Physics harness adapted from Apache-2.0 licensed open-source concepts (not affiliated with Energy Simulator).
-            </div>
-            <div className="small">
-              Data notice: Tariffs, meter fees, and OEM electrical specs bundled in this build include synthetic/reference fixtures
-              flagged as <code>FIXTURE</code> or <code>LOW</code> confidence until confirmed against Tier-1 SERC orders.
-            </div>
-            <div className="row-wrap small">
-              <Link href="/for-battery-suppliers">Battery Suppliers</Link>
-              <Link href="/epc-tools/proposal-builder">Proposal Builder</Link>
-              <Link href="/hi/solar-subsidy/madhya-pradesh">हिन्दी</Link>
-              <Link href="/llms.txt">llms.txt</Link>
-              <Link href="/robots.txt">robots.txt</Link>
-            </div>
-          </div>
-        </footer>
+
+        <SiteFooter />
       </body>
     </html>
   );

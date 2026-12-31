@@ -1,0 +1,943 @@
+{
+  "meta": {
+    "citation": "Tier-3 interim pincode shard from CC BY-SA gist (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha) + official DISCOM district rules (data/discom_district_map.json). Replace with India Post data.gov.in CSV for Tier-1.",
+    "confidence": "LOW",
+    "from": "2026-04-01",
+    "tier": 3,
+    "until": "2027-03-31",
+    "vintage": "2026-12-29"
+  },
+  "prefix3": "462",
+  "records": [
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462001",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462002",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462003",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462004",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462007",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462008",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462010",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462011",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462013",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2189,
+      "lon": 77.4226,
+      "meta": {
+        "citation": "MPMKVVCL Bhopal (https://portal.mpcz.in/web/tariff-details/); meterFee reflects May 2025 Smart/Net Meter testing charges incl. 18% GST (1ph Rs.4150, 3ph whole current Rs.7720); verify separate hardware purchase cost if applicable",
+        "confidence": "HIGH",
+        "from": "2026-04-01",
+        "tier": 1,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 7720
+      },
+      "needsChoice": false,
+      "pincode": "462016",
+      "state": "MP",
+      "sunHours": 5.16,
+      "tier": "TIER_2",
+      "yieldPerKwp": 1598
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462022",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462023",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462024",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462026",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462027",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462030",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462031",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462033",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462036",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462037",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462038",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462039",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462041",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462042",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462043",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462044",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462045",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462046",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462047",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462100",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462101",
+      "state": "MP",
+      "tier": "TIER_2"
+    },
+    {
+      "capexMult": 1.0,
+      "city": "Bhopal",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "MPMKVVCL",
+      "discomIds": [
+        "MPMKVVCL"
+      ],
+      "district": "Bhopal",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); MP district mapping via discom_district_map.json; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 4150,
+        "p3": 12450
+      },
+      "needsChoice": false,
+      "pincode": "462120",
+      "state": "MP",
+      "tier": "TIER_2"
+    }
+  ]
+}

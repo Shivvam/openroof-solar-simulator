@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "vintage": "2026-12-30",
+    "from": "2026-04-01",
+    "until": "2027-03-31",
+    "tier": 1,
+    "citation": "KERC Tariff Order dt 2025-03-27 (LT-1 FY 2026-27 col), P&G 0.35/u (2025-03-18), 9% tax. BLOCKED: direct KERC PDF archive, confirm 9% tax base (E vs E+F), exportRate, meterFee, live FPPCA.",
+    "confidence": "MEDIUM"
+  },
+  "id": "MESCOM",
+  "aliases": [],
+  "state": "KA",
+  "regulator": "KERC",
+  "tariffRef": "KERC Tariff Order dated 2025-03-27 (LT-1 Domestic FY 2026-27)",
+  "status": "FINAL_PARTIAL",
+  "cycle": "MONTHLY",
+  "variants": [
+    "URBAN"
+  ],
+  "defaultVariant": "URBAN",
+  "energyModel": {
+    "mode": "FLAT",
+    "wheelingIncludedInSlabs": true,
+    "wheelingPerKwh": 0,
+    "slabs": [
+      {
+        "from": 0,
+        "to": null,
+        "rate": 5.8
+      }
+    ]
+  },
+  "fixedModel": {
+    "mode": "PER_KW_FLAT",
+    "perKwFlat": {
+      "ratePerKw": 150,
+      "highUsageThresholdUnits": null,
+      "highUsageRatePerKw": null
+    }
+  },
+  "surcharges": [
+    {
+      "code": "PENSION",
+      "basis": "PER_KWH",
+      "value": 0.35,
+      "dynamicMonthly": false,
+      "vintage": "2026-04"
+    },
+    {
+      "code": "FPPCA",
+      "basis": "PER_KWH",
+      "value": 0,
+      "dynamicMonthly": true,
+      "vintage": null
+    }
+  ],
+  "dutyModel": {
+    "mode": "PERCENT_OF_ENERGY_PLUS_FIXED",
+    "ratePct": 9
+  },
+  "freeUnits": {
+    "enabledByDefault": false,
+    "schemeName": "Gruha Jyothi Karnataka",
+    "basis": "PERSONALIZED_AVG_PLUS_10PCT",
+    "fullMaxKwh": 200,
+    "cliff": true
+  },
+  "metering": {
+    "domestic": "NET",
+    "ci": "NET_BILLING",
+    "settlement": "ANNUAL",
+    "capRule": "sanctionedKw",
+    "deemedKw": 10,
+    "dtCapPct": null,
+    "exportRate": null,
+    "networkChargePerKwh": 0,
+    "solarFixedRebatePerKw": null,
+    "fees": {
+      "applicationFee": null,
+      "labTestingFee": {
+        "p1": null,
+        "p3WholeCurrent": null,
+        "p3CtPt": null
+      },
+      "meterHardwareCost": {
+        "p1": null,
+        "p3WholeCurrent": null,
+        "p3CtPt": null
+      }
+    },
+    "vnm": true
+  },
+  "verificationBenchmarks": {
+    "assumptions": "2 kW sanctioned load, 9% tax on E+F, excl. FPPCA & true-up",
+    "kwh150Inr": 1327.8,
+    "kwh350Inr": 2662.2,
+    "kwh700Inr": 4997.4
+  }
+}

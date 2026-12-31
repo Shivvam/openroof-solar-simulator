@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "vintage": "2026-12-30",
+    "from": "2026-04-01",
+    "until": "2027-03-31",
+    "tier": 1,
+    "citation": "TGERC RST Order FY 2026-27 (O.P. Nos. 79 & 80/2025 dt 2026-03-30), Reg. No. 1/2025. BLOCKED: archive primary PDF (MEDIUM->HIGH), live FSA, meter hardware cost.",
+    "confidence": "MEDIUM"
+  },
+  "id": "TGNPDCL",
+  "aliases": [
+    "TSNPDCL"
+  ],
+  "state": "TG",
+  "regulator": "TGERC",
+  "tariffRef": "TGERC O.P. Nos. 79 & 80 of 2025 dated 2026-03-30 (FY 2026-27)",
+  "status": "FINAL_PARTIAL",
+  "cycle": "MONTHLY",
+  "variants": [
+    "URBAN"
+  ],
+  "defaultVariant": "URBAN",
+  "energyModel": {
+    "mode": "CONSUMPTION_GROUP",
+    "wheelingIncludedInSlabs": true,
+    "wheelingPerKwh": 0,
+    "groups": [
+      {
+        "maxCycleUnits": 100,
+        "groupCode": "LT-I(A)",
+        "mode": "TELESCOPIC",
+        "slabs": [
+          {
+            "from": 0,
+            "to": 50,
+            "rate": 1.95
+          },
+          {
+            "from": 50,
+            "to": 100,
+            "rate": 3.1
+          }
+        ]
+      },
+      {
+        "maxCycleUnits": 200,
+        "groupCode": "LT-I(B)(i)",
+        "mode": "TELESCOPIC",
+        "slabs": [
+          {
+            "from": 0,
+            "to": 100,
+            "rate": 3.4
+          },
+          {
+            "from": 100,
+            "to": 200,
+            "rate": 4.8
+          }
+        ]
+      },
+      {
+        "maxCycleUnits": null,
+        "groupCode": "LT-I(B)(ii)",
+        "mode": "TELESCOPIC",
+        "slabs": [
+          {
+            "from": 0,
+            "to": 200,
+            "rate": 5.1
+          },
+          {
+            "from": 200,
+            "to": 300,
+            "rate": 7.7
+          },
+          {
+            "from": 300,
+            "to": 400,
+            "rate": 9
+          },
+          {
+            "from": 400,
+            "to": 800,
+            "rate": 9.5
+          },
+          {
+            "from": 800,
+            "to": null,
+            "rate": 10
+          }
+        ]
+      }
+    ]
+  },
+  "fixedModel": {
+    "mode": "PER_KW_FLAT",
+    "perKwFlat": {
+      "ratePerKw": 10,
+      "highUsageThresholdUnits": 800,
+      "highUsageRatePerKw": 50
+    }
+  },
+  "surcharges": [
+    {
+      "code": "CUSTOMER_CHARGE",
+      "basis": "CONSUMPTION_BANDED_FLAT",
+      "dynamicMonthly": false,
+      "bands": [
+        {
+          "from": 0,
+          "to": 50,
+          "amount": 40
+        },
+        {
+          "from": 50,
+          "to": 100,
+          "amount": 70
+        },
+        {
+          "from": 100,
+          "to": 200,
+          "amount": 90
+        },
+        {
+          "from": 200,
+          "to": 300,
+          "amount": 100
+        },
+        {
+          "from": 300,
+          "to": 400,
+          "amount": 120
+        },
+        {
+          "from": 400,
+          "to": 800,
+          "amount": 140
+        },
+        {
+          "from": 800,
+          "to": null,
+          "amount": 160
+        }
+      ]
+    },
+    {
+      "code": "FSA",
+      "basis": "PER_KWH",
+      "value": 0,
+      "dynamicMonthly": true,
+      "vintage": null
+    }
+  ],
+  "dutyModel": {
+    "mode": "PER_KWH",
+    "ratePerKwh": 0.06
+  },
+  "freeUnits": {
+    "enabledByDefault": false,
+    "schemeName": "Gruha Jyothi Telangana (White Ration Card)",
+    "basis": "IMPORT_ONLY",
+    "fullMaxKwh": 200,
+    "cliff": true
+  },
+  "metering": {
+    "domestic": "NET",
+    "ci": "NET_BILLING",
+    "settlement": "ANNUAL",
+    "capRule": "sanctionedKw",
+    "deemedKw": 10,
+    "dtCapPct": 50,
+    "exportRate": 2.57,
+    "networkChargePerKwh": 0,
+    "solarFixedRebatePerKw": 0,
+    "fees": {
+      "applicationFee": 2500,
+      "labTestingFee": {
+        "p1": null,
+        "p3WholeCurrent": null,
+        "p3CtPt": null
+      },
+      "meterHardwareCost": {
+        "p1": null,
+        "p3WholeCurrent": null,
+        "p3CtPt": null
+      }
+    },
+    "vnm": true
+  },
+  "verificationBenchmarks": {
+    "assumptions": "2 kW sanctioned load, excl. Gruha Jyothi & FSA",
+    "kwh150Inr": 699,
+    "kwh350Inr": 2401,
+    "kwh700Inr": 5742
+  }
+}

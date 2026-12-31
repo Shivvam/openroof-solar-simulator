@@ -1,5 +1,5 @@
 {
-  "name": "india-solar-sim",
+  "name": "openroof",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -12,6 +12,8 @@
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "vitest run",
     "lint": "tsx scripts/lint.ts",
+    "verify:data": "tsx scripts/verify-data.ts",
+    "verify:data:live": "tsx scripts/verify-data.ts --live",
     "verify:deploy": "tsx scripts/verify-deploy.ts"
   },
   "dependencies": {

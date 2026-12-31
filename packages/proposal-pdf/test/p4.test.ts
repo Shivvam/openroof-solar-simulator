@@ -96,6 +96,19 @@ describe("P4 proposal, BOM, PDF", () => {
     expect(out.bom.disclaimer).toBe(ENGINEERING_DISCLAIMER);
   });
 
+  it("P4-CUSTOMER: consumer name is optional in both Sales and Engineer PDFs", async () => {
+    const out = buildIndiaProposal({ input: mkInp("CAPEX"), pack: mpmk, pincode: bhopal });
+    const salesBlank = extractPdfInfo(await generateSalesPdf(out, { customer: "   " }));
+    const engBlank = extractPdfInfo(await generateEngineerPdf(out));
+    expect(salesBlank.text).not.toContain("Prepared for:");
+    expect(engBlank.text).not.toContain("Prepared for:");
+
+    const salesNamed = extractPdfInfo(await generateSalesPdf(out, { customer: "Rajesh Sharma" }));
+    const engNamed = extractPdfInfo(await generateEngineerPdf(out, { customer: "Rajesh Sharma" }));
+    expect(salesNamed.text).toContain("Prepared for: Rajesh Sharma");
+    expect(engNamed.text).toContain("Prepared for: Rajesh Sharma");
+  });
+
   it("P4-TIME: both PDFs <10 s", async () => {
     const out = buildIndiaProposal({ input: mkInp("CAPEX"), pack: mpmk, pincode: bhopal });
     const t0 = performance.now();

@@ -1,0 +1,1416 @@
+{
+  "meta": {
+    "vintage": "2026-12-29",
+    "from": "2026-04-01",
+    "until": "2027-03-31",
+    "tier": 1,
+    "citation": "Canonical SHA-256 provenance manifest pinning every active data/ and ref/constants.json file to its authentic Tier-1/2/3 source URLs.",
+    "confidence": "HIGH"
+  },
+  "entries": [
+    {
+      "path": "data/catalog/electrical.json",
+      "sha256": "b1bb1446484a894868e2628756ca4e608671969a96143d8fca112a4e587f2493",
+      "tier": 3,
+      "confidence": "HIGH",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://www.waaree.com/upload/media/arka_series_wsmdi_395_415_wel_epd_395_415_132_mp_hc_01_17042023_compressed_1767940564.pdf",
+          "tier": 3,
+          "label": "Waaree WSMDi-400 Datasheet"
+        },
+        {
+          "url": "https://www.waaree.com/upload/media/datasheet_bi_55_520_550_12_03012025_1756379026.pdf",
+          "tier": 3,
+          "label": "Waaree Bi-55 540/550W Datasheet"
+        },
+        {
+          "url": "https://www.waaree.com/upload/media/elite_r_series_bin_21_600_635_wel_epd_600_635_132_bin_hc_03_16102024_1758688896.pdf",
+          "tier": 3,
+          "label": "Waaree BiN-21 600/610W Datasheet"
+        },
+        {
+          "url": "https://www.solisinverters.com/dataFile/ef5cc7745f64478d8d6af45fb97db52f",
+          "tier": 3,
+          "label": "Solis S5-GR3P On-Grid Datasheet"
+        },
+        {
+          "url": "https://www.deyeinverter.com/deyeinverter/2025/09/05/%E3%80%90b%E3%80%91inverterbrochure_indiaenglish_20241126_en-in.pdf",
+          "tier": 3,
+          "label": "Deye India Hybrid Brochure"
+        }
+      ],
+      "notes": "Verify ALMM List-II cell origin post-2026-12-31 and Deye BIS R# on crsbis.in."
+    },
+    {
+      "path": "data/catalog/prices.json",
+      "sha256": "27cb94ff36c636f7a581af7e4071db918efeed3105ecada0e7d8ee46a52f8cbd",
+      "tier": 3,
+      "confidence": "MEDIUM",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://atalsolar.com/blogs/solar-panel-installation-cost-india",
+          "tier": 3,
+          "label": "Turnkey 1-10 kW Market Range"
+        },
+        {
+          "url": "https://www.solnceenergy.com/blog/solar-rooftop-price-list-2026",
+          "tier": 3,
+          "label": "4 kW Market Range"
+        },
+        {
+          "url": "https://www.nexussolarenergy.in/solar-guide/lithium-battery-price-india/",
+          "tier": 3,
+          "label": "Nexus LFP Pack Pricing"
+        },
+        {
+          "url": "https://www.halovolt.com/blog/solar-battery-price-in-india/",
+          "tier": 3,
+          "label": "Luminous LFP/Tubular Pricing"
+        }
+      ],
+      "notes": "Some battery entries lack explicit GST-inclusive flags."
+    },
+    {
+      "path": "data/discom_district_map.json",
+      "sha256": "d9650490b9a1403e17a33181a5a6a1608123913e11221463b7fd0a878898fbbe",
+      "tier": 1,
+      "confidence": "MEDIUM",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://portal.mpcz.in/",
+          "tier": 1,
+          "label": "MPMKVVCL Official Portal (16 Central Zone districts)"
+        },
+        {
+          "url": "https://www.mahadiscom.in/",
+          "tier": 1,
+          "label": "MSEDCL Official Portal (Maharashtra zones/circles)"
+        },
+        {
+          "url": "https://www.derc.gov.in/",
+          "tier": 1,
+          "label": "DERC Official Portal (Delhi DISCOMs)"
+        }
+      ],
+      "notes": "District-level DISCOM mapping for tariff-ready states (DL, MPMKVVCL districts, non-400* MSEDCL districts)."
+    },
+    {
+      "path": "data/discoms/DL/BSES_RAJDHANI.json",
+      "sha256": "fe3d5f8c8654fe65872ac933d9e5d60f848cb63a471f756a9fcc9a1284f27f32",
+      "tier": 1,
+      "confidence": "MEDIUM",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://www.derc.gov.in/tarriff-orders",
+          "tier": 1,
+          "label": "DERC Tariff Orders Portal"
+        },
+        {
+          "url": "https://www.derc.gov.in/sites/default/files/PPAC_Order%20-%20October_Final_101226.pdf",
+          "tier": 1,
+          "label": "DERC Oct-2026 PPAC Order PDF"
+        },
+        {
+          "url": "https://solar.delhi.gov.in/public/assets/solar/delhi_solar_energy_policy_2023_second_amendment.pdf",
+          "tier": 1,
+          "label": "Delhi Solar Second Amendment"
+        }
+      ],
+      "notes": "BLOCKED: hardware meterFee, per-kW fixed load band & 8%/7% surcharges pending schema update."
+    },
+    {
+      "path": "data/discoms/DL/BSES_YAMUNA.json",
+      "sha256": "957c919de0b497bb77d910e1596ad80e7a83514f537e64836e6b7907b027f8c9",
+      "tier": 1,
+      "confidence": "MEDIUM",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://www.derc.gov.in/tarriff-orders",
+          "tier": 1,
+          "label": "DERC Tariff Orders Portal"
+        },
+        {
+          "url": "https://www.derc.gov.in/sites/default/files/PPAC_Order%20-%20October_Final_101226.pdf",
+          "tier": 1,
+          "label": "DERC Oct-2026 PPAC Order PDF"
+        },
+        {
+          "url": "https://solar.delhi.gov.in/public/assets/solar/delhi_solar_energy_policy_2023_second_amendment.pdf",
+          "tier": 1,
+          "label": "Delhi Solar Second Amendment"
+        }
+      ],
+      "notes": "BLOCKED: hardware meterFee, per-kW fixed load band & 8%/7% surcharges pending schema update."
+    },
+    {
+      "path": "data/discoms/DL/TPDDL.json",
+      "sha256": "17de3fb8253c2df5792c8765ebd0e47319c9d985f711c1425a1851a81dd0c120",
+      "tier": 1,
+      "confidence": "MEDIUM",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://www.derc.gov.in/tarriff-orders",
+          "tier": 1,
+          "label": "DERC Tariff Orders Portal"
+        },
+        {
+          "url": "https://www.derc.gov.in/sites/default/files/PPAC_Order%20-%20October_Final_101226.pdf",
+          "tier": 1,
+          "label": "DERC Oct-2026 PPAC Order PDF"
+        },
+        {
+          "url": "https://solar.delhi.gov.in/public/assets/solar/delhi_solar_energy_policy_2023_second_amendment.pdf",
+          "tier": 1,
+          "label": "Delhi Solar Second Amendment"
+        }
+      ],
+      "notes": "BLOCKED: hardware meterFee, per-kW fixed load band & 8%/7% surcharges pending schema update."
+    },
+    {
+      "path": "data/discoms/MH/MSEDCL.json",
+      "sha256": "df6cab5decd50504259ef2e5ea1251c9c751c6d1adeda9bb577cb28fde0bb63e",
+      "tier": 1,
+      "confidence": "MEDIUM",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://www.mahadiscom.in/wp-content/uploads/2026/07/Tariff-Order_Case-No.-75-of-2025-dated-25th-March-2026.pdf",
+          "tier": 1,
+          "label": "MERC Case No. 75/2025 Order PDF"
+        },
+        {
+          "url": "https://www.mahadiscom.in/en/billing-faqs/",
+          "tier": 1,
+          "label": "MSEDCL Billing FAQs (16% duty)"
+        },
+        {
+          "url": "https://www.mahadiscom.in/consumer/wp-content/uploads/2020/01/Grid-Interactive-RRE-Regulations2019-English.pdf",
+          "tier": 1,
+          "label": "MERC Grid Interactive RRE Regs"
+        }
+      ],
+      "notes": "BLOCKED: FAC, residential ToD, hardware meterFee. Confirmed NO 100-unit free cliff."
+    },
+    {
+      "path": "data/discoms/MP/MPMKVVCL.json",
+      "sha256": "81233791d797462b7cb69de394391218d13dcd2c8a73de3a5e0190482cf0025f",
+      "tier": 1,
+      "confidence": "MEDIUM",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://mperc.in/uploads/petition_order_document/MPERC_Pno_140_2025_State_DISCOMs_ARR_RST__ORDER_FY_2026_27_FINAL_ORDER.pdf",
+          "tier": 1,
+          "label": "MPERC P.No.140/2025 Final Order PDF"
+        },
+        {
+          "url": "https://portal.mpcz.in/upload_files/pdf/mperc_regulation/tariff_details/LT_tarrif/Tariff_LT_Year_26_27.pdf",
+          "tier": 1,
+          "label": "MPMKVVCL LT Tariff FY26-27 PDF"
+        },
+        {
+          "url": "https://mperc.in/uploads/regulation_document/MPERC-RG-39-2024-English.pdf",
+          "tier": 1,
+          "label": "MPERC RG-39(II) Net Metering Regs"
+        }
+      ],
+      "notes": "BLOCKED: exportRate, hardware meter cost, Nov-26 FPPAS, unit-banded urban fixed charge."
+    },
+    {
+      "path": "data/discoms/TG/TGSPDCL.json",
+      "sha256": "f4a17ef2bb88eb4c305f62b8eeed694bbdeddcee1e578ff0ccce1f7eee7780ac",
+      "tier": 1,
+      "confidence": "MEDIUM",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://tgsouthernpower.org/api/tariff/schedules/69/document",
+          "tier": 1,
+          "label": "TGSPDCL FY26-27 Tariff Schedule"
+        },
+        {
+          "url": "https://tgsouthernpower.org/uploads/documents/pdf/renewable-energy/Solar%20Rooftop%20Net%20metering%20Guidelines.pdf",
+          "tier": 1,
+          "label": "TGERC Reg. No. 1/2025 Guidelines"
+        }
+      ],
+      "notes": "BLOCKED: slabs kept null pending consumption-group schema, FSA/true-up, hardware meterFee."
+    },
+    {
+      "path": "data/discoms/v2/DL/BSES_RAJDHANI.json",
+      "sha256": "ea48fc09c99ceff1884b93955361c4bf3f02475beba28105688afb15acd1c28b",
+      "tier": 1,
+      "confidence": "HIGH",
+      "vintage": "2026-12-30",
+      "until": "2027-03-31",
+      "status": "FINAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://www.derc.gov.in/tarriff-orders",
+          "tier": 1,
+          "label": "DERC Tariff Orders Portal"
+        }
+      ],
+      "notes": "DiscomPackV2Schema pack from data_sources_v2.md."
+    },
+    {
+      "path": "data/discoms/v2/DL/BSES_YAMUNA.json",
+      "sha256": "853ac73ddd7bcf7ccac6c284791f3c97b976c56365bbb069f6ee27622d872bc7",
+      "tier": 1,
+      "confidence": "HIGH",
+      "vintage": "2026-12-30",
+      "until": "2027-03-31",
+      "status": "FINAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://www.derc.gov.in/tarriff-orders",
+          "tier": 1,
+          "label": "DERC Tariff Orders Portal"
+        }
+      ],
+      "notes": "DiscomPackV2Schema pack from data_sources_v2.md."
+    },
+    {
+      "path": "data/discoms/v2/DL/NDMC.json",
+      "sha256": "cdee492e21d20730f1867b04bd7274f516b411e8f5db9001f862cb3c6599c73b",
+      "tier": 1,
+      "confidence": "MEDIUM",
+      "vintage": "2026-12-30",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://www.derc.gov.in/tarriff-orders",
+          "tier": 1,
+          "label": "DERC Tariff Orders Portal"
+        }
+      ],
+      "notes": "DiscomPackV2Schema pack from data_sources_v2.md."
+    },
+    {
+      "path": "data/discoms/v2/DL/TPDDL.json",
+      "sha256": "f08af69671c4ac377ee7e2449f4a019c2b996f11b4ec90bc4beaa43fd2767191",
+      "tier": 1,
+      "confidence": "HIGH",
+      "vintage": "2026-12-30",
+      "until": "2027-03-31",
+      "status": "FINAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://www.derc.gov.in/tarriff-orders",
+          "tier": 1,
+          "label": "DERC Tariff Orders Portal"
+        }
+      ],
+      "notes": "DiscomPackV2Schema pack from data_sources_v2.md."
+    },
+    {
+      "path": "data/discoms/v2/GJ/DGVCL.json",
+      "sha256": "30ca6749a61dae36c461979da2d1054189483f04172dc976209ce35838c0f225",
+      "tier": 1,
+      "confidence": "HIGH",
+      "vintage": "2026-12-30",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gercin.org/tariff_schedule",
+          "tier": 1,
+          "label": "GERC FY26-27 Tariff Schedule"
+        }
+      ],
+      "notes": "DiscomPackV2Schema pack from data_sources_v2.md."
+    },
+    {
+      "path": "data/discoms/v2/GJ/MGVCL.json",
+      "sha256": "5152303efe6315055e29c07658202f270e8a025d74515864b260f7009a221f0e",
+      "tier": 1,
+      "confidence": "HIGH",
+      "vintage": "2026-12-30",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gercin.org/tariff_schedule",
+          "tier": 1,
+          "label": "GERC FY26-27 Tariff Schedule"
+        }
+      ],
+      "notes": "DiscomPackV2Schema pack from data_sources_v2.md."
+    },
+    {
+      "path": "data/discoms/v2/GJ/PGVCL.json",
+      "sha256": "b4ba55a36728a612374cd6aac868beb8f267579ae6f622b3d6c743e2c2eb2831",
+      "tier": 1,
+      "confidence": "HIGH",
+      "vintage": "2026-12-30",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gercin.org/tariff_schedule",
+          "tier": 1,
+          "label": "GERC FY26-27 Tariff Schedule"
+        }
+      ],
+      "notes": "DiscomPackV2Schema pack from data_sources_v2.md."
+    },
+    {
+      "path": "data/discoms/v2/GJ/UGVCL.json",
+      "sha256": "99bab2e4c83b447c371adaed6241c5b7046c91ec80a95e7e6eef92016838e30e",
+      "tier": 1,
+      "confidence": "HIGH",
+      "vintage": "2026-12-30",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gercin.org/tariff_schedule",
+          "tier": 1,
+          "label": "GERC FY26-27 Tariff Schedule"
+        }
+      ],
+      "notes": "DiscomPackV2Schema pack from data_sources_v2.md."
+    },
+    {
+      "path": "data/discoms/v2/KA/BESCOM.json",
+      "sha256": "9313357dfde1fc5e3de5621766a6930d326c10f514b884c53e6c75a624f34066",
+      "tier": 1,
+      "confidence": "MEDIUM",
+      "vintage": "2026-12-30",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://kerc.karnataka.gov.in/",
+          "tier": 1,
+          "label": "KERC Official Tariff Portal"
+        }
+      ],
+      "notes": "DiscomPackV2Schema pack from data_sources_v2.md."
+    },
+    {
+      "path": "data/discoms/v2/KA/CESC_MYS.json",
+      "sha256": "4bcd033edb8f9be7dcfd611f36f725a9d86f5539ba2e32f9da0a2b37ab5922a1",
+      "tier": 1,
+      "confidence": "MEDIUM",
+      "vintage": "2026-12-30",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://kerc.karnataka.gov.in/",
+          "tier": 1,
+          "label": "KERC Official Tariff Portal"
+        }
+      ],
+      "notes": "DiscomPackV2Schema pack from data_sources_v2.md."
+    },
+    {
+      "path": "data/discoms/v2/KA/GESCOM.json",
+      "sha256": "4878a17f3be721ef771a9f0ea3e7e75bf0bd9c3396274a7f58b4ac5203555261",
+      "tier": 1,
+      "confidence": "MEDIUM",
+      "vintage": "2026-12-30",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://kerc.karnataka.gov.in/",
+          "tier": 1,
+          "label": "KERC Official Tariff Portal"
+        }
+      ],
+      "notes": "DiscomPackV2Schema pack from data_sources_v2.md."
+    },
+    {
+      "path": "data/discoms/v2/KA/HESCOM.json",
+      "sha256": "f7378cd447a47d3e2e9a13afec151d1f3a22564d7834eec71b252f8a6c2776d4",
+      "tier": 1,
+      "confidence": "MEDIUM",
+      "vintage": "2026-12-30",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://kerc.karnataka.gov.in/",
+          "tier": 1,
+          "label": "KERC Official Tariff Portal"
+        }
+      ],
+      "notes": "DiscomPackV2Schema pack from data_sources_v2.md."
+    },
+    {
+      "path": "data/discoms/v2/KA/MESCOM.json",
+      "sha256": "52a994e600daa69b81819df479cbb43520fce13d65d5ac85e96e369756052e49",
+      "tier": 1,
+      "confidence": "MEDIUM",
+      "vintage": "2026-12-30",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://kerc.karnataka.gov.in/",
+          "tier": 1,
+          "label": "KERC Official Tariff Portal"
+        }
+      ],
+      "notes": "DiscomPackV2Schema pack from data_sources_v2.md."
+    },
+    {
+      "path": "data/discoms/v2/KL/KSEB.json",
+      "sha256": "af9fc640f0e967a4fd24c2d967e40b02376c4e8671393646098bccdc35348761",
+      "tier": 1,
+      "confidence": "MEDIUM",
+      "vintage": "2026-12-30",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://www.erckerala.org/",
+          "tier": 1,
+          "label": "KSERC Official Tariff Portal"
+        }
+      ],
+      "notes": "DiscomPackV2Schema pack from data_sources_v2.md."
+    },
+    {
+      "path": "data/discoms/v2/MH/MSEDCL.json",
+      "sha256": "aa7f21fa9241bfa23813ceec9504374e1a9ccebcca3d830493324904f6ba1693",
+      "tier": 1,
+      "confidence": "HIGH",
+      "vintage": "2026-12-30",
+      "until": "2027-03-31",
+      "status": "FINAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://www.mahadiscom.in/wp-content/uploads/2026/07/Tariff-Order_Case-No.-75-of-2025-dated-25th-March-2026.pdf",
+          "tier": 1,
+          "label": "MERC Case No. 75/2025 Order PDF"
+        }
+      ],
+      "notes": "DiscomPackV2Schema pack from data_sources_v2.md."
+    },
+    {
+      "path": "data/discoms/v2/MP/MPMKVVCL.json",
+      "sha256": "dfdfa8b83384831798cd4454fd1e100014ab867e390b720b4ccf22db6dc78f97",
+      "tier": 1,
+      "confidence": "HIGH",
+      "vintage": "2026-12-30",
+      "until": "2027-03-31",
+      "status": "FINAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://mperc.in/uploads/petition_order_document/MPERC_Pno_140_2025_State_DISCOMs_ARR_RST__ORDER_FY_2026_27_FINAL_ORDER.pdf",
+          "tier": 1,
+          "label": "MPERC P.No.140/2025 Final Order PDF"
+        }
+      ],
+      "notes": "DiscomPackV2Schema pack from data_sources_v2.md."
+    },
+    {
+      "path": "data/discoms/v2/MP/MPPKVVCL.json",
+      "sha256": "b5622d1ff4f21b859de457fffa63f2452c39a98a2286b56d4feb11ff2920f131",
+      "tier": 1,
+      "confidence": "HIGH",
+      "vintage": "2026-12-30",
+      "until": "2027-03-31",
+      "status": "FINAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://mperc.in/uploads/petition_order_document/MPERC_Pno_140_2025_State_DISCOMs_ARR_RST__ORDER_FY_2026_27_FINAL_ORDER.pdf",
+          "tier": 1,
+          "label": "MPERC P.No.140/2025 Final Order PDF"
+        }
+      ],
+      "notes": "DiscomPackV2Schema pack from data_sources_v2.md."
+    },
+    {
+      "path": "data/discoms/v2/MP/MPPooKVVCL.json",
+      "sha256": "97a318e933750ef1fcab2f935fa817aee711e3c27eae2d60145db755ad260d49",
+      "tier": 1,
+      "confidence": "HIGH",
+      "vintage": "2026-12-30",
+      "until": "2027-03-31",
+      "status": "FINAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://mperc.in/uploads/petition_order_document/MPERC_Pno_140_2025_State_DISCOMs_ARR_RST__ORDER_FY_2026_27_FINAL_ORDER.pdf",
+          "tier": 1,
+          "label": "MPERC P.No.140/2025 Final Order PDF"
+        }
+      ],
+      "notes": "DiscomPackV2Schema pack from data_sources_v2.md."
+    },
+    {
+      "path": "data/discoms/v2/TG/TGNPDCL.json",
+      "sha256": "f88184ccc5220cf3b3d3de18e8286d43fb90959d9b15512c55af653af635dd74",
+      "tier": 1,
+      "confidence": "MEDIUM",
+      "vintage": "2026-12-30",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://tgsouthernpower.org/api/tariff/schedules/69/document",
+          "tier": 1,
+          "label": "TGSPDCL FY26-27 Tariff Schedule"
+        }
+      ],
+      "notes": "DiscomPackV2Schema pack from data_sources_v2.md."
+    },
+    {
+      "path": "data/discoms/v2/TG/TGSPDCL.json",
+      "sha256": "22ffff53512a67e3ed0892956a875cc3b3edbe5b0f67f0c1a5b1e05b7d7fc90d",
+      "tier": 1,
+      "confidence": "MEDIUM",
+      "vintage": "2026-12-30",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://tgsouthernpower.org/api/tariff/schedules/69/document",
+          "tier": 1,
+          "label": "TGSPDCL FY26-27 Tariff Schedule"
+        }
+      ],
+      "notes": "DiscomPackV2Schema pack from data_sources_v2.md."
+    },
+    {
+      "path": "data/discoms/v2/TN/TNPDCL.json",
+      "sha256": "bec8d25677e4a198a11ecd77047ae4a70b6b7275a885725c3c7df25620196bcc",
+      "tier": 1,
+      "confidence": "MEDIUM",
+      "vintage": "2026-12-30",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://www.tnerc.gov.in/",
+          "tier": 1,
+          "label": "TNERC Official Tariff Portal"
+        }
+      ],
+      "notes": "DiscomPackV2Schema pack from data_sources_v2.md."
+    },
+    {
+      "path": "data/pincodes/110.json",
+      "sha256": "bbce7797a6c710a10b789da589d606152bcae1a3247b4cd338d4446bd5f978f9",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+          "tier": 1,
+          "label": "India Post All India Pincode Directory"
+        },
+        {
+          "url": "https://www.beeindia.gov.in/WriteReadData/L45218/1772711300.pdf",
+          "tier": 1,
+          "label": "BEE RCO/RPO Distribution Licensee HQ List"
+        },
+        {
+          "url": "https://www.ndmc.gov.in/contact_us/contact_us.aspx",
+          "tier": 1,
+          "label": "NDMC HQ (New Delhi 110001)"
+        },
+        {
+          "url": "https://solar.delhi.gov.in/public/assets/solar/1-Renewable-Energy-Net-Metering-Regulations2014.pdf",
+          "tier": 1,
+          "label": "DERC Net Metering Regulations 2014"
+        },
+        {
+          "url": "https://globalsolaratlas.info/",
+          "tier": 2,
+          "label": "Global Solar Atlas (Solargis v2.2.68)"
+        },
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "93 pincodes (prefix 110*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/401.json",
+      "sha256": "d290b5ff501ef4a97ec75bd3bf75acb44f26fec41df97a2080c68ffd642a7f72",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "42 pincodes (prefix 401*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/402.json",
+      "sha256": "62bd37af80a126daecbdefeace033fa5502a18b623ed033e66852ef835e41fe6",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "41 pincodes (prefix 402*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/410.json",
+      "sha256": "a28b2cb08b3a6861e51726f683e423516787c0953dd851d0917e328bf6bc9065",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "38 pincodes (prefix 410*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/411.json",
+      "sha256": "ddc63965dc807295cd9604a1ebd4779d0e624dcee2c58831de6efa060e897ada",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "53 pincodes (prefix 411*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/412.json",
+      "sha256": "d37b176796309d03f05ac15f3482856ca6de6ba52e402ad62db523eda0164a33",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "57 pincodes (prefix 412*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/413.json",
+      "sha256": "cef60188c07f3c5566435c16fa4762b4001186e3eb0564c8cb1029662ea94cd9",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "168 pincodes (prefix 413*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/414.json",
+      "sha256": "1bbd89042e4789478bd506f8b3401ea29b9ea0913fdd6ede684ff3af9cd96aad",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "42 pincodes (prefix 414*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/415.json",
+      "sha256": "cc83d5b34643025c0a05c09bf6abb3db72f8a82144b63b1489b62fcaaf3d9964",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "167 pincodes (prefix 415*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/416.json",
+      "sha256": "964f2e55695cc3ebdadf6835e6576e80a1715ba3afef8ad2d7cd2a8c2e5354f1",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "174 pincodes (prefix 416*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/421.json",
+      "sha256": "30e48fd23e94f158f241f621941ea8f09bd4e4d233bc9f9449fd1dd148a9b2e9",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "31 pincodes (prefix 421*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/422.json",
+      "sha256": "013e8337ba7bc5d9bcffdf143e25d0b7881ba99cbfcc428374e3d7e453aeed13",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "60 pincodes (prefix 422*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/423.json",
+      "sha256": "ed4f1cb7467b07179959985220595298caa1d36416d6b18541b99ef8e368f040",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "37 pincodes (prefix 423*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/424.json",
+      "sha256": "f5163d3a9f22200db06de08d43c0002f2b7df9261e1a7a48ebbbba599d670781",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "34 pincodes (prefix 424*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/425.json",
+      "sha256": "7c604530c18c381b2ac7d6c3fb7c3fc341f7c819e5c0d5c81dc4f70f6ecef519",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "73 pincodes (prefix 425*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/431.json",
+      "sha256": "29308f25f8dd126e9781e2987438f7fbd5418c04429a901a50a6fdcbefab8f45",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "140 pincodes (prefix 431*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/440.json",
+      "sha256": "ef2b3754bbee0d5b0dc59c207a79c58e7bf3e125cbe88a972ba1b09d55af1e22",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "30 pincodes (prefix 440*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/441.json",
+      "sha256": "5c0e14d03dc0e28d3b2cc1ace85b48195bde3b582aca2f2a4268fd3511f8d9de",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "74 pincodes (prefix 441*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/442.json",
+      "sha256": "15e6eef612c5f42536f908db1c51c4e122c34918183e835b6ad499a3f54a3ec3",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "52 pincodes (prefix 442*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/443.json",
+      "sha256": "4ac2cf34f0c25ff05f49cb9517ef384760636627162e9b058a3a4980cdc50ac8",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "21 pincodes (prefix 443*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/444.json",
+      "sha256": "c3aa7c4491bbf298dc796949a77fc7804db4609c93e695d6f1574158e8d3ec29",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "86 pincodes (prefix 444*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/445.json",
+      "sha256": "fbf07b21766ffae92cc25c7917431360eaab67e0d319dce61666d853dc22d2f7",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "34 pincodes (prefix 445*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/460.json",
+      "sha256": "21a8fe6fddc767658b197d1f51cb394133aa2e55c3ebaa5cffee7c5ca1069e50",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "19 pincodes (prefix 460*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/461.json",
+      "sha256": "88b6216db22b4c67b4d21d852312533e621d18672385704f967000df2b687562",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "21 pincodes (prefix 461*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/462.json",
+      "sha256": "76bc326e2da58d592726c6852fbaee15e903fe12b34cfe837c0d819c092466dd",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://mperc.in/uploads/regulation_document/MPERC-RG-39-2024-English.pdf",
+          "tier": 1,
+          "label": "MPERC RG-39(II) 2024 Net Metering Regulations"
+        },
+        {
+          "url": "https://portal.mpcz.in/upload_files/pdf/home/latest_news_and_updates/Revised_Testing_charges_of_Smart_Net_and_Other_HT_LT_Meters_and_Metering_Equipment_at_Testing_Labs_under_CZ.pdf.pdf",
+          "tier": 1,
+          "label": "MPMKVVCL May 2025 Net Meter Testing Charges"
+        },
+        {
+          "url": "https://globalsolaratlas.info/map?c=23.26473,77.40524,11&s=23.26473,77.40524&m=site",
+          "tier": 2,
+          "label": "Global Solar Atlas (Bhopal)"
+        },
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "32 pincodes (prefix 462*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/463.json",
+      "sha256": "d9334f1b684a6531c27fbeb0f8c82c7dcb6e6a895aae2116c788bad1578190ec",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "2 pincodes (prefix 463*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/464.json",
+      "sha256": "30d2c90cc0a7553a49fc9b710dd3ed9c1ca724462003657048dd60189a72a535",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "29 pincodes (prefix 464*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/465.json",
+      "sha256": "2a8878133b8c559e9413fcca0767e8da8b7bd88c2818e04866e8bfec82d5d787",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "14 pincodes (prefix 465*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/466.json",
+      "sha256": "2c5d067f3fc332fcd46a239e904c406122abc634e32697ebe5ee7f9563c1a940",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "18 pincodes (prefix 466*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/473.json",
+      "sha256": "43f5dfc71c58cc113d2cffa286d4b739ee6573db1084ac2403e4bc60c27202f7",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "39 pincodes (prefix 473*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/474.json",
+      "sha256": "3b1d08bf46b8b97871ade8f9bcb0c569f140541150483467e476e4c2ae41c5f9",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "14 pincodes (prefix 474*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/475.json",
+      "sha256": "e9eabaf6869bb24d65635c3126cc175f99b7ade5ec612655bdcf39f8a7477865",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "16 pincodes (prefix 475*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/476.json",
+      "sha256": "65a67e14546b03d719ea6dc62778fc309c3aab9d38add5c7daccabca8c295ccc",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "16 pincodes (prefix 476*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/477.json",
+      "sha256": "ee8928a06d0fec1b46d8d0ca488003116f908c46c2eb0c1650336e9ee8adbb3d",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "20 pincodes (prefix 477*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/480.json",
+      "sha256": "29ad157da606b88f3505570a47272200ae26d0f57a5963050501afe1fc137b4d",
+      "tier": 3,
+      "confidence": "LOW",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "DRAFT_GIST_SEED",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98",
+          "tier": 3,
+          "label": "GitHub Gist (CC BY-SA): indian.districts.geocoded.pincode.json (Prashant Sinha)"
+        }
+      ],
+      "notes": "1 pincodes (prefix 480*); district centroids via CC BY-SA gist. Preserves Tier-1 R1 anchors where present."
+    },
+    {
+      "path": "data/pincodes/500.json",
+      "sha256": "9b81a724460d4a7489cef8fef76f865388a37c805cce5c5920a15b49774870ad",
+      "tier": 1,
+      "confidence": "MEDIUM",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://tgsouthernpower.org/uploads/documents/pdf/renewable-energy/Solar%20Rooftop%20Net%20metering%20Guidelines.pdf",
+          "tier": 1,
+          "label": "TGSPDCL Solar Rooftop Net Metering Guidelines"
+        },
+        {
+          "url": "https://webportal.tgsouthernpower.org/TGSPDCL/framework/skins/CPDCL_SKIN/Pdfs/FAQ.pdf",
+          "tier": 1,
+          "label": "TGSPDCL Net Metering FAQ"
+        },
+        {
+          "url": "https://globalsolaratlas.info/",
+          "tier": 2,
+          "label": "Global Solar Atlas (Hyderabad, Solargis v2.2.68)"
+        }
+      ],
+      "notes": "R1 anchor pincode 500001 (Hyderabad -> TGSPDCL). BLOCKED: TGSPDCL tariff slabs null pending schema update, physical meter hardware cost, monthly climate arrays."
+    },
+    {
+      "path": "data/subsidy.json",
+      "sha256": "4318c0c7caa6c911e954a2a6a0e5b47b9165f6bb4398ca2e5f98ccad3db59889",
+      "tier": 1,
+      "confidence": "HIGH",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "FINAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://mnre.gov.in/static/uploads/2025/07/fa89c9df8a171d9bfb30e3c7124fd12e.pdf",
+          "tier": 1,
+          "label": "MNRE PM Surya Ghar CFA Guidelines"
+        },
+        {
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351419",
+          "tier": 1,
+          "label": "PIB PRID 2351419 (2026-12-18)"
+        }
+      ],
+      "notes": "No gazetted extension past 2027-03-31; pause tracking noted 2026-12-10 vs press release 2026-12-18."
+    },
+    {
+      "path": "ref/constants.json",
+      "sha256": "d105d283b9615442486737555464186a3c43e1b46422efaaf0f8fde907c89e09",
+      "tier": 1,
+      "confidence": "MEDIUM",
+      "vintage": "2026-12-29",
+      "until": "2027-03-31",
+      "status": "FINAL_PARTIAL",
+      "seoIndexable": false,
+      "sources": [
+        {
+          "url": "https://mnre.gov.in/static/uploads/2025/07/fa89c9df8a171d9bfb30e3c7124fd12e.pdf",
+          "tier": 1,
+          "label": "MNRE CFA Guidelines"
+        },
+        {
+          "url": "https://solar.delhi.gov.in/public/assets/solar/delhi_solar_energy_policy_2023_second_amendment.pdf",
+          "tier": 1,
+          "label": "Delhi Solar Policy Second Amendment (2026-09-17)"
+        },
+        {
+          "url": "https://upneda.org.in/MediaGallery/Documents/FAQRooftop.pdf",
+          "tier": 1,
+          "label": "UPNEDA Rooftop FAQ"
+        },
+        {
+          "url": "https://tnebltd.gov.in/usrp/solargo.pdf",
+          "tier": 1,
+          "label": "Tamil Nadu Solar GO (tiered top-up)"
+        },
+        {
+          "url": "https://courier.cbic.gov.in/ECCS/advisory/2025/NOTIFICATION%20NO.%209_2025-INTEGRATED%20TAX%20(RATE)%20-1759486719.pdf",
+          "tier": 1,
+          "label": "CBIC Notification 9/2025-IT(Rate)"
+        },
+        {
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290407",
+          "tier": 1,
+          "label": "PIB PRID 2290407 (JanSamarth loan rate)"
+        }
+      ],
+      "notes": "Contains mixed Tier-1 statutory values plus Tier-3 market/reference constants (battery mids, EPC split, SBI >2L rate)."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "vintage": "2026-12-30",
+    "from": "2026-04-01",
+    "until": "2027-03-31",
+    "tier": 3,
+    "citation": "MNRE Phase-II benchmark + Indian retail market ranges (atalsolar, solnceenergy, halovolt Nov 2026, nexussolarenergy, shop.loomsolar.com 2026-12-29, moglix.com 2026-12-26, Exide EIL/SOLAR/MRCP/26-27/01). BLOCKED: Loom live SKU GST flag & Aqueouss 15.36 kWh live listing.",
+    "confidence": "MEDIUM"
+  },
+  "priceBasisPolicy": {
+    "turnkeyOnGridInclGst": "INCL_GST",
+    "mnreBenchmarkPhaseII_exclGst_perKw": "PRE_GST",
+    "batteryDefault": "ITEM_LEVEL_FLAG"
+  },
+  "mnreBenchmarkPhaseII_exclGst_perKw": {
+    "1kW": 46923,
+    "2kW": 43140,
+    "3kW": 42020,
+    "gt3to10kW": 40991
+  },
+  "pmSuryaGharIndicativeBenchmarkPerKw": 50000,
+  "turnkeyOnGridInclGst": {
+    "1": [55000, 75000],
+    "2": [110000, 145000],
+    "3": [150000, 205000],
+    "4": [200000, 260000],
+    "5": [250000, 345000],
+    "10": [475000, 650000]
+  },
+  "lfpBatteryPacks": [
+    { "kwh": 2.56, "brandModel": "Luminous Helios 25.6V 100Ah", "priceInr": 47499, "gstInclusive": true, "priceBasis": "INCL_GST", "confidence": "MEDIUM" },
+    { "kwh": 2.56, "brandModel": "Nexus Premium 25.6V 100Ah", "priceInr": 51217, "gstInclusive": true, "priceBasis": "INCL_GST", "confidence": "HIGH" },
+    { "kwh": 5.12, "brandModel": "Halovolt Surya 51 (vendor disclosed)", "priceInr": 69900, "gstInclusive": true, "priceBasis": "INCL_GST", "confidence": "MEDIUM" },
+    { "kwh": 5.12, "brandModel": "UTL 51.2V PM", "priceInr": 79970, "gstInclusive": true, "priceBasis": "INCL_GST", "confidence": "MEDIUM" },
+    { "kwh": 5.12, "brandModel": "Luminous Helios 51.2V 100Ah", "priceInr": 92999, "gstInclusive": true, "priceBasis": "INCL_GST", "confidence": "HIGH" },
+    { "kwh": 5.12, "brandModel": "Nexus Premium LCD 51.2V 100Ah", "priceInr": 102433, "gstInclusive": true, "priceBasis": "INCL_GST", "confidence": "HIGH" },
+    { "kwh": 5.12, "brandModel": "Loom Solar CAML 51.2V 100Ah (Rack)", "priceInr": 108000, "gstInclusive": null, "priceBasis": "UNKNOWN", "confidence": "MEDIUM" },
+    { "kwh": 5.12, "brandModel": "Loom Solar CAML 51.2V 100Ah (Wall)", "priceInr": 115000, "gstInclusive": null, "priceBasis": "UNKNOWN", "confidence": "MEDIUM" },
+    { "kwh": 10.24, "brandModel": "Seirei Electronics 51.2V 200Ah (B2B)", "priceInr": 147908, "gstInclusive": true, "priceBasis": "INCL_GST", "confidence": "LOW" },
+    { "kwh": 10.24, "brandModel": "Loom Solar CAML 51.2V 200Ah", "priceInr": 230000, "gstInclusive": null, "priceBasis": "UNKNOWN", "confidence": "MEDIUM" },
+    { "kwh": 15.36, "brandModel": "Aqueouss 15kWh ESS 51.2V 300Ah", "priceInr": 222935, "gstInclusive": null, "priceBasis": "UNKNOWN", "confidence": "LOW" }
+  ],
+  "leadAcidTubular": [
+    { "kwh": 4.8, "brandModel": "Exide SOLATUBULAR 6LMS100 (x4)", "priceInr": 54012, "gstInclusive": true, "priceBasis": "INCL_GST", "confidence": "MEDIUM" },
+    { "kwh": 7.2, "brandModel": "Luminous LPTT 12150H (x4)", "priceInr": 71996, "gstInclusive": true, "priceBasis": "INCL_GST", "confidence": "HIGH" },
+    { "kwh": 7.2, "brandModel": "Exide SOLATUBULAR 6LMS150L (x4)", "priceInr": 81996, "gstInclusive": true, "priceBasis": "INCL_GST", "confidence": "HIGH" }
+  ]
+}

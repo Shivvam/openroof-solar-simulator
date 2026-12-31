@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "vintage": "2026-12-30",
+    "from": "2026-04-01",
+    "until": "2027-03-31",
+    "tier": 1,
+    "citation": "GERC Case Nos. 2583 & 2584/2025 dt 2026-03-25 (gercin.org FY 2026-27 Tariff Schedule, RGP Urban & Rural). FPPAS 2.52/u & 15%/7.5% duty from trackers. BLOCKED: GERC exportRate, DT cap %, hardware meter fee.",
+    "confidence": "HIGH"
+  },
+  "id": "MGVCL",
+  "aliases": [],
+  "state": "GJ",
+  "regulator": "GERC",
+  "tariffRef": "GERC Case Nos. 2583 & 2584 of 2025 dated 2026-03-25 (FY 2026-27)",
+  "status": "FINAL_PARTIAL",
+  "cycle": "MONTHLY",
+  "variants": [
+    "URBAN",
+    "RURAL"
+  ],
+  "defaultVariant": "URBAN",
+  "energyModel": {
+    "mode": "TELESCOPIC",
+    "wheelingIncludedInSlabs": true,
+    "wheelingPerKwh": 0,
+    "slabs": [
+      {
+        "from": 0,
+        "to": 50,
+        "rate": 3.05
+      },
+      {
+        "from": 50,
+        "to": 100,
+        "rate": 3.5
+      },
+      {
+        "from": 100,
+        "to": 250,
+        "rate": 4.15
+      },
+      {
+        "from": 250,
+        "to": null,
+        "rate": 5.2
+      }
+    ],
+    "ruralSlabs": [
+      {
+        "from": 0,
+        "to": 50,
+        "rate": 2.65
+      },
+      {
+        "from": 50,
+        "to": 100,
+        "rate": 3.1
+      },
+      {
+        "from": 100,
+        "to": 250,
+        "rate": 3.75
+      },
+      {
+        "from": 250,
+        "to": null,
+        "rate": 4.9
+      }
+    ]
+  },
+  "fixedModel": {
+    "mode": "FLAT_BY_LOAD_BAND",
+    "loadBands": [
+      {
+        "minKw": 0,
+        "maxKw": 2,
+        "rate": 15,
+        "basis": "FLAT_BAND"
+      },
+      {
+        "minKw": 2,
+        "maxKw": 4,
+        "rate": 25,
+        "basis": "FLAT_BAND"
+      },
+      {
+        "minKw": 4,
+        "maxKw": 6,
+        "rate": 45,
+        "basis": "FLAT_BAND"
+      },
+      {
+        "minKw": 6,
+        "maxKw": null,
+        "rate": 70,
+        "basis": "FLAT_BAND"
+      }
+    ]
+  },
+  "surcharges": [
+    {
+      "code": "FPPAS",
+      "basis": "PER_KWH",
+      "value": 2.52,
+      "dynamicMonthly": true,
+      "vintage": "2026-Q2"
+    }
+  ],
+  "dutyModel": {
+    "mode": "PERCENT_OF_ENERGY_PLUS_FIXED",
+    "ratePct": 15,
+    "ruralRatePct": 7.5,
+    "includeSurcharges": true
+  },
+  "metering": {
+    "domestic": "NET",
+    "ci": "NET_BILLING",
+    "settlement": "ANNUAL",
+    "capRule": "sanctionedKw",
+    "deemedKw": 10,
+    "dtCapPct": null,
+    "exportRate": null,
+    "networkChargePerKwh": 0,
+    "solarFixedRebatePerKw": 0,
+    "fees": {
+      "applicationFee": null,
+      "labTestingFee": {
+        "p1": null,
+        "p3WholeCurrent": null,
+        "p3CtPt": null
+      },
+      "meterHardwareCost": {
+        "p1": null,
+        "p3WholeCurrent": null,
+        "p3CtPt": null
+      }
+    },
+    "vnm": true
+  },
+  "verificationBenchmarks": {
+    "assumptions": "2 kW urban domestic incl. 2.52/u FPPAS & 15% duty",
+    "kwh150Inr": 1067.2,
+    "kwh350Inr": 2722.05,
+    "kwh700Inr": 5829.35
+  }
+}

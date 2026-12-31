@@ -7,6 +7,7 @@ import {
   buildHeightPostMessage,
 } from "../src/lib/simulatorFlow.js";
 import { prepareTelemetryRequest, getPartnerVisiblePayload } from "../src/lib/privacy.js";
+import { findCityBySlug } from "../src/lib/fixtures.js";
 import { handleGetPincode, handlePostSimulate, handlePostProposalGenerate } from "../src/lib/handlers.js";
 import { resetRateLimits } from "../src/lib/rateLimit.js";
 
@@ -33,7 +34,12 @@ describe("P6 web app (logic, API, privacy, a11y contracts)", () => {
     const blocked = canAdvanceFromStep1("110099");
     expect(blocked.ok).toBe(false);
     expect(blocked.needsChoice).toBe(true);
-    expect(canAdvanceFromStep1("110099", "NDMC").ok).toBe(true);
+    expect(canAdvanceFromStep1("110099", "BSES_RAJDHANI").ok).toBe(true);
+    expect(canAdvanceFromStep1("110099", "NDMC")).toEqual({
+      ok: false,
+      needsChoice: true,
+      reason: "DISCOM_TARIFF_UNAVAILABLE",
+    });
   });
 
   it("P6-CANVAS: panel rect count = panel count after wattage change", () => {
@@ -114,5 +120,15 @@ describe("P6 web app (logic, API, privacy, a11y contracts)", () => {
     expect(count).toBe(6);
     const maxX = Math.max(...rects.map((r) => r.x + r.w + 12));
     expect(maxX).toBeLessThanOrEqual(380); // fits 380 px viewport without horizontal overflow
+  });
+
+  it("P6-CITIES: findCityBySlug resolves all covered DISCOM anchor cities (not just Bhopal)", () => {
+    expect(findCityBySlug("bhopal")?.defaultDiscom).toBe("MPMKVVCL");
+    expect(findCityBySlug("pune")?.defaultDiscom).toBe("MSEDCL");
+    expect(findCityBySlug("bengaluru")?.defaultDiscom).toBe("BESCOM");
+    expect(findCityBySlug("hyderabad")?.defaultDiscom).toBe("TGSPDCL");
+    expect(findCityBySlug("ahmedabad")?.defaultDiscom).toBe("UGVCL");
+    expect(findCityBySlug("chennai")?.defaultDiscom).toBe("TNPDCL");
+    expect(findCityBySlug("delhi")?.pincode).toBe("110019");
   });
 });

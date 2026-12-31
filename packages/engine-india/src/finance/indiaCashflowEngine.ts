@@ -133,8 +133,10 @@ export function calcSubsidy(input: Input, kwp: number, quotePreGst: number): Sub
       const up = CONSTANTS.topups.UP;
       topup = Math.min(up.cap, Math.min(kwp, up.maxKw) * up.perKw);
     } else if (st === "TN" && cat === "DOMESTIC") {
-      topup = CONSTANTS.topups.TN.flat;
-      warnings.push("STATE_TOPUP_MEDIUM_CONFIDENCE");
+      const tn = CONSTANTS.topups.TN;
+      const band = tn.bands.find(([kw]) => kwp <= kw) ?? tn.bands[tn.bands.length - 1];
+      topup = band ? band[1] : tn.cap;
+      warnings.push("STATE_TOPUP_CONSUMER_LIMIT_100K");
     } else if (st === "RJ") {
       warnings.push("STATE_TOPUP_LOW_CONFIDENCE");
     } else if (st === "MP") {

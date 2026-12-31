@@ -1,42 +1,62 @@
+import type { Metadata } from "next";
 import React from "react";
-import Link from "next/link";
+import { AeoSummarySection } from "../components/AeoSummarySection.js";
+import { JsonLd } from "../components/JsonLd.js";
 import { SolarSimulatorApp } from "../components/SolarSimulatorApp.js";
+import { buildSimulatorJsonLd } from "../lib/aeoSchema.js";
+import { buildPageMetadata } from "../lib/seoMeta.js";
+
+const HOME_TITLE = "OpenRoof — Open source solar BESS proposal maker";
+const HOME_DESC =
+  "OpenRoof is a free, 100% privacy-first, open-source (Apache-2.0) solar BESS proposal maker for India. No sign-up, browser-local meter parsing, PM Surya Ghar subsidy, 70:30 GST, and Sales & Engineer PDF proposals.";
+
+export const metadata: Metadata = buildPageMetadata({
+  title: HOME_TITLE,
+  description: HOME_DESC,
+  path: "/",
+});
 
 export default function HomePage() {
+  const jsonLd = buildSimulatorJsonLd({
+    path: "/",
+    name: "OpenRoof — Open source solar BESS proposal maker",
+    description: HOME_DESC,
+  });
+
   return (
-    <main className="container stack">
-      <section className="card" style={{ background: "linear-gradient(135deg, #fffbeb 0%, #ffffff 70%)" }}>
-        <div className="row-between">
-          <div>
-            <h1>India Solar Sim</h1>
-            <p className="muted" style={{ margin: "4px 0 0", maxWidth: 680 }}>
-              Model rooftop solar, LFP vs lead-acid battery backup, PM Surya Ghar CFA &amp; state top-ups,
-              70:30 composite GST, net-meter fees, and 25-year ROI — with instant Sales &amp; Engineer PDF proposals.
-            </p>
-          </div>
-          <div className="row-wrap">
-            <span className="badge badge-amber">35,040 steps • IST</span>
-            <span className="badge badge-blue">DPDP Local-First</span>
-          </div>
+    <main className="container">
+      <JsonLd data={jsonLd} />
+      <header className="page-header">
+        <div className="page-title-row">
+          <h1>OpenRoof — solar BESS proposal maker</h1>
+          <span className="page-pill">100% Free · No Sign-Up · ₹ INR</span>
+          <span className="page-pill" style={{ background: "var(--green-soft)", color: "#065f46" }}>
+            100% Privacy-First · Open Source (Apache-2.0)
+          </span>
         </div>
-      </section>
+        <p className="page-lead">
+          Free India solar &amp; battery estimator: enter monthly usage and daily backup hours to see recommended
+          solar + LFP BESS designs, itemized pricing, PM Surya Ghar subsidy, GST, and custom proposal PDFs.
+        </p>
+        <div className="trust-strip">
+          <span className="trust-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <rect x="4" y="11" width="16" height="10" rx="2" /><path d="M8 11V7a4 4 0 0 1 8 0v4" />
+            </svg>
+            <span><strong>100% privacy-first:</strong> smart-meter files stay in your browser, no login, no forced lead capture</span>
+          </span>
+          <span className="trust-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" />
+            </svg>
+            <span><strong>Open source:</strong> transparent Apache-2.0 physics &amp; tariff engine</span>
+          </span>
+        </div>
+      </header>
 
       <SolarSimulatorApp />
 
-      <section className="grid-3">
-        <Link href="/solar-subsidy/madhya-pradesh" className="card">
-          <h3 style={{ marginTop: 0 }}>State Subsidy Guides</h3>
-          <p className="small muted">PM Surya Ghar CFA tiers, special-category uplift, state top-ups, and DISCOM lists.</p>
-        </Link>
-        <Link href="/solar-panel/bhopal/3kw-price" className="card">
-          <h3 style={{ marginTop: 0 }}>City Price Matrix</h3>
-          <p className="small muted">2–10 kW gross/net estimates, GST split, meter fees, and fixture Answer Capsules.</p>
-        </Link>
-        <Link href="/epc-tools/proposal-builder" className="card">
-          <h3 style={{ marginTop: 0 }}>Free EPC Tools</h3>
-          <p className="small muted">Array sizer, 50/12/25/13 margin calculator, preliminary BOM, and SLD PDF packs.</p>
-        </Link>
-      </section>
+      <AeoSummarySection />
     </main>
   );
 }

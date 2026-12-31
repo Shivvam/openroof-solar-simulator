@@ -1,0 +1,2985 @@
+{
+  "meta": {
+    "citation": "Tier-3 interim pincode shard from CC BY-SA gist (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha) + official DISCOM district rules (data/discom_district_map.json). Replace with India Post data.gov.in CSV for Tier-1.",
+    "confidence": "LOW",
+    "from": "2026-04-01",
+    "tier": 3,
+    "until": "2027-03-31",
+    "vintage": "2026-12-29"
+  },
+  "prefix3": "110",
+  "records": [
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "NDMC",
+      "discomIds": [
+        "NDMC"
+      ],
+      "district": "New Delhi",
+      "lat": 28.6295,
+      "lon": 77.2153,
+      "meta": {
+        "citation": "NDMC HQ Palika Kendra New Delhi-110001 (https://www.ndmc.gov.in/contact_us/contact_us.aspx); BEE licensee list (https://www.beeindia.gov.in/WriteReadData/L45218/1772711300.pdf); BLOCKED: exact net meter hardware fee & deemedKw cap not published in retrieved NDMC/DERC 2026 schedule",
+        "confidence": "MEDIUM",
+        "from": "2026-04-01",
+        "tier": 1,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 0,
+        "p3": 0
+      },
+      "needsChoice": false,
+      "pincode": "110001",
+      "state": "DL",
+      "sunHours": 4.69,
+      "tier": "TIER_1",
+      "yieldPerKwp": 1466
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "Central Delhi",
+      "lat": 28.64,
+      "lon": 77.2118,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110002",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "Central Delhi",
+      "lat": 28.64,
+      "lon": 77.2118,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110003",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "Central Delhi",
+      "lat": 28.64,
+      "lon": 77.2118,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110004",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "Central Delhi",
+      "lat": 28.64,
+      "lon": 77.2118,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110005",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "Central Delhi",
+      "lat": 28.64,
+      "lon": 77.2118,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110006",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "North Delhi",
+      "lat": 28.7484,
+      "lon": 77.206,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110007",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "Central Delhi",
+      "lat": 28.64,
+      "lon": 77.2118,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110008",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "TPDDL",
+      "discomIds": [
+        "TPDDL"
+      ],
+      "district": "North West Delhi",
+      "lat": 28.6987,
+      "lon": 77.2038,
+      "meta": {
+        "citation": "TPDDL Corporate Office GTB Nagar Delhi-110009 (https://www.beeindia.gov.in/WriteReadData/L45218/1772711300.pdf); BLOCKED: exact net meter hardware fee & deemedKw cap pending DERC/TPDDL 2026 circular",
+        "confidence": "MEDIUM",
+        "from": "2026-04-01",
+        "tier": 1,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 0,
+        "p3": 0
+      },
+      "needsChoice": false,
+      "pincode": "110009",
+      "state": "DL",
+      "sunHours": 4.69,
+      "tier": "TIER_1",
+      "yieldPerKwp": 1466
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110010",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "Central Delhi",
+      "lat": 28.64,
+      "lon": 77.2118,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110011",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "Central Delhi",
+      "lat": 28.64,
+      "lon": 77.2118,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110012",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South Delhi",
+      "lat": 28.5086,
+      "lon": 77.2175,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110013",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South Delhi",
+      "lat": 28.5086,
+      "lon": 77.2175,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110014",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "West Delhi",
+      "lat": 28.6663,
+      "lon": 77.068,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110015",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110016",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South Delhi",
+      "lat": 28.5086,
+      "lon": 77.2175,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110017",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "West Delhi",
+      "lat": 28.6663,
+      "lon": 77.068,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110018",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI"
+      ],
+      "district": "South East Delhi",
+      "lat": 28.5497,
+      "lon": 77.2529,
+      "meta": {
+        "citation": "BSES Rajdhani Power Ltd HQ Nehru Place New Delhi-110019 (https://www.beeindia.gov.in/WriteReadData/L45218/1772711300.pdf); BLOCKED: exact net meter hardware fee & deemedKw cap pending DERC/BRPL 2026 circular",
+        "confidence": "MEDIUM",
+        "from": "2026-04-01",
+        "tier": 1,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 0,
+        "p3": 0
+      },
+      "needsChoice": false,
+      "pincode": "110019",
+      "state": "DL",
+      "sunHours": 4.69,
+      "tier": "TIER_1",
+      "yieldPerKwp": 1466
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "New Delhi",
+      "lat": 28.6353,
+      "lon": 77.225,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110020",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110021",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110022",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110023",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South Delhi",
+      "lat": 28.5086,
+      "lon": 77.2175,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110024",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South Delhi",
+      "lat": 28.5086,
+      "lon": 77.2175,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110025",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "West Delhi",
+      "lat": 28.6663,
+      "lon": 77.068,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110026",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "West Delhi",
+      "lat": 28.6663,
+      "lon": 77.068,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110027",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110028",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "New Delhi",
+      "lat": 28.6353,
+      "lon": 77.225,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110029",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110030",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "East Delhi",
+      "lat": 28.6196,
+      "lon": 77.298,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110031",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_YAMUNA",
+      "discomIds": [
+        "BSES_YAMUNA"
+      ],
+      "district": "East Delhi",
+      "lat": 28.6816,
+      "lon": 77.266,
+      "meta": {
+        "citation": "BSES Yamuna Power Ltd HQ Karkardooma Delhi-110032 (https://www.beeindia.gov.in/WriteReadData/L45218/1772711300.pdf); BLOCKED: exact net meter hardware fee & deemedKw cap pending DERC/BYPL 2026 circular",
+        "confidence": "MEDIUM",
+        "from": "2026-04-01",
+        "tier": 1,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 0,
+        "p3": 0
+      },
+      "needsChoice": false,
+      "pincode": "110032",
+      "state": "DL",
+      "sunHours": 4.69,
+      "tier": "TIER_1",
+      "yieldPerKwp": 1466
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "North West Delhi",
+      "lat": 28.7706,
+      "lon": 77.0795,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110033",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "North West Delhi",
+      "lat": 28.7706,
+      "lon": 77.0795,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110034",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "North West Delhi",
+      "lat": 28.7706,
+      "lon": 77.0795,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110035",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "North West Delhi",
+      "lat": 28.7706,
+      "lon": 77.0795,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110036",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110037",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110038",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "North West Delhi",
+      "lat": 28.7706,
+      "lon": 77.0795,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110039",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "North West Delhi",
+      "lat": 28.7706,
+      "lon": 77.0795,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110040",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "West Delhi",
+      "lat": 28.6663,
+      "lon": 77.068,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110041",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "North West Delhi",
+      "lat": 28.7706,
+      "lon": 77.0795,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110042",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110043",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South Delhi",
+      "lat": 28.5086,
+      "lon": 77.2175,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110044",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110045",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110046",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110047",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South Delhi",
+      "lat": 28.5086,
+      "lon": 77.2175,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110048",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South Delhi",
+      "lat": 28.5086,
+      "lon": 77.2175,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110049",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "East Delhi",
+      "lat": 28.6196,
+      "lon": 77.298,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110051",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "North West Delhi",
+      "lat": 28.7706,
+      "lon": 77.0795,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110052",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "East Delhi",
+      "lat": 28.6196,
+      "lon": 77.298,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110053",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "North Delhi",
+      "lat": 28.7484,
+      "lon": 77.206,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110054",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "Central Delhi",
+      "lat": 28.64,
+      "lon": 77.2118,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110055",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "North West Delhi",
+      "lat": 28.7706,
+      "lon": 77.0795,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110056",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110057",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "West Delhi",
+      "lat": 28.6663,
+      "lon": 77.068,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110058",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "West Delhi",
+      "lat": 28.6663,
+      "lon": 77.068,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110059",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "Central Delhi",
+      "lat": 28.64,
+      "lon": 77.2118,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110060",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110061",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South Delhi",
+      "lat": 28.5086,
+      "lon": 77.2175,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110062",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "West Delhi",
+      "lat": 28.6663,
+      "lon": 77.068,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110063",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110064",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South Delhi",
+      "lat": 28.5086,
+      "lon": 77.2175,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110065",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110066",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110067",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110068",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "Central Delhi",
+      "lat": 28.64,
+      "lon": 77.2118,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110069",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110070",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110071",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110072",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110073",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110074",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110075",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South Delhi",
+      "lat": 28.5086,
+      "lon": 77.2175,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110076",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110077",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South West Delhi",
+      "lat": 28.5828,
+      "lon": 77.0334,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110078",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "South Delhi",
+      "lat": 28.5086,
+      "lon": 77.2175,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110080",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "North West Delhi",
+      "lat": 28.7706,
+      "lon": 77.0795,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110081",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "North West Delhi",
+      "lat": 28.7706,
+      "lon": 77.0795,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110082",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "North West Delhi",
+      "lat": 28.7706,
+      "lon": 77.0795,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110083",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "North Delhi",
+      "lat": 28.7484,
+      "lon": 77.206,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110084",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "North Delhi",
+      "lat": 28.7484,
+      "lon": 77.206,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110085",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "North West Delhi",
+      "lat": 28.7706,
+      "lon": 77.0795,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110086",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "West Delhi",
+      "lat": 28.6663,
+      "lon": 77.068,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110087",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "North West Delhi",
+      "lat": 28.7706,
+      "lon": 77.0795,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110088",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "North West Delhi",
+      "lat": 28.7706,
+      "lon": 77.0795,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110089",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "East Delhi",
+      "lat": 28.6196,
+      "lon": 77.298,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110091",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "East Delhi",
+      "lat": 28.6196,
+      "lon": 77.298,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110092",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "East Delhi",
+      "lat": 28.6196,
+      "lon": 77.298,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110093",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "East Delhi",
+      "lat": 28.6196,
+      "lon": 77.298,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110094",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "East Delhi",
+      "lat": 28.6196,
+      "lon": 77.298,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110095",
+      "state": "DL",
+      "tier": "TIER_1"
+    },
+    {
+      "capexMult": 1.03,
+      "city": "New Delhi",
+      "climate": "COMPOSITE",
+      "deemedKw": 10,
+      "defaultDiscom": "BSES_RAJDHANI",
+      "discomIds": [
+        "BSES_RAJDHANI",
+        "BSES_YAMUNA",
+        "TPDDL",
+        "NDMC"
+      ],
+      "district": "East Delhi",
+      "lat": 28.6196,
+      "lon": 77.298,
+      "meta": {
+        "citation": "Tier-3 CC BY-SA seed (https://gist.github.com/VinayaSathyanarayana/7d4e61430936e2fa08388465fd46cb98, Prashant Sinha); BLOCKED: exact DERC boundary polygon pending; user selects serving Delhi DISCOM; district centroid lat/lon (not pin-level)",
+        "confidence": "LOW",
+        "from": "2026-04-01",
+        "tier": 3,
+        "until": "2027-03-31",
+        "vintage": "2026-12-29"
+      },
+      "meterFee": {
+        "p1": 1000,
+        "p3": 1000
+      },
+      "needsChoice": true,
+      "pincode": "110096",
+      "state": "DL",
+      "tier": "TIER_1"
+    }
+  ]
+}
