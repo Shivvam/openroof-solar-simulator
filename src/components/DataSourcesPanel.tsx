@@ -68,7 +68,7 @@ export function DataSourcesPanel({
               <li><strong>Electricity duty:</strong> {formatDutySummary(u)}</li>
               {u.verificationBenchmarks && (
                 <li>
-                  <strong>Audited benchmarks (₹):</strong>{" "}
+                  <strong>Reference benchmarks (₹):</strong>{" "}
                   150u={u.verificationBenchmarks.kwh150Inr ?? "Blocked"} ·{" "}
                   350u={u.verificationBenchmarks.kwh350Inr ?? "Blocked"} ·{" "}
                   700u={u.verificationBenchmarks.kwh700Inr ?? "Blocked"}
@@ -104,12 +104,12 @@ export function DataSourcesPanel({
         <div className="card-muted">
           <div className="row-between">
             <strong className="small">Hardware &amp; compliance catalog</strong>
-            <span className="badge">ALMM List-II</span>
+            <span className="badge">ALMM List-I / List-II</span>
           </div>
           <ul className="small" style={{ margin: "8px 0 0", paddingLeft: 18, display: "grid", gap: 4 }}>
             {mod && (
               <li>
-                <strong>Module:</strong> {mod.brand} {mod.model} ({mod.series}) · ALMM List-II domestic cell ({mod.almmList2CellOrigin.includes("5.25GW") ? "Waaree 5.25 GW" : mod.almmList2CellOrigin}) · DCR eligible
+                <strong>Module:</strong> {mod.brand} {mod.model} ({mod.series}) · ALMM List-I modules / List-II cells ({mod.almmList2CellOrigin.includes("5.25GW") ? "Waaree 5.25 GW" : mod.almmList2CellOrigin}) · DCR status pending verification
                 {mod.almmList1ModelId === null && <span className="muted"> · List-I ID pending</span>}
               </li>
             )}

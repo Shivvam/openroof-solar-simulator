@@ -12,14 +12,14 @@ export function SiteFooter() {
       <div className="footer-inner">
         <div>
           <Link href="/" className="footer-brand">
-            <span className="brand-mark" aria-hidden="true" style={{ background: "#fcfbf9" }}>
-              <i style={{ background: "#b45309" }} /><i style={{ background: "#18181b" }} />
-              <i style={{ background: "#18181b" }} /><i style={{ background: "#18181b" }} />
+            <span className="brand-mark" aria-hidden="true" style={{ background: "#ffffff" }}>
+              <i style={{ background: "#0a0a0a" }} /><i style={{ background: "#0a0a0a" }} />
+              <i style={{ background: "#0a0a0a" }} /><i style={{ background: "#0a0a0a" }} />
             </span>
             OpenRoof
           </Link>
           <p className="small" style={{ color: "rgba(255,255,255,0.58)", marginTop: 14, maxWidth: 320 }}>
-            Open source solar BESS proposal maker for India — built on a 35,040-step IST simulation engine.
+            Free, open-source solar and battery proposal maker for India (35,040-step IST simulation).
           </p>
         </div>
         <div className="footer-col">
@@ -50,6 +50,7 @@ export function SiteFooter() {
             <li><Link href="/data-sources">Data Sources (v2)</Link></li>
             <li><Link href="/llms.txt">llms.txt</Link></li>
             <li><Link href="/llms-full.txt">llms-full.txt</Link></li>
+            <li><Link href="/openapi.json">openapi.json</Link></li>
           </ul>
         </div>
       </div>

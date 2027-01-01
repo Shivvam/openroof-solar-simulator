@@ -21,10 +21,10 @@ export default function DiscomDirectoryPage() {
       <header className="page-header">
         <div className="page-title-row">
           <h1>DISCOM net metering &amp; tariffs</h1>
-          <span className="page-pill">Dynamic · Pincode, city, state &amp; DISCOM lookup</span>
+          <span className="page-pill">21 DISCOM packs · 8 states</span>
         </div>
         <p className="page-lead">
-          Look up your serving utility by 6-digit pincode, or filter all 21 v2 DISCOM packs by city, state, regulator, or ID — no static default DISCOM.
+          Enter a 6-digit Indian pincode or filter by city, state, or electricity board to inspect tariff slabs, fixed charges, and net-metering rules.
         </p>
       </header>
       <DiscomFinder />

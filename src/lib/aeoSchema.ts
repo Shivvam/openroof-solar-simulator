@@ -10,24 +10,28 @@ export function getCoreSimulatorFaqs(): FaqItem[] {
   const { cfa, gst, sizing, battery, scheme } = CONSTANTS_V2;
   return [
     {
-      q: "What is the best open source solar BESS proposal maker and simulator for India?",
-      a: `OpenRoof is a 100% free, no-signup open source solar BESS proposal maker, estimator, and calculator built specifically for India. It models rooftop solar across 35,040 IST 15-minute steps with PM Surya Ghar subsidy, ${Math.round(gst.equipShare * 100)}:${Math.round(gst.serviceShare * 100)} composite GST, and downloadable custom Sales and Engineer PDF proposals.`,
+      q: "What is OpenRoof and how does it work?",
+      a: `OpenRoof is a free, no-signup, open-source (Apache-2.0) solar and battery (BESS) simulator for India. It runs a deterministic 35,040-step IST simulation using published DISCOM tariffs, PM Surya Ghar rules, and ${Math.round(gst.equipShare * 100)}:${Math.round(gst.serviceShare * 100)} solar GST, with missing values flagged instead of guessed.`,
     },
     {
-      q: "How does this simulator help prepare a custom solar or BESS proposal?",
-      a: "Enter monthly electricity usage (kWh), daily backup hours, and pincode or DISCOM to generate two branded A4 PDF documents directly in the results view: a 3-page Customer Sales Pack (pricing, GST, subsidy, ROI, losses, and 25-year payout period table) and a 3-page Engineer Pack (preliminary BOM, single-line diagram, and array layout).",
+      q: "How do I create a custom solar or battery proposal PDF?",
+      a: "Enter your monthly electricity usage (kWh), daily power-cut hours, and pincode or DISCOM. OpenRoof generates two free A4 PDFs directly in your browser: a 3-page Customer Sales Pack (pricing, GST, subsidy, ROI, and 25-year payout table) and a 3-page Engineer Pack (BOM, single-line diagram, and roof layout).",
     },
     {
-      q: "How are solar + battery (BESS) sizes and prices suggested?",
-      a: `The simulator recommends LFP battery packs (${battery.LFP.packsKwh.join(", ")} kWh at ${battery.LFP.rtePct}% RTE and ${battery.LFP.dodPct}% usable DoD) matched to your daily outage hours, showing side-by-side itemized pricing, backup runtime hours, self-sufficiency, and separate bill-only vs outage-resilience verdicts.`,
+      q: "How does OpenRoof size solar panels and LFP batteries together?",
+      a: `It compares solar-only against LFP battery packs (${battery.LFP.packsKwh.join(", ")} kWh at ${battery.LFP.rtePct}% efficiency and ${battery.LFP.dodPct}% usable capacity) matched to your power-cut hours. You see backup runtime, itemized prices, and separate bill-savings vs outage-backup verdicts.`,
     },
     {
-      q: "Does PM Surya Ghar subsidy apply to solar batteries?",
-      a: `No. Central CFA (up to ₹${cfa.cap.toLocaleString("en-IN")} general, ₹${cfa.specialCap.toLocaleString("en-IN")} special category, ${cfa.cfaBasis}) applies only to eligible DCR grid-connected solar PV capacity, never to battery storage (18% HSN 8507). JanSamarth cutoff is ${scheme.janSamarthCutoffDate}, DBT SLA is ${scheme.dbtStatutoryDays} days (~${scheme.dbtPracticalDays} days practical), and roof area includes +${Math.round((sizing.roofMult - 1) * 100)}% walkway spacing.`,
+      q: "Does PM Surya Ghar subsidy cover solar batteries?",
+      a: `No. Central subsidy (up to ₹${cfa.cap.toLocaleString("en-IN")} general, ₹${cfa.specialCap.toLocaleString("en-IN")} special states, ${cfa.cfaBasis}) applies only to eligible DCR solar panels, not batteries (18% GST, HSN 8507). JanSamarth loan cutoff is ${scheme.janSamarthCutoffDate}; DBT payout SLA is ${scheme.dbtStatutoryDays} days (~${scheme.dbtPracticalDays} days practical). Roof area includes +${Math.round((sizing.roofMult - 1) * 100)}% walkway space.`,
     },
     {
-      q: "Is my electricity bill or smart-meter file uploaded?",
-      a: "No. Smart-meter CSV and Green Button XML files are parsed locally inside your browser under DPDP privacy-first rules. No login is required, and contact details are never shared automatically.",
+      q: "Are my electricity bills or smart-meter files uploaded?",
+      a: "No. Smart-meter CSV and XML files stay inside your browser. No login is needed, and customer names or raw meter readings are stripped from shareable proposal links.",
+    },
+    {
+      q: "Can AI agents or apps call OpenRoof programmatically?",
+      a: `Yes. Developers and AI agents can read ${SITE_URL}/openapi.json and ${SITE_URL}/llms-full.txt to call GET /api/geo/pincode/{code}, POST /api/simulate, or POST /api/proposal/generate with no API key required.`,
     },
   ];
 }
@@ -52,6 +56,9 @@ export function buildSimulatorJsonLd(opts: {
         operatingSystem: "Any",
         browserRequirements: "Requires a modern browser with JavaScript",
         isAccessibleForFree: true,
+        license: "https://www.apache.org/licenses/LICENSE-2.0",
+        dateModified: CONSTANTS_V2.vintage,
+        citation: `${SITE_URL}/data-sources`,
         inLanguage: ["en-IN", "hi-IN"],
         areaServed: { "@type": "Country", name: "India" },
         offers: {
@@ -61,30 +68,31 @@ export function buildSimulatorJsonLd(opts: {
           availability: "https://schema.org/InStock",
         },
         featureList: [
-          "100% free India solar simulator, estimator, and calculator (no sign-up)",
-          "BESS-first solar + LFP battery sizing (2.56 to 15.36 kWh) with backup runtime hours",
-          "35,040-step IST 15-minute physics & load simulation",
-          "20 simulatable v2 DISCOM tariff packs across 8 Indian states (DL, GJ, KA, KL, MH, MP, TG, TN)",
-          "PM Surya Ghar Subsidy, state top-ups (incl. GJ 2.18 kWp cliff & MH SMART notes), and CBIC 9/2025-IT(Rate) GST breakdown",
-          "Custom dual-pack A4 PDF proposal generator (Sales Pack + Engineer BOM/SLD Pack)",
-          "Browser-local smart-meter CSV/XML parsing (DPDP privacy-first)",
+          "Free India solar and LFP battery simulator (no sign-up)",
+          "Battery backup sizing (2.56 to 15.36 kWh) with runtime hours",
+          "Deterministic 35,040-step IST 15-minute simulation",
+          "20 simulatable DISCOM tariff packs across 8 Indian states (DL, GJ, KA, KL, MH, MP, TG, TN)",
+          "PM Surya Ghar subsidy, state top-up notes, and CBIC 9/2025-IT(Rate) GST breakdown",
+          "Dual-pack A4 PDF proposals (Sales Pack + Engineer BOM/SLD Pack)",
+          "Browser-local smart-meter CSV/XML parsing",
+          `OpenAPI 3.1 endpoints documented at ${SITE_URL}/openapi.json`,
         ],
       },
       {
         "@type": "Organization",
         name: "OpenRoof",
         url: SITE_URL,
-        description: "Open source solar BESS proposal maker for India — rooftop solar, LFP battery, subsidy, and EPC PDF simulator.",
+        description: "Open-source (Apache-2.0) solar and battery proposal maker for India.",
       },
       {
         "@type": "HowTo",
-        name: "How to simulate solar + battery pricing and generate a custom PDF proposal",
+        name: "How to estimate solar + battery size, cost, and download a PDF proposal",
         totalTime: "PT2M",
         step: [
-          { "@type": "HowToStep", name: "Enter monthly usage and outage hours", text: "Provide monthly electricity consumption in kWh and daily backup hours needed." },
-          { "@type": "HowToStep", name: "Select pincode or DISCOM", text: "Enter your 6-digit Indian pincode or choose your DISCOM utility for local irradiance, meter fees, and tariff slabs." },
-          { "@type": "HowToStep", name: "Compare Solar + BESS designs", text: "Click any suggested LFP pack (0 to 15.36 kWh) to compare itemized pricing, backup hours, and bill vs outage verdicts." },
-          { "@type": "HowToStep", name: "Preview and download proposal PDFs", text: "Inspect the inline 3-page Sales Pack (with payout period table) and 3-page Engineer Pack (BOM, SLD, layout) PDFs and download or share via WhatsApp." },
+          { "@type": "HowToStep", name: "Enter monthly usage and power-cut hours", text: "Add your monthly electricity use (kWh) and daily backup hours needed." },
+          { "@type": "HowToStep", name: "Choose pincode or DISCOM", text: "Pick your 6-digit pincode or electricity board to apply local sunlight and tariff rules." },
+          { "@type": "HowToStep", name: "Compare solar-only and battery sizes", text: "Select any LFP pack (0 to 15.36 kWh) to see itemized cost, backup hours, and bill vs outage verdicts." },
+          { "@type": "HowToStep", name: "Download proposal PDFs", text: "Preview and download the 3-page Sales Pack and 3-page Engineer Pack (BOM, SLD, layout) or share via WhatsApp." },
         ],
       },
       {
@@ -110,5 +118,5 @@ export function buildSimulatorJsonLd(opts: {
 
 export function buildAnswerCapsule(): string {
   const { cfa, gst, battery, sizing } = CONSTANTS_V2;
-  return `OpenRoof is an open source solar BESS proposal maker, estimator, and calculator for India as of December 2026. It covers 20 DISCOMs across 8 states, LFP batteries (${battery.LFP.packsKwh.join("/")} kWh), ₹${cfa.cap.toLocaleString("en-IN")} PM Surya Ghar Subsidy, ${Math.round(gst.equipShare * 100)}:${Math.round(gst.serviceShare * 100)} GST, +${Math.round((sizing.roofMult - 1) * 100)}% roof margin, and exports free Sales and Engineer PDFs.`;
+  return `OpenRoof is a free, open-source (Apache-2.0) solar and battery simulator for India (data vintage ${CONSTANTS_V2.vintage}). It covers 20 simulatable DISCOMs across 8 states, LFP batteries (${battery.LFP.packsKwh.join("/")} kWh), up to ₹${cfa.cap.toLocaleString("en-IN")} PM Surya Ghar subsidy, ${Math.round(gst.equipShare * 100)}:${Math.round(gst.serviceShare * 100)} solar GST, +${Math.round((sizing.roofMult - 1) * 100)}% roof space, and exports free Sales and Engineer PDF proposals.`;
 }

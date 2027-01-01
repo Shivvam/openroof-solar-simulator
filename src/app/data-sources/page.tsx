@@ -20,7 +20,7 @@ import { buildPageJsonLd, buildPageMetadata } from "../../lib/seoMeta.js";
 
 const inr = (n: number) => `₹${Math.round(n).toLocaleString("en-IN")}`;
 const PAGE_TITLE = "Data Sources, Tariff Audit & v2 Coverage";
-const PAGE_DESC = "Full provenance ledger for OpenRoof v2: 21 DISCOM tariff packs across 8 states, PM Surya Ghar timeline, state top-ups, ALMM List-II modules, BIS status, and battery price basis.";
+const PAGE_DESC = "Source-linked data ledger for OpenRoof v2: 21 DISCOM tariff packs across 8 states, PM Surya Ghar timeline, state top-ups, ALMM List-I modules / List-II cells, BIS status, and battery price basis.";
 
 export const metadata: Metadata = buildPageMetadata({
   title: PAGE_TITLE,
@@ -61,7 +61,7 @@ export default function DataSourcesPage() {
           <span className="page-pill">Vintage {CONSTANTS_V2.vintage} · Zero-fabrication policy</span>
         </div>
         <p className="page-lead">
-          Audited statutory tariffs, PM Surya Ghar timeline, state top-ups, ALMM List-II modules, and battery market references.
+          Source-linked statutory tariffs, PM Surya Ghar timeline, state top-ups, ALMM List-I modules / List-II cells, and battery market references.
           Every unverified field is marked <strong>Pending / Blocked</strong> rather than guessed.
         </p>
         <div className="row-wrap mt-2">
@@ -156,13 +156,13 @@ export default function DataSourcesPage() {
             <h2 style={{ marginTop: 0 }}>Modules &amp; inverters (ALMM / BIS)</h2>
             <div className="table-wrap">
               <table>
-                <thead><tr><th>Watt</th><th>Model</th><th>ALMM List-II</th><th>List-I ID</th></tr></thead>
+                <thead><tr><th>Watt</th><th>Model</th><th>DCR status</th><th>List-I ID</th></tr></thead>
                 <tbody>
                   {modules.map(([w, m]) => (
                     <tr key={w}>
                       <td>{w} W</td>
                       <td>{m.brand} {m.model}</td>
-                      <td><span className="badge badge-green">{m.dcrEligible ? "DCR eligible" : "No"}</span></td>
+                      <td><span className="badge badge-amber">Pending verification</span></td>
                       <td className="small muted">{m.almmList1ModelId ?? "Pending"}</td>
                     </tr>
                   ))}

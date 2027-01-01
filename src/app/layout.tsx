@@ -49,6 +49,11 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en-IN">
+      <head>
+        <link rel="alternate" type="text/plain" title="OpenRoof LLM Guide (llms.txt)" href={`${SITE_URL}/llms.txt`} />
+        <link rel="alternate" type="text/plain" title="OpenRoof Full Reference (llms-full.txt)" href={`${SITE_URL}/llms-full.txt`} />
+        <link rel="service-desc" type="application/openapi+json" title="OpenRoof OpenAPI 3.1 Spec" href={`${SITE_URL}/openapi.json`} />
+      </head>
       <body>
         <JsonLd data={buildSiteJsonLd()} />
         <SiteHeader />

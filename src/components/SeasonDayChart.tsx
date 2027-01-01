@@ -50,23 +50,23 @@ export function SeasonDayChart({ seasons }: { seasons: RichSimulationResult["sea
             <line key={frac} x1={pad} y1={y} x2={w - pad} y2={y} stroke="rgba(0,0,0,0.07)" />
           );
         })}
-        <text x={pad - 6} y={pad + 4} textAnchor="end" fontSize={10} fill="#6b7280">{maxKw.toFixed(1)}</text>
-        <text x={pad - 6} y={h - pad} textAnchor="end" fontSize={10} fill="#6b7280">0</text>
+        <text x={pad - 6} y={pad + 4} textAnchor="end" fontSize={10} fill="#52525b">{maxKw.toFixed(1)}</text>
+        <text x={pad - 6} y={h - pad} textAnchor="end" fontSize={10} fill="#52525b">0</text>
         {[0, 6, 12, 18, 23].map((hr) => (
-          <text key={hr} x={pad + (hr / 23) * (w - pad * 2)} y={h - 10} textAnchor="middle" fontSize={10} fill="#6b7280">
+          <text key={hr} x={pad + (hr / 23) * (w - pad * 2)} y={h - 10} textAnchor="middle" fontSize={10} fill="#52525b">
             {String(hr).padStart(2, "0")}:00
           </text>
         ))}
-        <polyline fill="none" stroke="#b45309" strokeWidth={2.5} points={polyline(cur.points, "pvKw", maxKw, w, h, pad)} />
+        <polyline fill="none" stroke="#000000" strokeWidth={2.5} points={polyline(cur.points, "pvKw", maxKw, w, h, pad)} />
         <polyline fill="none" stroke="#52525b" strokeWidth={2} points={polyline(cur.points, "loadKw", maxKw, w, h, pad)} />
-        <polyline fill="none" stroke="#047857" strokeWidth={1.6} strokeDasharray="4 3" points={polyline(cur.points, "expKw", maxKw, w, h, pad)} />
-        <polyline fill="none" stroke="#b91c1c" strokeWidth={1.4} strokeDasharray="3 3" points={polyline(cur.points, "impKw", maxKw, w, h, pad)} />
+        <polyline fill="none" stroke="#71717a" strokeWidth={1.6} strokeDasharray="6 3" points={polyline(cur.points, "expKw", maxKw, w, h, pad)} />
+        <polyline fill="none" stroke="#18181b" strokeWidth={1.4} strokeDasharray="2 3" points={polyline(cur.points, "impKw", maxKw, w, h, pad)} />
       </svg>
       <div className="row-wrap small muted mt-1" style={{ gap: 16 }}>
-        <span style={{ color: "#b45309" }}>● PV Solar</span>
+        <span style={{ color: "#000000", fontWeight: 600 }}>● PV Solar</span>
         <span style={{ color: "#52525b" }}>● Load</span>
-        <span style={{ color: "#047857" }}>-- Export</span>
-        <span style={{ color: "#b91c1c" }}>-- Grid Import</span>
+        <span style={{ color: "#71717a" }}>-- Export</span>
+        <span style={{ color: "#18181b" }}>·· Grid Import</span>
       </div>
     </div>
   );
@@ -82,7 +82,7 @@ export function MonthlyGenChart({ monthKwh }: { monthKwh: number[] }) {
           <div className="bar-row" key={MONTHS[idx]}>
             <span>{MONTHS[idx]}</span>
             <div className="bar-track">
-              <div className="bar-fill" style={{ width: `${(kwh / max) * 100}%`, background: "#b45309" }} />
+              <div className="bar-fill" style={{ width: `${(kwh / max) * 100}%`, background: "#0a0a0a" }} />
             </div>
             <span className="mono" style={{ textAlign: "right" }}>{kwh.toLocaleString("en-IN")}</span>
           </div>
@@ -110,7 +110,7 @@ export function LossWaterfall({ lossPct }: { lossPct: RichSimulationResult["outp
           <div className="bar-row" key={it.label}>
             <span>{it.label}</span>
             <div className="bar-track">
-              <div className="bar-fill" style={{ width: `${Math.min(100, (it.pct / max) * 100)}%`, background: "#374151" }} />
+              <div className="bar-fill" style={{ width: `${Math.min(100, (it.pct / max) * 100)}%`, background: "#3f3f46" }} />
             </div>
             <span className="mono" style={{ textAlign: "right" }}>{it.pct.toFixed(1)}%</span>
           </div>

@@ -6,7 +6,7 @@ import { buildPageJsonLd, buildPageMetadata } from "../../lib/seoMeta.js";
 
 const PAGE_TITLE = "For Solar Battery & BESS Suppliers";
 const PAGE_DESC =
-  "Compare LFP vs lead-acid hybrid backup ROI, ToD arbitrage potential, and outage resilience across Indian cities with transparent bill vs resilience verdicts.";
+  "Compare LFP vs lead-acid battery payback, peak-tariff savings, and power-cut backup across Indian cities with clear bill-only vs backup verdicts.";
 
 export const metadata: Metadata = buildPageMetadata({
   title: PAGE_TITLE,
@@ -24,7 +24,7 @@ export default function ForBatterySuppliersPage() {
           <span className="page-pill">LFP · Lead-Acid</span>
         </div>
         <p className="page-lead">
-          Compare LFP vs lead-acid hybrid backup ROI, ToD arbitrage potential, and outage resilience (VoLL) across Indian cities with transparent bill-only vs resilience verdicts.
+          Compare LFP and lead-acid battery payback, peak-tariff savings, and backup hours across Indian cities. Each option shows separate verdicts for bill savings and power-cut backup.
         </p>
       </header>
       <div className="row-wrap">

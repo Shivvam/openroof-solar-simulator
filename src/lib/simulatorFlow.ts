@@ -67,7 +67,7 @@ export function parseEmbedParams(search: URLSearchParams): EmbedParams {
     pincode: search.get("pincode") ?? undefined,
     discom: search.get("discom") ?? undefined,
     theme: search.get("theme") === "dark" ? "dark" : "light",
-    accent: search.get("accent") ?? "#f59e0b",
+    accent: search.get("accent") ?? "#000000",
     lang: search.get("lang") === "hi" ? "hi" : "en",
     mode: search.get("mode") === "epc" ? "epc" : "homeowner",
   };

@@ -221,7 +221,7 @@ export function PrimaryControls(props: {
         label="Panel size"
         hint={(() => {
           const mod = getModuleInfo(props.panelW);
-          const tag = mod ? `${mod.brand} ${mod.model} · ALMM List-II DCR` : undefined;
+          const tag = mod ? `${mod.brand} ${mod.model} · ALMM List-I / List-II` : undefined;
           return allWatts.includes(props.panelW) && !PRIMARY_WATTS.includes(props.panelW as 400 | 550 | 600)
             ? `Selected ${props.panelW} W${tag ? ` · ${tag}` : ""}`
             : tag;

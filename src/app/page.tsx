@@ -6,9 +6,9 @@ import { SolarSimulatorApp } from "../components/SolarSimulatorApp.js";
 import { buildSimulatorJsonLd } from "../lib/aeoSchema.js";
 import { buildPageMetadata } from "../lib/seoMeta.js";
 
-const HOME_TITLE = "OpenRoof — Open source solar BESS proposal maker";
+const HOME_TITLE = "OpenRoof — Free Solar & BESS Proposal Maker for India";
 const HOME_DESC =
-  "OpenRoof is a free, 100% privacy-first, open-source (Apache-2.0) solar BESS proposal maker for India. No sign-up, browser-local meter parsing, PM Surya Ghar subsidy, 70:30 GST, and Sales & Engineer PDF proposals.";
+  "Free, open-source (Apache-2.0) solar and battery simulator for India. Size rooftop panels and LFP backup, check PM Surya Ghar subsidy and GST, and download Sales & Engineer PDF proposals. No sign-up.";
 
 export const metadata: Metadata = buildPageMetadata({
   title: HOME_TITLE,
@@ -29,14 +29,11 @@ export default function HomePage() {
       <header className="page-header">
         <div className="page-title-row">
           <h1>OpenRoof — solar BESS proposal maker</h1>
-          <span className="page-pill">100% Free · No Sign-Up · ₹ INR</span>
-          <span className="page-pill" style={{ background: "var(--green-soft)", color: "#065f46" }}>
-            100% Privacy-First · Open Source (Apache-2.0)
-          </span>
+          <span className="page-pill">100% Free · No Sign-Up </span>
         </div>
         <p className="page-lead">
-          Free India solar &amp; battery estimator: enter monthly usage and daily backup hours to see recommended
-          solar + LFP BESS designs, itemized pricing, PM Surya Ghar subsidy, GST, and custom proposal PDFs.
+          Enter your monthly electricity use and daily power-cut hours to see recommended solar and LFP battery
+          sizes, itemized prices, PM Surya Ghar subsidy, GST, and free Sales and Engineer PDF proposals.
         </p>
         <div className="trust-strip">
           <span className="trust-item">

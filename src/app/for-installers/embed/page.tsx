@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import React from "react";
 import Link from "next/link";
 import { JsonLd } from "../../../components/JsonLd.js";
+import { SITE_URL } from "../../../lib/seoData.js";
 import { buildPageJsonLd, buildPageMetadata } from "../../../lib/seoMeta.js";
 
 const PAGE_TITLE = "Free Embeddable Solar Simulator Widget";
@@ -15,7 +16,7 @@ export const metadata: Metadata = buildPageMetadata({
 });
 
 export default function ForInstallersEmbedPage() {
-  const snippet = `<iframe src="https://indiasolarsim.in/embed?state=MP&city=Bhopal&pincode=462016&discom=MPMKVVCL&theme=light&lang=en&mode=homeowner" style="width:100%;border:0;min-height:560px" title="OpenRoof"></iframe>
+  const snippet = `<iframe src="${SITE_URL}/embed?state=MP&city=Bhopal&pincode=462016&discom=MPMKVVCL&theme=light&lang=en&mode=homeowner" style="width:100%;border:0;min-height:560px" title="OpenRoof"></iframe>
 <script>
 window.addEventListener("message", (e) => {
   if (e.data?.type === "INDIA_SOLAR_SIM_HEIGHT") {
@@ -38,7 +39,7 @@ window.addEventListener("message", (e) => {
           <span className="page-pill">iframe · Auto-resize</span>
         </div>
         <p className="page-lead">
-          Add the live monochrome India solar + BESS simulator to your EPC website. Configure state, city, pincode, discom, theme (light/dark), lang (en/hi), and mode (homeowner/epc).
+          Add the free India solar and battery simulator to your website. Customize state, city, pincode, DISCOM, theme (light/dark), language (en/hi), and mode (homeowner/epc).
         </p>
       </header>
       <div className="card">

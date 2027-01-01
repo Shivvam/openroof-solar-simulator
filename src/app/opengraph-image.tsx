@@ -15,9 +15,9 @@ export default function OpenGraphImage() {
           flexDirection: "column",
           justifyContent: "space-between",
           padding: "64px 72px",
-          background: "#18181b",
-          borderLeft: "10px solid #b45309",
-          color: "#fcfbf9",
+          background: "#0a0a0a",
+          borderLeft: "10px solid #ffffff",
+          color: "#ffffff",
           fontFamily: "sans-serif",
         }}
       >
@@ -53,7 +53,7 @@ export default function OpenGraphImage() {
         </div>
 
         <div style={{ display: "flex", gap: 14, fontSize: 22 }}>
-          <div style={{ background: "#ecfdf5", color: "#065f46", padding: "10px 20px", borderRadius: 999 }}>
+          <div style={{ background: "#ffffff", color: "#0a0a0a", padding: "10px 20px", borderRadius: 999 }}>
             100% Privacy-First
           </div>
           <div style={{ background: "#262626", color: "#ffffff", padding: "10px 20px", borderRadius: 999 }}>

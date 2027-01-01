@@ -1,6 +1,13 @@
 import { passesIndexQualityGate, type SeoEntity } from "@india-solar/seo-gates";
 
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://indiasolarsim.in";
+function normalizeSiteUrl(raw?: string): string {
+  const trimmed = raw?.trim();
+  if (!trimmed) return "https://indiasolarsim.in";
+  const withScheme = /^https?:\/\//i.test(trimmed) ? trimmed : `https://${trimmed}`;
+  return withScheme.replace(/\/+$/, "");
+}
+
+export const SITE_URL = normalizeSiteUrl(process.env.NEXT_PUBLIC_SITE_URL);
 
 export function buildAllSeoEntities(): SeoEntity[] {
   return [

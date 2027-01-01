@@ -130,7 +130,7 @@ export function CalculatorOutput({
               PM Surya Ghar v2: solar PV only (Clause 5(k) DC basis) · JanSamarth cutoff <strong>{CONSTANTS_V2.scheme.janSamarthCutoffDate}</strong> · DBT lag <strong>{CONSTANTS_V2.scheme.dbtStatutoryDays}d statutory / ~{CONSTANTS_V2.scheme.dbtPracticalDays}d practical</strong>.
             </li>
             <li>
-              Waaree ALMM List-II domestic cell modules (DCR eligible); Solis/Deye BIS CRS R# flagged pending verification. CO₂ uses CEA {CONSTANTS_V2.emissions.ceaVintage.split(" ")[0]} ({CONSTANTS_V2.emissions.gridWeightedAvgKgPerKwh} kg/kWh; {CONSTANTS_V2.emissions.treeLife25YrKg} kg/tree over 25 yrs).
+              ALMM List-I modules / List-II cells (Waaree reference catalog; SKU-level DCR &amp; Solis/Deye BIS CRS R# pending verification). CO₂ uses CEA {CONSTANTS_V2.emissions.ceaVintage.split(" ")[0]} ({CONSTANTS_V2.emissions.gridWeightedAvgKgPerKwh} kg/kWh; {CONSTANTS_V2.emissions.treeLife25YrKg} kg/tree over 25 yrs).
             </li>
           </ul>
         </div>

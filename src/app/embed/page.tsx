@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import React from "react";
 import { parseEmbedParams } from "../../lib/simulatorFlow.js";
+import { SITE_URL } from "../../lib/seoData.js";
 import { buildPageMetadata } from "../../lib/seoMeta.js";
 import { EmbedHeightReporter } from "../../components/EmbedHeightReporter.js";
 import { SolarSimulatorApp } from "../../components/SolarSimulatorApp.js";
@@ -36,7 +37,7 @@ export default async function EmbedPage({ searchParams }: { searchParams: Promis
             </span>
           </div>
           <span className="small muted">
-            Powered by <a href="https://indiasolarsim.in" target="_blank" rel="noreferrer">OpenRoof</a>
+            Powered by <a href={SITE_URL} target="_blank" rel="noreferrer">OpenRoof</a>
           </span>
         </div>
         <SolarSimulatorApp

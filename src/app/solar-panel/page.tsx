@@ -21,10 +21,10 @@ export default function CityPricesHubPage() {
       <header className="page-header">
         <div className="page-title-row">
           <h1>Solar panel prices by city &amp; pincode</h1>
-          <span className="page-pill">Dynamic · 20 DISCOM anchors + pincode lookup</span>
+          <span className="page-pill">20 DISCOM anchors · Pincode lookup</span>
         </div>
         <p className="page-lead">
-          Enter any 6-digit Indian pincode or choose a city/DISCOM to compute live 2, 3, 5, and 10 kW pricing, PM Surya Ghar subsidy, and payback — no static default city.
+          Enter a 6-digit Indian pincode or choose a city to compare live 2, 3, 5, and 10 kW rooftop solar prices, PM Surya Ghar subsidy, and payback.
         </p>
       </header>
       <CityPriceExplorer />

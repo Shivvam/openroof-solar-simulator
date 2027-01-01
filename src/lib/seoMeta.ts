@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { SITE_URL } from "./seoData.js";
 
 export const SITE_NAME = "OpenRoof";
-export const DEFAULT_TITLE = "OpenRoof — Open source solar BESS proposal maker";
+export const DEFAULT_TITLE = "OpenRoof — Free Solar & BESS Proposal Maker for India";
 export const DEFAULT_DESCRIPTION =
-  "OpenRoof is a 100% free, privacy-first, open-source (Apache-2.0) solar BESS proposal maker for India — rooftop solar & LFP battery simulator, PM Surya Ghar subsidy tool, and dual-pack PDF generator.";
+  "Free, no-signup, open-source (Apache-2.0) solar and battery (BESS) simulator for India. Size rooftop panels and LFP backup, check PM Surya Ghar subsidy and GST, and download Sales & Engineer PDF proposals.";
 export const OG_IMAGE_PATH = "/opengraph-image";
 
 export interface BreadcrumbItem {
